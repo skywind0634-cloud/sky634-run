@@ -18,10 +18,10 @@
     "https://nas-quillo.hatenablog.com/entry/2026/09/17/074327",
     "https://tospo-keiba.jp/sakagamiblood/52206"
    ],
-   "n_run": 384,
-   "ae_in": 1.178,
-   "ae_out": 0.935,
-   "ratio": 1.26,
+   "n_run": 386,
+   "ae_in": 1.175,
+   "ae_out": 0.934,
+   "ratio": 1.258,
    "ae_in_3": [
     1.13,
     1.38,
@@ -32,7 +32,7 @@
     1.32,
     1.11
    ],
-   "win_ret": 83.6
+   "win_ret": 83.1
   },
   {
    "entity": "ドゥラメンテ",
@@ -48,10 +48,10 @@
     "https://nas-quillo.hatenablog.com/entry/2e60007b0809fb44f96fcb3e3bfd3942",
     "https://tospo-keiba.jp/sakagamiblood/50445"
    ],
-   "n_run": 479,
-   "ae_in": 1.168,
-   "ae_out": 0.948,
-   "ratio": 1.232,
+   "n_run": 481,
+   "ae_in": 1.165,
+   "ae_out": 0.949,
+   "ratio": 1.228,
    "ae_in_3": [
     1.28,
     1.03,
@@ -60,38 +60,9 @@
    "ratio_3": [
     1.34,
     1.11,
-    1.14
+    1.13
    ],
-   "win_ret": 69.1
-  },
-  {
-   "entity": "Nureyev（3代以内）",
-   "cond": "中距離",
-   "dir": "+",
-   "source": "坂上明大の血統査定",
-   "n_art": 10,
-   "urls": [
-    "https://tospo-keiba.jp/sakagamiblood/49557",
-    "https://tospo-keiba.jp/sakagamiblood/53337",
-    "https://tospo-keiba.jp/sakagamiblood/53636",
-    "https://tospo-keiba.jp/sakagamiblood/58515",
-    "https://tospo-keiba.jp/sakagamiblood/60288"
-   ],
-   "n_run": 536,
-   "ae_in": 1.123,
-   "ae_out": 0.918,
-   "ratio": 1.223,
-   "ae_in_3": [
-    1.03,
-    1.31,
-    1.29
-   ],
-   "ratio_3": [
-    1.13,
-    1.41,
-    1.36
-   ],
-   "win_ret": 71.4
+   "win_ret": 68.9
   },
   {
    "entity": "Kingmambo（クロス）",
@@ -109,8 +80,8 @@
    ],
    "n_run": 490,
    "ae_in": 1.13,
-   "ae_out": 0.93,
-   "ratio": 1.215,
+   "ae_out": 0.925,
+   "ratio": 1.222,
    "ae_in_3": [
     1.02,
     1.32,
@@ -119,38 +90,38 @@
    "ratio_3": [
     1.37,
     1.19,
-    1.25
+    1.26
    ],
    "win_ret": 77.9
   },
   {
-   "entity": "モーリス",
-   "cond": "大箱",
+   "entity": "Nureyev（3代以内）",
+   "cond": "中距離",
    "dir": "+",
-   "source": "望田潤ブログ",
-   "n_art": 16,
+   "source": "坂上明大の血統査定",
+   "n_art": 10,
    "urls": [
-    "https://nas-quillo.hatenablog.com/entry/00c8fe0e7cc4eff282345b56ab76a450",
-    "https://nas-quillo.hatenablog.com/entry/06a05d5ceabbae8559eac7db45b8c916",
-    "https://nas-quillo.hatenablog.com/entry/0e3a673a7220d726588a389491239b7c",
-    "https://nas-quillo.hatenablog.com/entry/1cd64fdaee6443555673b278e22c2dfd",
-    "https://nas-quillo.hatenablog.com/entry/2026/04/11/093117"
+    "https://tospo-keiba.jp/sakagamiblood/49557",
+    "https://tospo-keiba.jp/sakagamiblood/53337",
+    "https://tospo-keiba.jp/sakagamiblood/53636",
+    "https://tospo-keiba.jp/sakagamiblood/58515",
+    "https://tospo-keiba.jp/sakagamiblood/60288"
    ],
-   "n_run": 916,
-   "ae_in": 1.091,
-   "ae_out": 0.899,
-   "ratio": 1.213,
+   "n_run": 537,
+   "ae_in": 1.122,
+   "ae_out": 0.919,
+   "ratio": 1.221,
    "ae_in_3": [
-    1.09,
-    1.01,
-    1.12
+    1.03,
+    1.31,
+    1.28
    ],
    "ratio_3": [
-    1.23,
-    1.12,
-    1.24
+    1.13,
+    1.41,
+    1.35
    ],
-   "win_ret": 87.0
+   "win_ret": 71.3
   },
   {
    "entity": "Blushing Groom（3代以内）",
@@ -168,8 +139,8 @@
    ],
    "n_run": 440,
    "ae_in": 1.177,
-   "ae_out": 0.972,
-   "ratio": 1.212,
+   "ae_out": 0.971,
+   "ratio": 1.213,
    "ae_in_3": [
     1.15,
     1.39,
@@ -181,6 +152,35 @@
     1.21
    ],
    "win_ret": 194.2
+  },
+  {
+   "entity": "モーリス",
+   "cond": "大箱",
+   "dir": "+",
+   "source": "望田潤ブログ",
+   "n_art": 16,
+   "urls": [
+    "https://nas-quillo.hatenablog.com/entry/00c8fe0e7cc4eff282345b56ab76a450",
+    "https://nas-quillo.hatenablog.com/entry/06a05d5ceabbae8559eac7db45b8c916",
+    "https://nas-quillo.hatenablog.com/entry/0e3a673a7220d726588a389491239b7c",
+    "https://nas-quillo.hatenablog.com/entry/1cd64fdaee6443555673b278e22c2dfd",
+    "https://nas-quillo.hatenablog.com/entry/2026/04/11/093117"
+   ],
+   "n_run": 922,
+   "ae_in": 1.088,
+   "ae_out": 0.901,
+   "ratio": 1.208,
+   "ae_in_3": [
+    1.09,
+    1.01,
+    1.12
+   ],
+   "ratio_3": [
+    1.23,
+    1.12,
+    1.23
+   ],
+   "win_ret": 86.4
   },
   {
    "entity": "Secretariat（クロス）",
@@ -196,21 +196,21 @@
     "https://tospo-keiba.jp/sakagamiblood/63482",
     "https://tospo-keiba.jp/sakagamiblood/64886"
    ],
-   "n_run": 302,
-   "ae_in": 1.186,
+   "n_run": 303,
+   "ae_in": 1.185,
    "ae_out": 0.982,
-   "ratio": 1.207,
+   "ratio": 1.206,
    "ae_in_3": [
     1.16,
     1.24,
-    1.19
+    1.18
    ],
    "ratio_3": [
     1.16,
     1.27,
-    1.24
+    1.23
    ],
-   "win_ret": 37.1
+   "win_ret": 37.0
   },
   {
    "entity": "父=キズナ",
@@ -283,21 +283,21 @@
     "https://nas-quillo.hatenablog.com/entry/8ad92921993f06516ae433539a6acca1",
     "https://nas-quillo.hatenablog.com/entry/c76a462f3670f81ba5a0838c6157f5c3"
    ],
-   "n_run": 1410,
-   "ae_in": 1.069,
-   "ae_out": 0.904,
-   "ratio": 1.182,
+   "n_run": 1419,
+   "ae_in": 1.074,
+   "ae_out": 0.905,
+   "ratio": 1.187,
    "ae_in_3": [
     1.09,
     1.16,
-    1.02
+    1.03
    ],
    "ratio_3": [
     1.14,
     1.28,
-    1.21
+    1.22
    ],
-   "win_ret": 88.1
+   "win_ret": 89.3
   },
   {
    "entity": "His Majesty（クロス）",
@@ -314,8 +314,8 @@
    ],
    "n_run": 302,
    "ae_in": 1.176,
-   "ae_out": 0.996,
-   "ratio": 1.181,
+   "ae_out": 0.992,
+   "ratio": 1.185,
    "ae_in_3": [
     1.14,
     1.36,
@@ -324,9 +324,37 @@
    "ratio_3": [
     1.06,
     2.01,
-    1.21
+    1.23
    ],
    "win_ret": 38.9
+  },
+  {
+   "entity": "Unbridled's Song（3代以内）",
+   "cond": "早熟",
+   "dir": "+",
+   "source": "望田潤ブログ",
+   "n_art": 4,
+   "urls": [
+    "https://nas-quillo.hatenablog.com/entry/649347c2cebd048bfed57e05ea7f3974",
+    "https://nas-quillo.hatenablog.com/entry/78fa14b68fb2955b4346fc29c4c39be8",
+    "https://nas-quillo.hatenablog.com/entry/8ad92921993f06516ae433539a6acca1",
+    "https://nas-quillo.hatenablog.com/entry/c76a462f3670f81ba5a0838c6157f5c3"
+   ],
+   "n_run": 1354,
+   "ae_in": 1.07,
+   "ae_out": 0.904,
+   "ratio": 1.183,
+   "ae_in_3": [
+    1.09,
+    1.15,
+    1.02
+   ],
+   "ratio_3": [
+    1.14,
+    1.25,
+    1.22
+   ],
+   "win_ret": 90.7
   },
   {
    "entity": "Sadler's Wells（3代以内）",
@@ -343,8 +371,8 @@
    ],
    "n_run": 321,
    "ae_in": 1.134,
-   "ae_out": 0.962,
-   "ratio": 1.178,
+   "ae_out": 0.961,
+   "ratio": 1.18,
    "ae_in_3": [
     1.14,
     1.11,
@@ -358,34 +386,6 @@
    "win_ret": 52.3
   },
   {
-   "entity": "Unbridled's Song（3代以内）",
-   "cond": "早熟",
-   "dir": "+",
-   "source": "望田潤ブログ",
-   "n_art": 4,
-   "urls": [
-    "https://nas-quillo.hatenablog.com/entry/649347c2cebd048bfed57e05ea7f3974",
-    "https://nas-quillo.hatenablog.com/entry/78fa14b68fb2955b4346fc29c4c39be8",
-    "https://nas-quillo.hatenablog.com/entry/8ad92921993f06516ae433539a6acca1",
-    "https://nas-quillo.hatenablog.com/entry/c76a462f3670f81ba5a0838c6157f5c3"
-   ],
-   "n_run": 1346,
-   "ae_in": 1.064,
-   "ae_out": 0.903,
-   "ratio": 1.178,
-   "ae_in_3": [
-    1.09,
-    1.15,
-    1.01
-   ],
-   "ratio_3": [
-    1.14,
-    1.25,
-    1.21
-   ],
-   "win_ret": 89.4
-  },
-  {
    "entity": "ステラマドリッド",
    "cond": "マイル",
    "dir": "+",
@@ -396,50 +396,21 @@
     "https://nas-quillo.hatenablog.com/entry/a2289b58f68fe81767484ec714d758e4",
     "https://nas-quillo.hatenablog.com/entry/b041b560db0ca219ca253b74b2cc8e6b"
    ],
-   "n_run": 383,
-   "ae_in": 1.183,
-   "ae_out": 1.013,
-   "ratio": 1.168,
+   "n_run": 385,
+   "ae_in": 1.18,
+   "ae_out": 1.011,
+   "ratio": 1.167,
    "ae_in_3": [
     1.16,
     1.19,
-    1.22
+    1.21
    ],
    "ratio_3": [
     1.12,
     1.3,
-    1.17
+    1.16
    ],
-   "win_ret": 111.3
-  },
-  {
-   "entity": "アフリート",
-   "cond": "ダート",
-   "dir": "+",
-   "source": "望田潤ブログ",
-   "n_art": 8,
-   "urls": [
-    "https://nas-quillo.hatenablog.com/entry/16689f39eddf11a6cdc7dfc4448cb930",
-    "https://nas-quillo.hatenablog.com/entry/25c1fd5c6aa0330e57a262df988be81e",
-    "https://nas-quillo.hatenablog.com/entry/41642d890879969021607326c8117bc7",
-    "https://nas-quillo.hatenablog.com/entry/507af7b529e7a85a4ae0a1e450f823f5",
-    "https://nas-quillo.hatenablog.com/entry/79764144d14279effeec04680199e3d3"
-   ],
-   "n_run": 1954,
-   "ae_in": 1.029,
-   "ae_out": 0.889,
-   "ratio": 1.157,
-   "ae_in_3": [
-    1.01,
-    1.1,
-    1.03
-   ],
-   "ratio_3": [
-    1.07,
-    1.22,
-    1.33
-   ],
-   "win_ret": 108.5
+   "win_ret": 110.7
   },
   {
    "entity": "マルゼンスキー（3代以内）",
@@ -456,8 +427,8 @@
    ],
    "n_run": 411,
    "ae_in": 1.11,
-   "ae_out": 0.963,
-   "ratio": 1.153,
+   "ae_out": 0.959,
+   "ratio": 1.157,
    "ae_in_3": [
     1.05,
     1.11,
@@ -466,39 +437,9 @@
    "ratio_3": [
     1.02,
     1.5,
-    1.56
+    1.6
    ],
    "win_ret": 102.1
-  },
-  {
-   "entity": "Seattle Slew（クロス）",
-   "cond": "ダート",
-   "dir": "+",
-   "source": "望田潤ブログ・坂上明大の血統査定",
-   "n_art": 35,
-   "urls": [
-    "https://nas-quillo.hatenablog.com/entry/0424e54a2a9d121f898d49f081755970",
-    "https://nas-quillo.hatenablog.com/entry/0b9a3dba052208b4061b6c2149b9c019",
-    "https://nas-quillo.hatenablog.com/entry/3c854d95c748f5db2ff0cb74f7755c22",
-    "https://nas-quillo.hatenablog.com/entry/4453bd7224b16ced7a695815ba5b98c3",
-    "https://nas-quillo.hatenablog.com/entry/5e6bd612712535ff6e2effdce9ebef08",
-    "https://tospo-keiba.jp/sakagamiblood/50966"
-   ],
-   "n_run": 1288,
-   "ae_in": 1.079,
-   "ae_out": 0.937,
-   "ratio": 1.151,
-   "ae_in_3": [
-    1.03,
-    1.12,
-    1.1
-   ],
-   "ratio_3": [
-    1.03,
-    1.23,
-    1.21
-   ],
-   "win_ret": 91.7
   },
   {
    "entity": "マンハッタンカフェ",
@@ -514,50 +455,108 @@
     "https://nas-quillo.hatenablog.com/entry/2026/05/10/091314",
     "https://tospo-keiba.jp/sakagamiblood/57237"
    ],
-   "n_run": 331,
-   "ae_in": 1.204,
-   "ae_out": 1.047,
-   "ratio": 1.15,
+   "n_run": 332,
+   "ae_in": 1.212,
+   "ae_out": 1.049,
+   "ratio": 1.156,
    "ae_in_3": [
     1.17,
     1.54,
-    1.1
+    1.12
    ],
    "ratio_3": [
     1.1,
     1.37,
-    1.11
+    1.12
    ],
-   "win_ret": 61.2
+   "win_ret": 61.1
   },
   {
-   "entity": "Darshaan",
-   "cond": "小回り",
+   "entity": "アフリート",
+   "cond": "ダート",
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 8,
    "urls": [
-    "https://nas-quillo.hatenablog.com/entry/0774ba8e92d6d9826d9e0bf1b1fc12dc",
-    "https://nas-quillo.hatenablog.com/entry/2026/03/04/110445",
-    "https://nas-quillo.hatenablog.com/entry/34bb189d22ca1de3646b1161039775cf",
-    "https://nas-quillo.hatenablog.com/entry/636fa1ab6bdcac171a041060aad86d49",
-    "https://nas-quillo.hatenablog.com/entry/7a90462d47bb23315d3736f06c7960e0"
+    "https://nas-quillo.hatenablog.com/entry/16689f39eddf11a6cdc7dfc4448cb930",
+    "https://nas-quillo.hatenablog.com/entry/25c1fd5c6aa0330e57a262df988be81e",
+    "https://nas-quillo.hatenablog.com/entry/41642d890879969021607326c8117bc7",
+    "https://nas-quillo.hatenablog.com/entry/507af7b529e7a85a4ae0a1e450f823f5",
+    "https://nas-quillo.hatenablog.com/entry/79764144d14279effeec04680199e3d3"
    ],
-   "n_run": 1678,
-   "ae_in": 1.05,
-   "ae_out": 0.917,
-   "ratio": 1.144,
+   "n_run": 1961,
+   "ae_in": 1.032,
+   "ae_out": 0.894,
+   "ratio": 1.154,
    "ae_in_3": [
-    1.05,
-    1.15,
-    1.01
-   ],
-   "ratio_3": [
-    1.18,
-    1.29,
+    1.01,
+    1.1,
     1.04
    ],
-   "win_ret": 83.2
+   "ratio_3": [
+    1.07,
+    1.22,
+    1.31
+   ],
+   "win_ret": 108.3
+  },
+  {
+   "entity": "Seattle Slew（クロス）",
+   "cond": "ダート",
+   "dir": "+",
+   "source": "望田潤ブログ・坂上明大の血統査定",
+   "n_art": 35,
+   "urls": [
+    "https://nas-quillo.hatenablog.com/entry/0424e54a2a9d121f898d49f081755970",
+    "https://nas-quillo.hatenablog.com/entry/0b9a3dba052208b4061b6c2149b9c019",
+    "https://nas-quillo.hatenablog.com/entry/3c854d95c748f5db2ff0cb74f7755c22",
+    "https://nas-quillo.hatenablog.com/entry/4453bd7224b16ced7a695815ba5b98c3",
+    "https://nas-quillo.hatenablog.com/entry/5e6bd612712535ff6e2effdce9ebef08",
+    "https://tospo-keiba.jp/sakagamiblood/50966"
+   ],
+   "n_run": 1290,
+   "ae_in": 1.077,
+   "ae_out": 0.938,
+   "ratio": 1.148,
+   "ae_in_3": [
+    1.03,
+    1.12,
+    1.1
+   ],
+   "ratio_3": [
+    1.03,
+    1.23,
+    1.2
+   ],
+   "win_ret": 91.6
+  },
+  {
+   "entity": "Bold Reason",
+   "cond": "洋芝",
+   "dir": "+",
+   "source": "望田潤ブログ",
+   "n_art": 4,
+   "urls": [
+    "https://nas-quillo.hatenablog.com/entry/40d031e7222b64e6578ba9b39329c51f",
+    "https://nas-quillo.hatenablog.com/entry/875b7aee2672facd9f55f71f94a331fa",
+    "https://nas-quillo.hatenablog.com/entry/8b308e4b28c88ed38ddfbab271ff1273",
+    "https://nas-quillo.hatenablog.com/entry/e0b5b1add95f3c818a5bbc3163d248ae"
+   ],
+   "n_run": 409,
+   "ae_in": 1.115,
+   "ae_out": 0.979,
+   "ratio": 1.139,
+   "ae_in_3": [
+    1.12,
+    1.09,
+    1.1
+   ],
+   "ratio_3": [
+    1.14,
+    1.13,
+    1.14
+   ],
+   "win_ret": 61.2
   },
   {
    "entity": "オルフェーヴル",
@@ -574,8 +573,8 @@
    ],
    "n_run": 1380,
    "ae_in": 1.116,
-   "ae_out": 0.98,
-   "ratio": 1.139,
+   "ae_out": 0.982,
+   "ratio": 1.136,
    "ae_in_3": [
     1.15,
     1.14,
@@ -589,32 +588,33 @@
    "win_ret": 106.7
   },
   {
-   "entity": "Bold Reason",
-   "cond": "洋芝",
+   "entity": "Darshaan",
+   "cond": "小回り",
    "dir": "+",
    "source": "望田潤ブログ",
-   "n_art": 4,
+   "n_art": 8,
    "urls": [
-    "https://nas-quillo.hatenablog.com/entry/40d031e7222b64e6578ba9b39329c51f",
-    "https://nas-quillo.hatenablog.com/entry/875b7aee2672facd9f55f71f94a331fa",
-    "https://nas-quillo.hatenablog.com/entry/8b308e4b28c88ed38ddfbab271ff1273",
-    "https://nas-quillo.hatenablog.com/entry/e0b5b1add95f3c818a5bbc3163d248ae"
+    "https://nas-quillo.hatenablog.com/entry/0774ba8e92d6d9826d9e0bf1b1fc12dc",
+    "https://nas-quillo.hatenablog.com/entry/2026/03/04/110445",
+    "https://nas-quillo.hatenablog.com/entry/34bb189d22ca1de3646b1161039775cf",
+    "https://nas-quillo.hatenablog.com/entry/636fa1ab6bdcac171a041060aad86d49",
+    "https://nas-quillo.hatenablog.com/entry/7a90462d47bb23315d3736f06c7960e0"
    ],
-   "n_run": 409,
-   "ae_in": 1.115,
-   "ae_out": 0.98,
-   "ratio": 1.138,
+   "n_run": 1678,
+   "ae_in": 1.05,
+   "ae_out": 0.925,
+   "ratio": 1.134,
    "ae_in_3": [
-    1.12,
-    1.09,
-    1.1
+    1.05,
+    1.15,
+    1.01
    ],
    "ratio_3": [
-    1.14,
-    1.13,
-    1.14
+    1.18,
+    1.29,
+    1.02
    ],
-   "win_ret": 61.2
+   "win_ret": 83.2
   },
   {
    "entity": "オルフェーヴル",
@@ -632,8 +632,8 @@
    ],
    "n_run": 471,
    "ae_in": 1.16,
-   "ae_out": 1.024,
-   "ratio": 1.132,
+   "ae_out": 1.025,
+   "ratio": 1.131,
    "ae_in_3": [
     1.2,
     1.06,
@@ -642,38 +642,67 @@
    "ratio_3": [
     1.14,
     1.05,
-    1.15
+    1.14
    ],
    "win_ret": 91.8
   },
   {
-   "entity": "Gone West",
-   "cond": "長距離",
+   "entity": "Vaguely Noble",
+   "cond": "大箱",
    "dir": "+",
    "source": "望田潤ブログ",
-   "n_art": 9,
+   "n_art": 8,
    "urls": [
-    "https://nas-quillo.hatenablog.com/entry/11a271d28d6f981e2ad69157b0f67be3",
-    "https://nas-quillo.hatenablog.com/entry/11abfb0057ce22e21da968d360fa1b54",
-    "https://nas-quillo.hatenablog.com/entry/58e9b6a40da7fc15f2037ac8ed41b2f6",
-    "https://nas-quillo.hatenablog.com/entry/6923eac24cfb6db40538ae697cb24bf7",
-    "https://nas-quillo.hatenablog.com/entry/7b97e46e1bb39bd3ecfd9fe3d664b42d"
+    "https://nas-quillo.hatenablog.com/entry/2026/05/24/085844",
+    "https://nas-quillo.hatenablog.com/entry/3575048d9c94a5009be9f77ddb05cce1",
+    "https://nas-quillo.hatenablog.com/entry/636fa1ab6bdcac171a041060aad86d49",
+    "https://nas-quillo.hatenablog.com/entry/64e662dde4a316155a959bd7b582b74d",
+    "https://nas-quillo.hatenablog.com/entry/9f6e2acde7d76a398acbaf99a447d43b"
    ],
-   "n_run": 550,
-   "ae_in": 1.091,
-   "ae_out": 0.966,
-   "ratio": 1.13,
+   "n_run": 1656,
+   "ae_in": 1.122,
+   "ae_out": 0.993,
+   "ratio": 1.131,
    "ae_in_3": [
-    1.09,
-    1.1,
-    1.09
-   ],
-   "ratio_3": [
-    1.11,
     1.15,
+    1.01,
     1.15
    ],
-   "win_ret": 49.9
+   "ratio_3": [
+    1.14,
+    1.04,
+    1.18
+   ],
+   "win_ret": 81.0
+  },
+  {
+   "entity": "アフリート（3代以内）",
+   "cond": "ダート",
+   "dir": "+",
+   "source": "望田潤ブログ",
+   "n_art": 8,
+   "urls": [
+    "https://nas-quillo.hatenablog.com/entry/16689f39eddf11a6cdc7dfc4448cb930",
+    "https://nas-quillo.hatenablog.com/entry/25c1fd5c6aa0330e57a262df988be81e",
+    "https://nas-quillo.hatenablog.com/entry/41642d890879969021607326c8117bc7",
+    "https://nas-quillo.hatenablog.com/entry/507af7b529e7a85a4ae0a1e450f823f5",
+    "https://nas-quillo.hatenablog.com/entry/79764144d14279effeec04680199e3d3"
+   ],
+   "n_run": 1645,
+   "ae_in": 1.028,
+   "ae_out": 0.91,
+   "ratio": 1.13,
+   "ae_in_3": [
+    1.02,
+    1.04,
+    1.04
+   ],
+   "ratio_3": [
+    1.06,
+    1.11,
+    1.32
+   ],
+   "win_ret": 114.0
   },
   {
    "entity": "Terlingua（クロス）",
@@ -691,7 +720,7 @@
    "n_run": 477,
    "ae_in": 1.119,
    "ae_out": 0.991,
-   "ratio": 1.129,
+   "ratio": 1.13,
    "ae_in_3": [
     1.13,
     1.18,
@@ -705,107 +734,20 @@
    "win_ret": 47.0
   },
   {
-   "entity": "ヘネシー（3代以内）",
-   "cond": "マイル",
-   "dir": "+",
-   "source": "望田潤ブログ",
-   "n_art": 4,
-   "urls": [
-    "https://nas-quillo.hatenablog.com/entry/2025/12/14/092453",
-    "https://nas-quillo.hatenablog.com/entry/314d63fb4b4d05d3a36c7e71e8a9f16b",
-    "https://nas-quillo.hatenablog.com/entry/abe1100519e9aecb0d799514d09c029f",
-    "https://nas-quillo.hatenablog.com/entry/e1a2ebb0b18b84dd88edd8c41de48b6a"
-   ],
-   "n_run": 2014,
-   "ae_in": 1.085,
-   "ae_out": 0.962,
-   "ratio": 1.127,
-   "ae_in_3": [
-    1.1,
-    1.09,
-    1.06
-   ],
-   "ratio_3": [
-    1.19,
-    1.04,
-    1.1
-   ],
-   "win_ret": 66.8
-  },
-  {
-   "entity": "Vaguely Noble",
-   "cond": "大箱",
-   "dir": "+",
-   "source": "望田潤ブログ",
-   "n_art": 8,
-   "urls": [
-    "https://nas-quillo.hatenablog.com/entry/2026/05/24/085844",
-    "https://nas-quillo.hatenablog.com/entry/3575048d9c94a5009be9f77ddb05cce1",
-    "https://nas-quillo.hatenablog.com/entry/636fa1ab6bdcac171a041060aad86d49",
-    "https://nas-quillo.hatenablog.com/entry/64e662dde4a316155a959bd7b582b74d",
-    "https://nas-quillo.hatenablog.com/entry/9f6e2acde7d76a398acbaf99a447d43b"
-   ],
-   "n_run": 1643,
-   "ae_in": 1.119,
-   "ae_out": 0.994,
-   "ratio": 1.126,
-   "ae_in_3": [
-    1.15,
-    1.01,
-    1.14
-   ],
-   "ratio_3": [
-    1.14,
-    1.04,
-    1.17
-   ],
-   "win_ret": 80.7
-  },
-  {
-   "entity": "ヘネシー",
-   "cond": "マイル",
-   "dir": "+",
-   "source": "望田潤ブログ",
-   "n_art": 4,
-   "urls": [
-    "https://nas-quillo.hatenablog.com/entry/2025/12/14/092453",
-    "https://nas-quillo.hatenablog.com/entry/314d63fb4b4d05d3a36c7e71e8a9f16b",
-    "https://nas-quillo.hatenablog.com/entry/abe1100519e9aecb0d799514d09c029f",
-    "https://nas-quillo.hatenablog.com/entry/e1a2ebb0b18b84dd88edd8c41de48b6a"
-   ],
-   "n_run": 2452,
-   "ae_in": 1.076,
-   "ae_out": 0.956,
-   "ratio": 1.125,
-   "ae_in_3": [
-    1.1,
-    1.09,
-    1.05
-   ],
-   "ratio_3": [
-    1.17,
-    1.09,
-    1.09
-   ],
-   "win_ret": 65.8
-  },
-  {
-   "entity": "アフリート（3代以内）",
+   "entity": "Venetian Jester",
    "cond": "ダート",
    "dir": "+",
    "source": "望田潤ブログ",
-   "n_art": 8,
+   "n_art": 3,
    "urls": [
     "https://nas-quillo.hatenablog.com/entry/16689f39eddf11a6cdc7dfc4448cb930",
-    "https://nas-quillo.hatenablog.com/entry/25c1fd5c6aa0330e57a262df988be81e",
-    "https://nas-quillo.hatenablog.com/entry/41642d890879969021607326c8117bc7",
-    "https://nas-quillo.hatenablog.com/entry/507af7b529e7a85a4ae0a1e450f823f5",
-    "https://nas-quillo.hatenablog.com/entry/79764144d14279effeec04680199e3d3"
+    "https://nas-quillo.hatenablog.com/entry/79764144d14279effeec04680199e3d3",
+    "https://nas-quillo.hatenablog.com/entry/d90a9d7f40a2933dba417e5c11497f97"
    ],
-   "n_run": 1639,
+   "n_run": 1645,
    "ae_in": 1.028,
-   "ae_out": 0.914,
-   "ratio": 1.124,
+   "ae_out": 0.91,
+   "ratio": 1.13,
    "ae_in_3": [
     1.02,
     1.04,
@@ -814,9 +756,38 @@
    "ratio_3": [
     1.06,
     1.11,
-    1.29
+    1.32
    ],
-   "win_ret": 114.1
+   "win_ret": 114.0
+  },
+  {
+   "entity": "Gone West",
+   "cond": "長距離",
+   "dir": "+",
+   "source": "望田潤ブログ",
+   "n_art": 9,
+   "urls": [
+    "https://nas-quillo.hatenablog.com/entry/11a271d28d6f981e2ad69157b0f67be3",
+    "https://nas-quillo.hatenablog.com/entry/11abfb0057ce22e21da968d360fa1b54",
+    "https://nas-quillo.hatenablog.com/entry/58e9b6a40da7fc15f2037ac8ed41b2f6",
+    "https://nas-quillo.hatenablog.com/entry/6923eac24cfb6db40538ae697cb24bf7",
+    "https://nas-quillo.hatenablog.com/entry/7b97e46e1bb39bd3ecfd9fe3d664b42d"
+   ],
+   "n_run": 550,
+   "ae_in": 1.091,
+   "ae_out": 0.967,
+   "ratio": 1.128,
+   "ae_in_3": [
+    1.09,
+    1.1,
+    1.09
+   ],
+   "ratio_3": [
+    1.11,
+    1.15,
+    1.14
+   ],
+   "win_ret": 49.9
   },
   {
    "entity": "Cozzene（3代以内）",
@@ -831,75 +802,49 @@
     "https://nas-quillo.hatenablog.com/entry/eff1b5c672c516c11e6f702c3206c994",
     "https://nas-quillo.hatenablog.com/entry/fd17f68272645dac4ebfdc9345660ae3"
    ],
-   "n_run": 757,
-   "ae_in": 1.117,
+   "n_run": 762,
+   "ae_in": 1.119,
    "ae_out": 0.994,
-   "ratio": 1.124,
+   "ratio": 1.126,
    "ae_in_3": [
     1.19,
     1.08,
-    1.06
+    1.07
    ],
    "ratio_3": [
     1.18,
     1.06,
     1.11
    ],
-   "win_ret": 114.4
+   "win_ret": 113.7
   },
   {
-   "entity": "Unbridled（3代以内）",
-   "cond": "道悪",
+   "entity": "ヘネシー（3代以内）",
+   "cond": "マイル",
    "dir": "+",
    "source": "望田潤ブログ",
-   "n_art": 3,
+   "n_art": 4,
    "urls": [
-    "https://nas-quillo.hatenablog.com/entry/bf3c3088206aa2452e23c3ac4e8c6d26",
-    "https://nas-quillo.hatenablog.com/entry/c0a0a7369529af7133d551f07f9b85be",
-    "https://nas-quillo.hatenablog.com/entry/d13e767891778e17d7524477a6b542d4"
+    "https://nas-quillo.hatenablog.com/entry/2025/12/14/092453",
+    "https://nas-quillo.hatenablog.com/entry/314d63fb4b4d05d3a36c7e71e8a9f16b",
+    "https://nas-quillo.hatenablog.com/entry/abe1100519e9aecb0d799514d09c029f",
+    "https://nas-quillo.hatenablog.com/entry/e1a2ebb0b18b84dd88edd8c41de48b6a"
    ],
-   "n_run": 1490,
-   "ae_in": 1.102,
-   "ae_out": 0.981,
-   "ratio": 1.124,
+   "n_run": 2016,
+   "ae_in": 1.086,
+   "ae_out": 0.966,
+   "ratio": 1.125,
    "ae_in_3": [
-    1.13,
-    1.01,
-    1.1
+    1.1,
+    1.09,
+    1.06
    ],
    "ratio_3": [
-    1.15,
-    1.03,
-    1.13
-   ],
-   "win_ret": 87.3
-  },
-  {
-   "entity": "Venetian Jester",
-   "cond": "ダート",
-   "dir": "+",
-   "source": "望田潤ブログ",
-   "n_art": 3,
-   "urls": [
-    "https://nas-quillo.hatenablog.com/entry/16689f39eddf11a6cdc7dfc4448cb930",
-    "https://nas-quillo.hatenablog.com/entry/79764144d14279effeec04680199e3d3",
-    "https://nas-quillo.hatenablog.com/entry/d90a9d7f40a2933dba417e5c11497f97"
-   ],
-   "n_run": 1639,
-   "ae_in": 1.028,
-   "ae_out": 0.914,
-   "ratio": 1.124,
-   "ae_in_3": [
-    1.02,
+    1.19,
     1.04,
-    1.04
+    1.09
    ],
-   "ratio_3": [
-    1.06,
-    1.11,
-    1.29
-   ],
-   "win_ret": 114.1
+   "win_ret": 66.9
   },
   {
    "entity": "ハーツクライ",
@@ -917,7 +862,7 @@
    "n_run": 620,
    "ae_in": 1.084,
    "ae_out": 0.965,
-   "ratio": 1.123,
+   "ratio": 1.124,
    "ae_in_3": [
     1.04,
     1.14,
@@ -931,60 +876,59 @@
    "win_ret": 90.4
   },
   {
-   "entity": "Cozzene（3代以内）",
-   "cond": "牝馬",
+   "entity": "ヘネシー",
+   "cond": "マイル",
+   "dir": "+",
+   "source": "望田潤ブログ",
+   "n_art": 4,
+   "urls": [
+    "https://nas-quillo.hatenablog.com/entry/2025/12/14/092453",
+    "https://nas-quillo.hatenablog.com/entry/314d63fb4b4d05d3a36c7e71e8a9f16b",
+    "https://nas-quillo.hatenablog.com/entry/abe1100519e9aecb0d799514d09c029f",
+    "https://nas-quillo.hatenablog.com/entry/e1a2ebb0b18b84dd88edd8c41de48b6a"
+   ],
+   "n_run": 2454,
+   "ae_in": 1.077,
+   "ae_out": 0.96,
+   "ratio": 1.123,
+   "ae_in_3": [
+    1.1,
+    1.09,
+    1.05
+   ],
+   "ratio_3": [
+    1.17,
+    1.09,
+    1.09
+   ],
+   "win_ret": 66.0
+  },
+  {
+   "entity": "Unbridled（3代以内）",
+   "cond": "道悪",
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 3,
    "urls": [
-    "https://nas-quillo.hatenablog.com/entry/2026/04/14/002221",
-    "https://nas-quillo.hatenablog.com/entry/2026/08/06/091409",
-    "https://nas-quillo.hatenablog.com/entry/2e9e99ca41ff290a53c71704fa135008"
+    "https://nas-quillo.hatenablog.com/entry/bf3c3088206aa2452e23c3ac4e8c6d26",
+    "https://nas-quillo.hatenablog.com/entry/c0a0a7369529af7133d551f07f9b85be",
+    "https://nas-quillo.hatenablog.com/entry/d13e767891778e17d7524477a6b542d4"
    ],
-   "n_run": 1034,
-   "ae_in": 1.101,
+   "n_run": 1490,
+   "ae_in": 1.102,
    "ae_out": 0.981,
-   "ratio": 1.122,
+   "ratio": 1.123,
    "ae_in_3": [
     1.13,
-    1.17,
-    1.02
+    1.01,
+    1.1
    ],
    "ratio_3": [
-    1.13,
-    1.22,
-    1.06
+    1.15,
+    1.03,
+    1.12
    ],
-   "win_ret": 127.9
-  },
-  {
-   "entity": "エアグルーヴ（3代以内）",
-   "cond": "長距離",
-   "dir": "+",
-   "source": "望田潤ブログ",
-   "n_art": 6,
-   "urls": [
-    "https://nas-quillo.hatenablog.com/entry/05ab613c13c3b0f3d0314fa0dcc1e230",
-    "https://nas-quillo.hatenablog.com/entry/68470e70b13807f918582efc25e72c26",
-    "https://nas-quillo.hatenablog.com/entry/891fc50af9fde2e427e3d23ef8971483",
-    "https://nas-quillo.hatenablog.com/entry/9207b09e2c828927d1634e2d8094f961",
-    "https://nas-quillo.hatenablog.com/entry/9821478245ba8a313c29b392f6bd196a"
-   ],
-   "n_run": 1172,
-   "ae_in": 1.085,
-   "ae_out": 0.97,
-   "ratio": 1.119,
-   "ae_in_3": [
-    1.14,
-    1.04,
-    1.02
-   ],
-   "ratio_3": [
-    1.16,
-    1.05,
-    1.09
-   ],
-   "win_ret": 56.2
+   "win_ret": 87.3
   },
   {
    "entity": "サンデーサイレンス（クロス）",
@@ -999,21 +943,48 @@
     "https://tospo-keiba.jp/sakagamiblood/64299",
     "https://tospo-keiba.jp/sakagamiblood/67029"
    ],
-   "n_run": 1499,
-   "ae_in": 1.107,
+   "n_run": 1518,
+   "ae_in": 1.11,
    "ae_out": 0.989,
-   "ratio": 1.119,
+   "ratio": 1.122,
    "ae_in_3": [
     1.15,
     1.11,
-    1.09
+    1.1
    ],
    "ratio_3": [
     1.19,
     1.13,
-    1.08
+    1.09
    ],
-   "win_ret": 73.5
+   "win_ret": 72.6
+  },
+  {
+   "entity": "Cozzene（3代以内）",
+   "cond": "牝馬",
+   "dir": "+",
+   "source": "望田潤ブログ",
+   "n_art": 3,
+   "urls": [
+    "https://nas-quillo.hatenablog.com/entry/2026/04/14/002221",
+    "https://nas-quillo.hatenablog.com/entry/2026/08/06/091409",
+    "https://nas-quillo.hatenablog.com/entry/2e9e99ca41ff290a53c71704fa135008"
+   ],
+   "n_run": 1035,
+   "ae_in": 1.1,
+   "ae_out": 0.983,
+   "ratio": 1.119,
+   "ae_in_3": [
+    1.13,
+    1.17,
+    1.02
+   ],
+   "ratio_3": [
+    1.13,
+    1.22,
+    1.05
+   ],
+   "win_ret": 127.8
   },
   {
    "entity": "エルコンドルパサー（3代以内）",
@@ -1026,7 +997,7 @@
     "https://nas-quillo.hatenablog.com/entry/bbab2832dfd95b26111e8a08292a6097",
     "https://nas-quillo.hatenablog.com/entry/c89fc33789baf7beab2e808d111b1855"
    ],
-   "n_run": 925,
+   "n_run": 930,
    "ae_in": 1.083,
    "ae_out": 0.969,
    "ratio": 1.118,
@@ -1040,36 +1011,7 @@
     1.03,
     1.08
    ],
-   "win_ret": 101.9
-  },
-  {
-   "entity": "ダイワメジャー",
-   "cond": "道悪",
-   "dir": "+",
-   "source": "望田潤ブログ",
-   "n_art": 26,
-   "urls": [
-    "https://nas-quillo.hatenablog.com/entry/00d35f3805578829d2a24e1330e04523",
-    "https://nas-quillo.hatenablog.com/entry/04d4c16a84b8b0a1b96c683c2a543859",
-    "https://nas-quillo.hatenablog.com/entry/1a7bafafb13d1d105f67e56f3bf4fba6",
-    "https://nas-quillo.hatenablog.com/entry/1e5c8b2d7b4f562fc277005550748582",
-    "https://nas-quillo.hatenablog.com/entry/2026/04/14/002221"
-   ],
-   "n_run": 1782,
-   "ae_in": 1.018,
-   "ae_out": 0.912,
-   "ratio": 1.116,
-   "ae_in_3": [
-    1.01,
-    1.09,
-    1.0
-   ],
-   "ratio_3": [
-    1.15,
-    1.18,
-    1.04
-   ],
-   "win_ret": 65.4
+   "win_ret": 101.3
   },
   {
    "entity": "Roberto（3代以内）",
@@ -1087,8 +1029,8 @@
    ],
    "n_run": 2474,
    "ae_in": 1.051,
-   "ae_out": 0.942,
-   "ratio": 1.115,
+   "ae_out": 0.941,
+   "ratio": 1.116,
    "ae_in_3": [
     1.02,
     1.01,
@@ -1097,63 +1039,65 @@
    "ratio_3": [
     1.07,
     1.15,
-    1.28
+    1.29
    ],
    "win_ret": 58.5
   },
   {
-   "entity": "Darshaan",
-   "cond": "マイル",
+   "entity": "ダイワメジャー",
+   "cond": "道悪",
    "dir": "+",
    "source": "望田潤ブログ",
-   "n_art": 5,
+   "n_art": 26,
    "urls": [
-    "https://nas-quillo.hatenablog.com/entry/37e78adaddd183f51ea2f0378413f281",
-    "https://nas-quillo.hatenablog.com/entry/7a90462d47bb23315d3736f06c7960e0",
-    "https://nas-quillo.hatenablog.com/entry/858562eff19e567914677035add22d2c",
-    "https://nas-quillo.hatenablog.com/entry/ea03f1b42b15f64b7ac27e7d29f57bcc",
-    "https://nas-quillo.hatenablog.com/entry/f8ba3f1fe40582d20dfaa87863d84e9c"
+    "https://nas-quillo.hatenablog.com/entry/00d35f3805578829d2a24e1330e04523",
+    "https://nas-quillo.hatenablog.com/entry/04d4c16a84b8b0a1b96c683c2a543859",
+    "https://nas-quillo.hatenablog.com/entry/1a7bafafb13d1d105f67e56f3bf4fba6",
+    "https://nas-quillo.hatenablog.com/entry/1e5c8b2d7b4f562fc277005550748582",
+    "https://nas-quillo.hatenablog.com/entry/2026/04/14/002221"
    ],
-   "n_run": 1061,
-   "ae_in": 1.062,
-   "ae_out": 0.952,
+   "n_run": 1783,
+   "ae_in": 1.017,
+   "ae_out": 0.912,
    "ratio": 1.115,
    "ae_in_3": [
     1.01,
-    1.11,
-    1.09
+    1.09,
+    1.0
    ],
    "ratio_3": [
-    1.06,
-    1.13,
-    1.17
+    1.15,
+    1.18,
+    1.04
    ],
-   "win_ret": 95.0
+   "win_ret": 65.4
   },
   {
-   "entity": "ダイナカール",
+   "entity": "エアグルーヴ（3代以内）",
    "cond": "長距離",
    "dir": "+",
    "source": "望田潤ブログ",
-   "n_art": 3,
+   "n_art": 6,
    "urls": [
-    "https://nas-quillo.hatenablog.com/entry/1a341b57b423aa06e7d2b283fc243ae1",
-    "https://nas-quillo.hatenablog.com/entry/55256479c981b5c2b7bbf8a61eab1770",
-    "https://nas-quillo.hatenablog.com/entry/7c5896a1e266aedd2a8d7ad626ad6460"
+    "https://nas-quillo.hatenablog.com/entry/05ab613c13c3b0f3d0314fa0dcc1e230",
+    "https://nas-quillo.hatenablog.com/entry/68470e70b13807f918582efc25e72c26",
+    "https://nas-quillo.hatenablog.com/entry/891fc50af9fde2e427e3d23ef8971483",
+    "https://nas-quillo.hatenablog.com/entry/9207b09e2c828927d1634e2d8094f961",
+    "https://nas-quillo.hatenablog.com/entry/9821478245ba8a313c29b392f6bd196a"
    ],
-   "n_run": 1208,
-   "ae_in": 1.08,
-   "ae_out": 0.968,
-   "ratio": 1.115,
+   "n_run": 1177,
+   "ae_in": 1.081,
+   "ae_out": 0.97,
+   "ratio": 1.114,
    "ae_in_3": [
-    1.13,
+    1.14,
     1.04,
-    1.01
+    1.0
    ],
    "ratio_3": [
     1.16,
     1.05,
-    1.09
+    1.08
    ],
    "win_ret": 56.0
   },
@@ -1170,76 +1114,50 @@
     "https://nas-quillo.hatenablog.com/entry/3fbf06e66a41ed6ceabdd7c4266c9121",
     "https://nas-quillo.hatenablog.com/entry/604603acdea3a3c1b424dcd14c77aec5"
    ],
-   "n_run": 321,
-   "ae_in": 1.145,
-   "ae_out": 1.028,
-   "ratio": 1.114,
+   "n_run": 322,
+   "ae_in": 1.144,
+   "ae_out": 1.027,
+   "ratio": 1.113,
    "ae_in_3": [
     1.1,
     1.16,
-    1.21
+    1.2
    ],
    "ratio_3": [
     1.05,
     1.2,
     1.17
    ],
-   "win_ret": 243.1
+   "win_ret": 242.4
   },
   {
-   "entity": "エルコンドルパサー",
-   "cond": "ダート",
+   "entity": "Darshaan",
+   "cond": "マイル",
    "dir": "+",
    "source": "望田潤ブログ",
-   "n_art": 3,
+   "n_art": 5,
    "urls": [
-    "https://nas-quillo.hatenablog.com/entry/2f979776aaa0258a1e7c5b259f81beba",
-    "https://nas-quillo.hatenablog.com/entry/bbab2832dfd95b26111e8a08292a6097",
-    "https://nas-quillo.hatenablog.com/entry/c89fc33789baf7beab2e808d111b1855"
+    "https://nas-quillo.hatenablog.com/entry/37e78adaddd183f51ea2f0378413f281",
+    "https://nas-quillo.hatenablog.com/entry/7a90462d47bb23315d3736f06c7960e0",
+    "https://nas-quillo.hatenablog.com/entry/858562eff19e567914677035add22d2c",
+    "https://nas-quillo.hatenablog.com/entry/ea03f1b42b15f64b7ac27e7d29f57bcc",
+    "https://nas-quillo.hatenablog.com/entry/f8ba3f1fe40582d20dfaa87863d84e9c"
    ],
-   "n_run": 968,
-   "ae_in": 1.065,
-   "ae_out": 0.959,
-   "ratio": 1.111,
+   "n_run": 1065,
+   "ae_in": 1.064,
+   "ae_out": 0.956,
+   "ratio": 1.112,
    "ae_in_3": [
-    1.06,
-    1.06,
-    1.07
+    1.01,
+    1.11,
+    1.1
    ],
    "ratio_3": [
-    1.18,
-    1.03,
-    1.08
+    1.06,
+    1.13,
+    1.16
    ],
-   "win_ret": 98.6
-  },
-  {
-   "entity": "ヨハネスブルグ（3代以内）",
-   "cond": "小回り",
-   "dir": "+",
-   "source": "望田潤ブログ",
-   "n_art": 4,
-   "urls": [
-    "https://nas-quillo.hatenablog.com/entry/4218891f23ef5eb881dbbf8482f67714",
-    "https://nas-quillo.hatenablog.com/entry/8353700d6f80f3bb5ec0ab631f384dfa",
-    "https://nas-quillo.hatenablog.com/entry/c4ce8b62f11355cc72204c33eb0a5b96",
-    "https://nas-quillo.hatenablog.com/entry/e4dd6c8bb7edfcf425ae83e7102dff04"
-   ],
-   "n_run": 785,
-   "ae_in": 1.06,
-   "ae_out": 0.954,
-   "ratio": 1.11,
-   "ae_in_3": [
-    1.02,
-    1.08,
-    1.07
-   ],
-   "ratio_3": [
-    1.15,
-    1.18,
-    1.05
-   ],
-   "win_ret": 134.9
+   "win_ret": 94.7
   },
   {
    "entity": "クロフネ",
@@ -1256,8 +1174,8 @@
    ],
    "n_run": 466,
    "ae_in": 1.098,
-   "ae_out": 0.99,
-   "ratio": 1.109,
+   "ae_out": 0.989,
+   "ratio": 1.11,
    "ae_in_3": [
     1.05,
     1.2,
@@ -1271,33 +1189,59 @@
    "win_ret": 93.3
   },
   {
-   "entity": "ドレフォン",
-   "cond": "大箱",
+   "entity": "エルコンドルパサー",
+   "cond": "ダート",
    "dir": "+",
    "source": "望田潤ブログ",
-   "n_art": 5,
+   "n_art": 3,
    "urls": [
-    "https://nas-quillo.hatenablog.com/entry/2026/05/17/092351",
-    "https://nas-quillo.hatenablog.com/entry/8c783e4c8607a643693ee7722456bb85",
-    "https://nas-quillo.hatenablog.com/entry/901158f0637035194dc082a3bdda79f3",
-    "https://nas-quillo.hatenablog.com/entry/c5ded1357d74f6ec514c0ffe6c7969e0",
-    "https://nas-quillo.hatenablog.com/entry/ee6e1de13284d7992eb50cfb457b34bb"
+    "https://nas-quillo.hatenablog.com/entry/2f979776aaa0258a1e7c5b259f81beba",
+    "https://nas-quillo.hatenablog.com/entry/bbab2832dfd95b26111e8a08292a6097",
+    "https://nas-quillo.hatenablog.com/entry/c89fc33789baf7beab2e808d111b1855"
    ],
-   "n_run": 506,
-   "ae_in": 1.173,
-   "ae_out": 1.058,
-   "ratio": 1.109,
+   "n_run": 975,
+   "ae_in": 1.064,
+   "ae_out": 0.958,
+   "ratio": 1.11,
    "ae_in_3": [
-    1.15,
-    1.17,
-    1.19
+    1.06,
+    1.06,
+    1.07
    ],
    "ratio_3": [
-    1.16,
-    1.05,
-    1.1
+    1.18,
+    1.03,
+    1.08
    ],
-   "win_ret": 82.4
+   "win_ret": 97.9
+  },
+  {
+   "entity": "ヨハネスブルグ（3代以内）",
+   "cond": "小回り",
+   "dir": "+",
+   "source": "望田潤ブログ",
+   "n_art": 4,
+   "urls": [
+    "https://nas-quillo.hatenablog.com/entry/4218891f23ef5eb881dbbf8482f67714",
+    "https://nas-quillo.hatenablog.com/entry/8353700d6f80f3bb5ec0ab631f384dfa",
+    "https://nas-quillo.hatenablog.com/entry/c4ce8b62f11355cc72204c33eb0a5b96",
+    "https://nas-quillo.hatenablog.com/entry/e4dd6c8bb7edfcf425ae83e7102dff04"
+   ],
+   "n_run": 785,
+   "ae_in": 1.06,
+   "ae_out": 0.957,
+   "ratio": 1.108,
+   "ae_in_3": [
+    1.02,
+    1.08,
+    1.07
+   ],
+   "ratio_3": [
+    1.15,
+    1.18,
+    1.05
+   ],
+   "win_ret": 134.9
   },
   {
    "entity": "パイロ",
@@ -1310,10 +1254,10 @@
     "https://nas-quillo.hatenablog.com/entry/654ae5ceadd30997cc329d9815f44095",
     "https://nas-quillo.hatenablog.com/entry/72b5fa64ab6836ce9aecb28764acd4b7"
    ],
-   "n_run": 757,
-   "ae_in": 1.102,
+   "n_run": 759,
+   "ae_in": 1.101,
    "ae_out": 0.999,
-   "ratio": 1.103,
+   "ratio": 1.102,
    "ae_in_3": [
     1.1,
     1.15,
@@ -1324,7 +1268,7 @@
     1.29,
     1.04
    ],
-   "win_ret": 147.9
+   "win_ret": 147.5
   },
   {
    "entity": "エルコンドルパサー（3代以内）",
@@ -1368,48 +1312,21 @@
     "https://nas-quillo.hatenablog.com/entry/4c03af3c0eee1ba2fefcbaab6590cd27",
     "https://nas-quillo.hatenablog.com/entry/4ff00214ace1c917e6cc39b7ace27e81"
    ],
-   "n_run": 1422,
-   "ae_in": 1.075,
-   "ae_out": 0.976,
+   "n_run": 1430,
+   "ae_in": 1.074,
+   "ae_out": 0.975,
    "ratio": 1.101,
    "ae_in_3": [
     1.08,
     1.01,
-    1.1
+    1.09
    ],
    "ratio_3": [
     1.14,
     1.06,
     1.05
    ],
-   "win_ret": 102.3
-  },
-  {
-   "entity": "ハービンジャー",
-   "cond": "早熟",
-   "dir": "+",
-   "source": "望田潤ブログ",
-   "n_art": 3,
-   "urls": [
-    "https://nas-quillo.hatenablog.com/entry/17785c57067867d6bc9a2281b03f3a88",
-    "https://nas-quillo.hatenablog.com/entry/9bf746e1942b4140661425569f557117",
-    "https://nas-quillo.hatenablog.com/entry/f738b0015bc48b5a6a6ff7a3d5d0844c"
-   ],
-   "n_run": 980,
-   "ae_in": 1.066,
-   "ae_out": 0.968,
-   "ratio": 1.101,
-   "ae_in_3": [
-    1.04,
-    1.07,
-    1.11
-   ],
-   "ratio_3": [
-    1.03,
-    1.11,
-    1.2
-   ],
-   "win_ret": 71.2
+   "win_ret": 101.7
   },
   {
    "entity": "Capote",
@@ -1440,115 +1357,60 @@
    "win_ret": 64.7
   },
   {
-   "entity": "Miswaki",
-   "cond": "長距離",
+   "entity": "ハービンジャー",
+   "cond": "早熟",
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 3,
    "urls": [
-    "https://nas-quillo.hatenablog.com/entry/1e32f2ebb4538174f83b24f7cb6aac0a",
-    "https://nas-quillo.hatenablog.com/entry/6fbbae6d3ee9dc3582047e99e9cec7bd",
-    "https://nas-quillo.hatenablog.com/entry/a933fc5ce93434cb9da49d40f0879d18"
+    "https://nas-quillo.hatenablog.com/entry/17785c57067867d6bc9a2281b03f3a88",
+    "https://nas-quillo.hatenablog.com/entry/9bf746e1942b4140661425569f557117",
+    "https://nas-quillo.hatenablog.com/entry/f738b0015bc48b5a6a6ff7a3d5d0844c"
    ],
-   "n_run": 840,
-   "ae_in": 1.088,
-   "ae_out": 0.989,
+   "n_run": 981,
+   "ae_in": 1.064,
+   "ae_out": 0.967,
    "ratio": 1.1,
    "ae_in_3": [
     1.04,
-    1.08,
-    1.15
+    1.07,
+    1.1
    ],
    "ratio_3": [
     1.03,
     1.11,
-    1.18
+    1.2
    ],
-   "win_ret": 79.2
+   "win_ret": 71.2
   },
   {
-   "entity": "父=ハーツクライ",
-   "cond": "持続",
-   "dir": "+",
-   "source": "望田潤ブログ",
-   "n_art": 8,
-   "urls": [
-    "https://nas-quillo.hatenablog.com/entry/06e7d7356fef33406f5a01bed6ef6733",
-    "https://nas-quillo.hatenablog.com/entry/0f4cfa80026577e83863f2fdab627bd3",
-    "https://nas-quillo.hatenablog.com/entry/5495a0c2f45b731260176d6cf9d70f65",
-    "https://nas-quillo.hatenablog.com/entry/615181796c8ec9ff181a801d345e89de",
-    "https://nas-quillo.hatenablog.com/entry/7d6260bca14cd4d458155a20f55a38ee"
-   ],
-   "n_run": 2038,
-   "ae_in": 1.019,
-   "ae_out": 0.927,
-   "ratio": 1.099,
-   "ae_in_3": [
-    1.02,
-    1.01,
-    1.04
-   ],
-   "ratio_3": [
-    1.08,
-    1.22,
-    1.1
-   ],
-   "win_ret": 67.6
-  },
-  {
-   "entity": "Storm Bird（クロス）",
+   "entity": "ドレフォン",
    "cond": "大箱",
    "dir": "+",
    "source": "望田潤ブログ",
-   "n_art": 3,
+   "n_art": 5,
    "urls": [
-    "https://nas-quillo.hatenablog.com/entry/03db7689fa13b90f1c030b5c1124cf7b",
-    "https://nas-quillo.hatenablog.com/entry/24bc5df79f1a6153d00aaf5386b30917",
-    "https://nas-quillo.hatenablog.com/entry/6d1aacd92fffe739e7df118123581761"
+    "https://nas-quillo.hatenablog.com/entry/2026/05/17/092351",
+    "https://nas-quillo.hatenablog.com/entry/8c783e4c8607a643693ee7722456bb85",
+    "https://nas-quillo.hatenablog.com/entry/901158f0637035194dc082a3bdda79f3",
+    "https://nas-quillo.hatenablog.com/entry/c5ded1357d74f6ec514c0ffe6c7969e0",
+    "https://nas-quillo.hatenablog.com/entry/ee6e1de13284d7992eb50cfb457b34bb"
    ],
-   "n_run": 920,
-   "ae_in": 1.124,
-   "ae_out": 1.024,
-   "ratio": 1.098,
+   "n_run": 512,
+   "ae_in": 1.165,
+   "ae_out": 1.06,
+   "ratio": 1.099,
    "ae_in_3": [
-    1.2,
-    1.12,
-    1.1
+    1.15,
+    1.17,
+    1.17
    ],
    "ratio_3": [
     1.16,
-    1.11,
+    1.05,
     1.08
    ],
-   "win_ret": 66.2
-  },
-  {
-   "entity": "ノーザンテースト（3代以内）",
-   "cond": "中山芝",
-   "dir": "+",
-   "source": "坂上明大の血統査定",
-   "n_art": 4,
-   "urls": [
-    "https://tospo-keiba.jp/sakagamiblood/52806",
-    "https://tospo-keiba.jp/sakagamiblood/57237",
-    "https://tospo-keiba.jp/sakagamiblood/66350",
-    "https://tospo-keiba.jp/sakagamiblood/70476"
-   ],
-   "n_run": 400,
-   "ae_in": 1.06,
-   "ae_out": 0.967,
-   "ratio": 1.097,
-   "ae_in_3": [
-    1.03,
-    1.18,
-    1.04
-   ],
-   "ratio_3": [
-    1.09,
-    1.17,
-    1.03
-   ],
-   "win_ret": 40.5
+   "win_ret": 81.4
   },
   {
    "entity": "Storm Cat",
@@ -1564,10 +1426,10 @@
     "https://tospo-keiba.jp/sakagamiblood/49846",
     "https://tospo-keiba.jp/sakagamiblood/49944"
    ],
-   "n_run": 4164,
-   "ae_in": 1.103,
+   "n_run": 4200,
+   "ae_in": 1.105,
    "ae_out": 1.006,
-   "ratio": 1.096,
+   "ratio": 1.099,
    "ae_in_3": [
     1.09,
     1.15,
@@ -1576,9 +1438,120 @@
    "ratio_3": [
     1.08,
     1.13,
+    1.11
+   ],
+   "win_ret": 84.4
+  },
+  {
+   "entity": "父=ハーツクライ",
+   "cond": "持続",
+   "dir": "+",
+   "source": "望田潤ブログ",
+   "n_art": 8,
+   "urls": [
+    "https://nas-quillo.hatenablog.com/entry/06e7d7356fef33406f5a01bed6ef6733",
+    "https://nas-quillo.hatenablog.com/entry/0f4cfa80026577e83863f2fdab627bd3",
+    "https://nas-quillo.hatenablog.com/entry/5495a0c2f45b731260176d6cf9d70f65",
+    "https://nas-quillo.hatenablog.com/entry/615181796c8ec9ff181a801d345e89de",
+    "https://nas-quillo.hatenablog.com/entry/7d6260bca14cd4d458155a20f55a38ee"
+   ],
+   "n_run": 2040,
+   "ae_in": 1.018,
+   "ae_out": 0.927,
+   "ratio": 1.098,
+   "ae_in_3": [
+    1.02,
+    1.01,
+    1.03
+   ],
+   "ratio_3": [
+    1.08,
+    1.22,
     1.1
    ],
-   "win_ret": 84.6
+   "win_ret": 67.6
+  },
+  {
+   "entity": "Miswaki",
+   "cond": "長距離",
+   "dir": "+",
+   "source": "望田潤ブログ",
+   "n_art": 3,
+   "urls": [
+    "https://nas-quillo.hatenablog.com/entry/1e32f2ebb4538174f83b24f7cb6aac0a",
+    "https://nas-quillo.hatenablog.com/entry/6fbbae6d3ee9dc3582047e99e9cec7bd",
+    "https://nas-quillo.hatenablog.com/entry/a933fc5ce93434cb9da49d40f0879d18"
+   ],
+   "n_run": 846,
+   "ae_in": 1.086,
+   "ae_out": 0.99,
+   "ratio": 1.098,
+   "ae_in_3": [
+    1.04,
+    1.08,
+    1.14
+   ],
+   "ratio_3": [
+    1.03,
+    1.11,
+    1.17
+   ],
+   "win_ret": 78.6
+  },
+  {
+   "entity": "Storm Bird（クロス）",
+   "cond": "大箱",
+   "dir": "+",
+   "source": "望田潤ブログ",
+   "n_art": 3,
+   "urls": [
+    "https://nas-quillo.hatenablog.com/entry/03db7689fa13b90f1c030b5c1124cf7b",
+    "https://nas-quillo.hatenablog.com/entry/24bc5df79f1a6153d00aaf5386b30917",
+    "https://nas-quillo.hatenablog.com/entry/6d1aacd92fffe739e7df118123581761"
+   ],
+   "n_run": 932,
+   "ae_in": 1.124,
+   "ae_out": 1.024,
+   "ratio": 1.098,
+   "ae_in_3": [
+    1.2,
+    1.12,
+    1.1
+   ],
+   "ratio_3": [
+    1.16,
+    1.11,
+    1.08
+   ],
+   "win_ret": 66.3
+  },
+  {
+   "entity": "ノーザンテースト（3代以内）",
+   "cond": "中山芝",
+   "dir": "+",
+   "source": "坂上明大の血統査定",
+   "n_art": 4,
+   "urls": [
+    "https://tospo-keiba.jp/sakagamiblood/52806",
+    "https://tospo-keiba.jp/sakagamiblood/57237",
+    "https://tospo-keiba.jp/sakagamiblood/66350",
+    "https://tospo-keiba.jp/sakagamiblood/70476"
+   ],
+   "n_run": 400,
+   "ae_in": 1.06,
+   "ae_out": 0.966,
+   "ratio": 1.098,
+   "ae_in_3": [
+    1.03,
+    1.18,
+    1.04
+   ],
+   "ratio_3": [
+    1.09,
+    1.17,
+    1.03
+   ],
+   "win_ret": 40.5
   },
   {
    "entity": "Graustark",
@@ -1593,9 +1566,9 @@
     "https://tospo-keiba.jp/sakagamiblood/73418",
     "https://tospo-keiba.jp/sakagamiblood/76588"
    ],
-   "n_run": 1183,
+   "n_run": 1187,
    "ae_in": 1.083,
-   "ae_out": 0.988,
+   "ae_out": 0.989,
    "ratio": 1.096,
    "ae_in_3": [
     1.06,
@@ -1607,7 +1580,37 @@
     1.06,
     1.21
    ],
-   "win_ret": 79.5
+   "win_ret": 79.2
+  },
+  {
+   "entity": "ハービンジャー",
+   "cond": "小回り",
+   "dir": "+",
+   "source": "望田潤ブログ・坂上明大の血統査定",
+   "n_art": 51,
+   "urls": [
+    "https://nas-quillo.hatenablog.com/entry/042f53631a81872f8f859ad2ddfea8cf",
+    "https://nas-quillo.hatenablog.com/entry/098494bb18c6ed83bfd56c847180b67e",
+    "https://nas-quillo.hatenablog.com/entry/199f92eab0ea5275b18305285445302b",
+    "https://nas-quillo.hatenablog.com/entry/1e31e40896b5d322e6ad99185077fb1d",
+    "https://nas-quillo.hatenablog.com/entry/2025/11/30/093303",
+    "https://tospo-keiba.jp/sakagamiblood/50121"
+   ],
+   "n_run": 1693,
+   "ae_in": 1.048,
+   "ae_out": 0.957,
+   "ratio": 1.095,
+   "ae_in_3": [
+    1.03,
+    1.08,
+    1.05
+   ],
+   "ratio_3": [
+    1.02,
+    1.17,
+    1.19
+   ],
+   "win_ret": 71.9
   },
   {
    "entity": "父=ディープインパクト",
@@ -1652,9 +1655,9 @@
     "https://nas-quillo.hatenablog.com/entry/502a29d055461f7b5fe7b511ff23390b",
     "https://nas-quillo.hatenablog.com/entry/5e2fe4d0eb8e078488fa899a56e5e1fa"
    ],
-   "n_run": 685,
-   "ae_in": 1.127,
-   "ae_out": 1.03,
+   "n_run": 686,
+   "ae_in": 1.126,
+   "ae_out": 1.028,
    "ratio": 1.095,
    "ae_in_3": [
     1.12,
@@ -1666,7 +1669,34 @@
     1.25,
     1.05
    ],
-   "win_ret": 58.9
+   "win_ret": 58.8
+  },
+  {
+   "entity": "リオンディーズ",
+   "cond": "ダート",
+   "dir": "+",
+   "source": "望田潤ブログ",
+   "n_art": 3,
+   "urls": [
+    "https://nas-quillo.hatenablog.com/entry/37aad44a33eabe9a075f5a09fda694ac",
+    "https://nas-quillo.hatenablog.com/entry/5e0f4030e289707d19f7a6a1f16e84e7",
+    "https://nas-quillo.hatenablog.com/entry/b7a7d42f722f95c229174c3ae459795e"
+   ],
+   "n_run": 827,
+   "ae_in": 1.083,
+   "ae_out": 0.99,
+   "ratio": 1.095,
+   "ae_in_3": [
+    1.01,
+    1.1,
+    1.16
+   ],
+   "ratio_3": [
+    1.02,
+    1.1,
+    1.17
+   ],
+   "win_ret": 59.1
   },
   {
    "entity": "サンデーサイレンス（クロス）",
@@ -1682,10 +1712,10 @@
     "https://nas-quillo.hatenablog.com/entry/26bf925f5282b2e79096f81db56e0df9",
     "https://tospo-keiba.jp/sakagamiblood/50965"
    ],
-   "n_run": 1927,
-   "ae_in": 1.082,
+   "n_run": 1939,
+   "ae_in": 1.081,
    "ae_out": 0.989,
-   "ratio": 1.094,
+   "ratio": 1.093,
    "ae_in_3": [
     1.08,
     1.07,
@@ -1696,7 +1726,7 @@
     1.08,
     1.08
    ],
-   "win_ret": 70.1
+   "win_ret": 69.6
   },
   {
    "entity": "エアグルーヴ（3代以内）",
@@ -1711,107 +1741,21 @@
     "https://nas-quillo.hatenablog.com/entry/29da66ef713593db9bcd38657fe2f6f9",
     "https://nas-quillo.hatenablog.com/entry/68922eaa77d32c048ed16338c355b909"
    ],
-   "n_run": 2504,
-   "ae_in": 1.05,
+   "n_run": 2516,
+   "ae_in": 1.048,
    "ae_out": 0.96,
-   "ratio": 1.094,
+   "ratio": 1.092,
    "ae_in_3": [
     1.08,
     1.02,
-    1.01
+    1.0
    ],
    "ratio_3": [
     1.12,
     1.03,
-    1.1
-   ],
-   "win_ret": 76.3
-  },
-  {
-   "entity": "リオンディーズ",
-   "cond": "ダート",
-   "dir": "+",
-   "source": "望田潤ブログ",
-   "n_art": 3,
-   "urls": [
-    "https://nas-quillo.hatenablog.com/entry/37aad44a33eabe9a075f5a09fda694ac",
-    "https://nas-quillo.hatenablog.com/entry/5e0f4030e289707d19f7a6a1f16e84e7",
-    "https://nas-quillo.hatenablog.com/entry/b7a7d42f722f95c229174c3ae459795e"
-   ],
-   "n_run": 827,
-   "ae_in": 1.083,
-   "ae_out": 0.991,
-   "ratio": 1.094,
-   "ae_in_3": [
-    1.01,
-    1.09,
-    1.16
-   ],
-   "ratio_3": [
-    1.02,
-    1.1,
-    1.17
-   ],
-   "win_ret": 59.1
-  },
-  {
-   "entity": "サンデーサイレンス（クロス）",
-   "cond": "東京芝",
-   "dir": "+",
-   "source": "坂上明大の血統査定",
-   "n_art": 12,
-   "urls": [
-    "https://tospo-keiba.jp/sakagamiblood/50134",
-    "https://tospo-keiba.jp/sakagamiblood/51881",
-    "https://tospo-keiba.jp/sakagamiblood/54976",
-    "https://tospo-keiba.jp/sakagamiblood/57482",
-    "https://tospo-keiba.jp/sakagamiblood/59079"
-   ],
-   "n_run": 2057,
-   "ae_in": 1.081,
-   "ae_out": 0.989,
-   "ratio": 1.093,
-   "ae_in_3": [
-    1.07,
-    1.08,
     1.09
    ],
-   "ratio_3": [
-    1.11,
-    1.09,
-    1.08
-   ],
-   "win_ret": 91.8
-  },
-  {
-   "entity": "ハービンジャー",
-   "cond": "小回り",
-   "dir": "+",
-   "source": "望田潤ブログ・坂上明大の血統査定",
-   "n_art": 51,
-   "urls": [
-    "https://nas-quillo.hatenablog.com/entry/042f53631a81872f8f859ad2ddfea8cf",
-    "https://nas-quillo.hatenablog.com/entry/098494bb18c6ed83bfd56c847180b67e",
-    "https://nas-quillo.hatenablog.com/entry/199f92eab0ea5275b18305285445302b",
-    "https://nas-quillo.hatenablog.com/entry/1e31e40896b5d322e6ad99185077fb1d",
-    "https://nas-quillo.hatenablog.com/entry/2025/11/30/093303",
-    "https://tospo-keiba.jp/sakagamiblood/50121"
-   ],
-   "n_run": 1693,
-   "ae_in": 1.048,
-   "ae_out": 0.959,
-   "ratio": 1.092,
-   "ae_in_3": [
-    1.03,
-    1.08,
-    1.05
-   ],
-   "ratio_3": [
-    1.02,
-    1.17,
-    1.18
-   ],
-   "win_ret": 71.9
+   "win_ret": 75.9
   },
   {
    "entity": "父=ディープインパクト",
@@ -1843,92 +1787,6 @@
    "win_ret": 72.1
   },
   {
-   "entity": "マンハッタンカフェ",
-   "cond": "小回り",
-   "dir": "+",
-   "source": "望田潤ブログ",
-   "n_art": 22,
-   "urls": [
-    "https://nas-quillo.hatenablog.com/entry/0849d64e9c0a19d9481758dd0864fd4f",
-    "https://nas-quillo.hatenablog.com/entry/2025/09/27/091929",
-    "https://nas-quillo.hatenablog.com/entry/2026/01/24/092148",
-    "https://nas-quillo.hatenablog.com/entry/2026/03/14/092352",
-    "https://nas-quillo.hatenablog.com/entry/2841c90bf69193355af31a280bb17b0f"
-   ],
-   "n_run": 1803,
-   "ae_in": 1.114,
-   "ae_out": 1.021,
-   "ratio": 1.091,
-   "ae_in_3": [
-    1.14,
-    1.22,
-    1.02
-   ],
-   "ratio_3": [
-    1.12,
-    1.09,
-    1.04
-   ],
-   "win_ret": 64.3
-  },
-  {
-   "entity": "サンデーサイレンス（クロス）",
-   "cond": "瞬発",
-   "dir": "+",
-   "source": "望田潤ブログ・坂上明大の血統査定",
-   "n_art": 37,
-   "urls": [
-    "https://nas-quillo.hatenablog.com/entry/2fcdaad5d50cf366c53932bc6dcc38fa",
-    "https://nas-quillo.hatenablog.com/entry/34fe29a192ad99bcc3b7444801cd2230",
-    "https://nas-quillo.hatenablog.com/entry/8353700d6f80f3bb5ec0ab631f384dfa",
-    "https://nas-quillo.hatenablog.com/entry/cb4605df72f9b7caf415afa5b2cbdb3f",
-    "https://nas-quillo.hatenablog.com/entry/d3016326f79532df43fd459bfe2edc0a",
-    "https://tospo-keiba.jp/sakagamiblood/50684"
-   ],
-   "n_run": 3293,
-   "ae_in": 1.071,
-   "ae_out": 0.982,
-   "ratio": 1.09,
-   "ae_in_3": [
-    1.02,
-    1.07,
-    1.11
-   ],
-   "ratio_3": [
-    1.05,
-    1.09,
-    1.11
-   ],
-   "win_ret": 76.0
-  },
-  {
-   "entity": "ダイナカール（3代以内）",
-   "cond": "長距離",
-   "dir": "+",
-   "source": "望田潤ブログ",
-   "n_art": 3,
-   "urls": [
-    "https://nas-quillo.hatenablog.com/entry/1a341b57b423aa06e7d2b283fc243ae1",
-    "https://nas-quillo.hatenablog.com/entry/55256479c981b5c2b7bbf8a61eab1770",
-    "https://nas-quillo.hatenablog.com/entry/7c5896a1e266aedd2a8d7ad626ad6460"
-   ],
-   "n_run": 607,
-   "ae_in": 1.055,
-   "ae_out": 0.968,
-   "ratio": 1.09,
-   "ae_in_3": [
-    1.04,
-    1.17,
-    1.02
-   ],
-   "ratio_3": [
-    1.08,
-    1.15,
-    1.11
-   ],
-   "win_ret": 53.9
-  },
-  {
    "entity": "デインヒル（3代以内）",
    "cond": "小回り",
    "dir": "+",
@@ -1944,8 +1802,8 @@
    ],
    "n_run": 3635,
    "ae_in": 1.076,
-   "ae_out": 0.989,
-   "ratio": 1.088,
+   "ae_out": 0.986,
+   "ratio": 1.091,
    "ae_in_3": [
     1.1,
     1.02,
@@ -1954,39 +1812,36 @@
    "ratio_3": [
     1.1,
     1.13,
-    1.04
+    1.05
    ],
    "win_ret": 76.2
   },
   {
-   "entity": "ノーザンテースト（3代以内）",
-   "cond": "道悪",
+   "entity": "Miswaki（3代以内）",
+   "cond": "牝馬",
    "dir": "+",
-   "source": "望田潤ブログ・坂上明大の血統査定",
-   "n_art": 19,
+   "source": "望田潤ブログ",
+   "n_art": 3,
    "urls": [
-    "https://nas-quillo.hatenablog.com/entry/00c8fe0e7cc4eff282345b56ab76a450",
-    "https://nas-quillo.hatenablog.com/entry/00d35f3805578829d2a24e1330e04523",
-    "https://nas-quillo.hatenablog.com/entry/0a926d2849582aad0bf63a3c60bbe6b2",
-    "https://nas-quillo.hatenablog.com/entry/25846e5beabc09490188a348a37e9b62",
-    "https://nas-quillo.hatenablog.com/entry/2fcdaad5d50cf366c53932bc6dcc38fa",
-    "https://tospo-keiba.jp/sakagamiblood/51276"
+    "https://nas-quillo.hatenablog.com/entry/2025/10/23/105723",
+    "https://nas-quillo.hatenablog.com/entry/b461b51843e5b631ca8beb329284a2e1",
+    "https://nas-quillo.hatenablog.com/entry/c7dfd76a05d46030e2680de7345a367a"
    ],
-   "n_run": 1359,
-   "ae_in": 1.037,
-   "ae_out": 0.953,
-   "ratio": 1.088,
+   "n_run": 428,
+   "ae_in": 1.061,
+   "ae_out": 0.973,
+   "ratio": 1.091,
    "ae_in_3": [
-    1.02,
-    1.06,
-    1.11
+    1.05,
+    1.14,
+    1.01
    ],
    "ratio_3": [
-    1.09,
-    1.04,
-    1.13
+    1.05,
+    1.24,
+    1.07
    ],
-   "win_ret": 75.0
+   "win_ret": 84.0
   },
   {
    "entity": "父=ロードカナロア",
@@ -2002,165 +1857,166 @@
     "https://nas-quillo.hatenablog.com/entry/d6e63822581c55d98feb7763bfa9256e",
     "https://tospo-keiba.jp/sakagamiblood/50447"
    ],
-   "n_run": 1465,
-   "ae_in": 1.074,
-   "ae_out": 0.99,
-   "ratio": 1.085,
+   "n_run": 1472,
+   "ae_in": 1.076,
+   "ae_out": 0.989,
+   "ratio": 1.088,
    "ae_in_3": [
-    1.02,
+    1.01,
     1.13,
     1.14
    ],
    "ratio_3": [
     1.02,
     1.17,
-    1.14
+    1.15
    ],
    "win_ret": 74.6
   },
   {
-   "entity": "Nureyev（クロス）",
+   "entity": "マンハッタンカフェ",
+   "cond": "小回り",
+   "dir": "+",
+   "source": "望田潤ブログ",
+   "n_art": 22,
+   "urls": [
+    "https://nas-quillo.hatenablog.com/entry/0849d64e9c0a19d9481758dd0864fd4f",
+    "https://nas-quillo.hatenablog.com/entry/2025/09/27/091929",
+    "https://nas-quillo.hatenablog.com/entry/2026/01/24/092148",
+    "https://nas-quillo.hatenablog.com/entry/2026/03/14/092352",
+    "https://nas-quillo.hatenablog.com/entry/2841c90bf69193355af31a280bb17b0f"
+   ],
+   "n_run": 1803,
+   "ae_in": 1.114,
+   "ae_out": 1.025,
+   "ratio": 1.087,
+   "ae_in_3": [
+    1.14,
+    1.22,
+    1.02
+   ],
+   "ratio_3": [
+    1.12,
+    1.09,
+    1.02
+   ],
+   "win_ret": 64.3
+  },
+  {
+   "entity": "ノーザンテースト（3代以内）",
+   "cond": "道悪",
+   "dir": "+",
+   "source": "望田潤ブログ・坂上明大の血統査定",
+   "n_art": 19,
+   "urls": [
+    "https://nas-quillo.hatenablog.com/entry/00c8fe0e7cc4eff282345b56ab76a450",
+    "https://nas-quillo.hatenablog.com/entry/00d35f3805578829d2a24e1330e04523",
+    "https://nas-quillo.hatenablog.com/entry/0a926d2849582aad0bf63a3c60bbe6b2",
+    "https://nas-quillo.hatenablog.com/entry/25846e5beabc09490188a348a37e9b62",
+    "https://nas-quillo.hatenablog.com/entry/2fcdaad5d50cf366c53932bc6dcc38fa",
+    "https://tospo-keiba.jp/sakagamiblood/51276"
+   ],
+   "n_run": 1360,
+   "ae_in": 1.035,
+   "ae_out": 0.952,
+   "ratio": 1.087,
+   "ae_in_3": [
+    1.02,
+    1.06,
+    1.1
+   ],
+   "ratio_3": [
+    1.09,
+    1.04,
+    1.12
+   ],
+   "win_ret": 74.9
+  },
+  {
+   "entity": "サンデーサイレンス（クロス）",
    "cond": "瞬発",
    "dir": "+",
    "source": "望田潤ブログ・坂上明大の血統査定",
-   "n_art": 11,
+   "n_art": 37,
    "urls": [
-    "https://nas-quillo.hatenablog.com/entry/10ee515fb7c638b0cab2f7aa827c0e4f",
-    "https://nas-quillo.hatenablog.com/entry/314c930e6ea605d6b5ebe63cf0c9b0cd",
-    "https://nas-quillo.hatenablog.com/entry/73c9d8f3da0cf49adacfe1c738cb30fc",
-    "https://nas-quillo.hatenablog.com/entry/956e1717bf0053f9d291ff2f1a3753cb",
-    "https://tospo-keiba.jp/sakagamiblood/51881",
-    "https://tospo-keiba.jp/sakagamiblood/54217"
+    "https://nas-quillo.hatenablog.com/entry/2fcdaad5d50cf366c53932bc6dcc38fa",
+    "https://nas-quillo.hatenablog.com/entry/34fe29a192ad99bcc3b7444801cd2230",
+    "https://nas-quillo.hatenablog.com/entry/8353700d6f80f3bb5ec0ab631f384dfa",
+    "https://nas-quillo.hatenablog.com/entry/cb4605df72f9b7caf415afa5b2cbdb3f",
+    "https://nas-quillo.hatenablog.com/entry/d3016326f79532df43fd459bfe2edc0a",
+    "https://tospo-keiba.jp/sakagamiblood/50684"
    ],
-   "n_run": 796,
-   "ae_in": 1.073,
-   "ae_out": 0.99,
-   "ratio": 1.084,
+   "n_run": 3324,
+   "ae_in": 1.068,
+   "ae_out": 0.982,
+   "ratio": 1.087,
    "ae_in_3": [
+    1.02,
+    1.07,
+    1.1
+   ],
+   "ratio_3": [
+    1.05,
     1.09,
-    1.04,
-    1.07
+    1.11
    ],
-   "ratio_3": [
-    1.1,
-    1.08,
-    1.08
-   ],
-   "win_ret": 46.5
+   "win_ret": 75.3
   },
   {
-   "entity": "Wild Again",
-   "cond": "大箱",
-   "dir": "+",
-   "source": "望田潤ブログ",
-   "n_art": 4,
-   "urls": [
-    "https://nas-quillo.hatenablog.com/entry/054617756f66e564cc5eade39a84363f",
-    "https://nas-quillo.hatenablog.com/entry/1f44a0dcca0e1bd0e1ee9d23f0f4187f",
-    "https://nas-quillo.hatenablog.com/entry/d3274059c970564c8a23a1514c0c4841",
-    "https://nas-quillo.hatenablog.com/entry/ee3f82c911a7684ed6d0300a46be9233"
-   ],
-   "n_run": 1337,
-   "ae_in": 1.07,
-   "ae_out": 0.988,
-   "ratio": 1.084,
-   "ae_in_3": [
-    1.06,
-    1.01,
-    1.13
-   ],
-   "ratio_3": [
-    1.06,
-    1.0,
-    1.18
-   ],
-   "win_ret": 118.3
-  },
-  {
-   "entity": "Miswaki（3代以内）",
-   "cond": "牝馬",
+   "entity": "ダイナカール（3代以内）",
+   "cond": "長距離",
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 3,
    "urls": [
-    "https://nas-quillo.hatenablog.com/entry/2025/10/23/105723",
-    "https://nas-quillo.hatenablog.com/entry/b461b51843e5b631ca8beb329284a2e1",
-    "https://nas-quillo.hatenablog.com/entry/c7dfd76a05d46030e2680de7345a367a"
+    "https://nas-quillo.hatenablog.com/entry/1a341b57b423aa06e7d2b283fc243ae1",
+    "https://nas-quillo.hatenablog.com/entry/55256479c981b5c2b7bbf8a61eab1770",
+    "https://nas-quillo.hatenablog.com/entry/7c5896a1e266aedd2a8d7ad626ad6460"
    ],
-   "n_run": 428,
-   "ae_in": 1.061,
-   "ae_out": 0.98,
-   "ratio": 1.083,
+   "n_run": 609,
+   "ae_in": 1.052,
+   "ae_out": 0.968,
+   "ratio": 1.087,
    "ae_in_3": [
-    1.05,
-    1.14,
+    1.04,
+    1.17,
     1.01
    ],
    "ratio_3": [
-    1.05,
-    1.24,
-    1.04
+    1.08,
+    1.15,
+    1.09
    ],
-   "win_ret": 84.0
+   "win_ret": 53.7
   },
   {
-   "entity": "Secretariat（クロス）",
-   "cond": "道悪",
+   "entity": "サンデーサイレンス（クロス）",
+   "cond": "東京芝",
    "dir": "+",
-   "source": "望田潤ブログ",
-   "n_art": 5,
+   "source": "坂上明大の血統査定",
+   "n_art": 12,
    "urls": [
-    "https://nas-quillo.hatenablog.com/entry/10097f11a4980006910ac454f96e20c5",
-    "https://nas-quillo.hatenablog.com/entry/507af7b529e7a85a4ae0a1e450f823f5",
-    "https://nas-quillo.hatenablog.com/entry/b7c3f4ad13aecb7cd719036f848c514a",
-    "https://nas-quillo.hatenablog.com/entry/d13e767891778e17d7524477a6b542d4",
-    "https://nas-quillo.hatenablog.com/entry/eff1b5c672c516c11e6f702c3206c994"
+    "https://tospo-keiba.jp/sakagamiblood/50134",
+    "https://tospo-keiba.jp/sakagamiblood/51881",
+    "https://tospo-keiba.jp/sakagamiblood/54976",
+    "https://tospo-keiba.jp/sakagamiblood/57482",
+    "https://tospo-keiba.jp/sakagamiblood/59079"
    ],
-   "n_run": 1487,
-   "ae_in": 1.05,
-   "ae_out": 0.97,
-   "ratio": 1.082,
+   "n_run": 2096,
+   "ae_in": 1.074,
+   "ae_out": 0.989,
+   "ratio": 1.086,
    "ae_in_3": [
     1.07,
-    1.04,
-    1.0
-   ],
-   "ratio_3": [
-    1.1,
-    1.06,
-    1.04
-   ],
-   "win_ret": 69.1
-  },
-  {
-   "entity": "Danzig",
-   "cond": "瞬発",
-   "dir": "+",
-   "source": "望田潤ブログ・坂上明大の血統査定",
-   "n_art": 10,
-   "urls": [
-    "https://nas-quillo.hatenablog.com/entry/120fb3108cf2cf506361949ca5baa80d",
-    "https://nas-quillo.hatenablog.com/entry/314c930e6ea605d6b5ebe63cf0c9b0cd",
-    "https://nas-quillo.hatenablog.com/entry/5356dd034d0060207e5326b9d1b8888a",
-    "https://nas-quillo.hatenablog.com/entry/58eec4ee8ddea709c8fd65152fe4ae48",
-    "https://tospo-keiba.jp/sakagamiblood/49944",
-    "https://tospo-keiba.jp/sakagamiblood/56953"
-   ],
-   "n_run": 5303,
-   "ae_in": 1.07,
-   "ae_out": 0.989,
-   "ratio": 1.082,
-   "ae_in_3": [
-    1.1,
-    1.05,
-    1.05
+    1.08,
+    1.08
    ],
    "ratio_3": [
     1.11,
-    1.06,
-    1.05
+    1.09,
+    1.07
    ],
-   "win_ret": 78.5
+   "win_ret": 90.4
   },
   {
    "entity": "Dansili",
@@ -2176,8 +2032,8 @@
    ],
    "n_run": 1959,
    "ae_in": 1.07,
-   "ae_out": 0.989,
-   "ratio": 1.082,
+   "ae_out": 0.986,
+   "ratio": 1.085,
    "ae_in_3": [
     1.06,
     1.09,
@@ -2186,9 +2042,211 @@
    "ratio_3": [
     1.03,
     1.17,
-    1.12
+    1.13
    ],
    "win_ret": 75.6
+  },
+  {
+   "entity": "ロードカナロア",
+   "cond": "大箱",
+   "dir": "+",
+   "source": "望田潤ブログ・坂上明大の血統査定",
+   "n_art": 44,
+   "urls": [
+    "https://nas-quillo.hatenablog.com/entry/1007e781f9f7d738ede6d17f458232e5",
+    "https://nas-quillo.hatenablog.com/entry/10aa3b8ab61018de37d8182d14389a6e",
+    "https://nas-quillo.hatenablog.com/entry/1d1ad67c554833a2390ba6ba2aeb4818",
+    "https://nas-quillo.hatenablog.com/entry/1d8d35fec579889a1ca1a09f05864c8c",
+    "https://nas-quillo.hatenablog.com/entry/2025/11/16/100901",
+    "https://tospo-keiba.jp/sakagamiblood/50447"
+   ],
+   "n_run": 1863,
+   "ae_in": 1.072,
+   "ae_out": 0.99,
+   "ratio": 1.083,
+   "ae_in_3": [
+    1.02,
+    1.16,
+    1.08
+   ],
+   "ratio_3": [
+    1.03,
+    1.22,
+    1.08
+   ],
+   "win_ret": 82.7
+  },
+  {
+   "entity": "Nureyev（クロス）",
+   "cond": "瞬発",
+   "dir": "+",
+   "source": "望田潤ブログ・坂上明大の血統査定",
+   "n_art": 11,
+   "urls": [
+    "https://nas-quillo.hatenablog.com/entry/10ee515fb7c638b0cab2f7aa827c0e4f",
+    "https://nas-quillo.hatenablog.com/entry/314c930e6ea605d6b5ebe63cf0c9b0cd",
+    "https://nas-quillo.hatenablog.com/entry/73c9d8f3da0cf49adacfe1c738cb30fc",
+    "https://nas-quillo.hatenablog.com/entry/956e1717bf0053f9d291ff2f1a3753cb",
+    "https://tospo-keiba.jp/sakagamiblood/51881",
+    "https://tospo-keiba.jp/sakagamiblood/54217"
+   ],
+   "n_run": 799,
+   "ae_in": 1.072,
+   "ae_out": 0.989,
+   "ratio": 1.083,
+   "ae_in_3": [
+    1.09,
+    1.04,
+    1.07
+   ],
+   "ratio_3": [
+    1.09,
+    1.08,
+    1.07
+   ],
+   "win_ret": 46.3
+  },
+  {
+   "entity": "Wild Again",
+   "cond": "大箱",
+   "dir": "+",
+   "source": "望田潤ブログ",
+   "n_art": 4,
+   "urls": [
+    "https://nas-quillo.hatenablog.com/entry/054617756f66e564cc5eade39a84363f",
+    "https://nas-quillo.hatenablog.com/entry/1f44a0dcca0e1bd0e1ee9d23f0f4187f",
+    "https://nas-quillo.hatenablog.com/entry/d3274059c970564c8a23a1514c0c4841",
+    "https://nas-quillo.hatenablog.com/entry/ee3f82c911a7684ed6d0300a46be9233"
+   ],
+   "n_run": 1343,
+   "ae_in": 1.069,
+   "ae_out": 0.987,
+   "ratio": 1.083,
+   "ae_in_3": [
+    1.06,
+    1.01,
+    1.12
+   ],
+   "ratio_3": [
+    1.06,
+    1.0,
+    1.18
+   ],
+   "win_ret": 117.7
+  },
+  {
+   "entity": "Danzig",
+   "cond": "瞬発",
+   "dir": "+",
+   "source": "望田潤ブログ・坂上明大の血統査定",
+   "n_art": 10,
+   "urls": [
+    "https://nas-quillo.hatenablog.com/entry/120fb3108cf2cf506361949ca5baa80d",
+    "https://nas-quillo.hatenablog.com/entry/314c930e6ea605d6b5ebe63cf0c9b0cd",
+    "https://nas-quillo.hatenablog.com/entry/5356dd034d0060207e5326b9d1b8888a",
+    "https://nas-quillo.hatenablog.com/entry/58eec4ee8ddea709c8fd65152fe4ae48",
+    "https://tospo-keiba.jp/sakagamiblood/49944",
+    "https://tospo-keiba.jp/sakagamiblood/56953"
+   ],
+   "n_run": 5334,
+   "ae_in": 1.071,
+   "ae_out": 0.989,
+   "ratio": 1.083,
+   "ae_in_3": [
+    1.1,
+    1.05,
+    1.05
+   ],
+   "ratio_3": [
+    1.11,
+    1.06,
+    1.06
+   ],
+   "win_ret": 78.2
+  },
+  {
+   "entity": "ジャングルポケット（3代以内）",
+   "cond": "高速馬場",
+   "dir": "+",
+   "source": "望田潤ブログ",
+   "n_art": 3,
+   "urls": [
+    "https://nas-quillo.hatenablog.com/entry/45952d82201799b59142e2d7b85c8bd9",
+    "https://nas-quillo.hatenablog.com/entry/463e34b47ffea0d736ec161ce6b10190",
+    "https://nas-quillo.hatenablog.com/entry/fe9392634039255c1eb8048d5797a839"
+   ],
+   "n_run": 1195,
+   "ae_in": 1.047,
+   "ae_out": 0.967,
+   "ratio": 1.083,
+   "ae_in_3": [
+    1.04,
+    1.15,
+    1.0
+   ],
+   "ratio_3": [
+    1.08,
+    1.13,
+    1.06
+   ],
+   "win_ret": 55.5
+  },
+  {
+   "entity": "Secretariat（クロス）",
+   "cond": "道悪",
+   "dir": "+",
+   "source": "望田潤ブログ",
+   "n_art": 5,
+   "urls": [
+    "https://nas-quillo.hatenablog.com/entry/10097f11a4980006910ac454f96e20c5",
+    "https://nas-quillo.hatenablog.com/entry/507af7b529e7a85a4ae0a1e450f823f5",
+    "https://nas-quillo.hatenablog.com/entry/b7c3f4ad13aecb7cd719036f848c514a",
+    "https://nas-quillo.hatenablog.com/entry/d13e767891778e17d7524477a6b542d4",
+    "https://nas-quillo.hatenablog.com/entry/eff1b5c672c516c11e6f702c3206c994"
+   ],
+   "n_run": 1488,
+   "ae_in": 1.05,
+   "ae_out": 0.97,
+   "ratio": 1.082,
+   "ae_in_3": [
+    1.07,
+    1.04,
+    1.0
+   ],
+   "ratio_3": [
+    1.1,
+    1.06,
+    1.04
+   ],
+   "win_ret": 69.0
+  },
+  {
+   "entity": "Miswaki（3代以内）",
+   "cond": "小回り",
+   "dir": "+",
+   "source": "望田潤ブログ",
+   "n_art": 4,
+   "urls": [
+    "https://nas-quillo.hatenablog.com/entry/1e32f2ebb4538174f83b24f7cb6aac0a",
+    "https://nas-quillo.hatenablog.com/entry/50c9c63f2d7f9bd40ef12a4bc0b55d98",
+    "https://nas-quillo.hatenablog.com/entry/8258a6bc020e52cfdb759d6fa62c5699",
+    "https://nas-quillo.hatenablog.com/entry/fa381ac7ef5d56109d953bf581706b74"
+   ],
+   "n_run": 596,
+   "ae_in": 1.042,
+   "ae_out": 0.962,
+   "ratio": 1.082,
+   "ae_in_3": [
+    1.03,
+    1.1,
+    1.01
+   ],
+   "ratio_3": [
+    1.04,
+    1.24,
+    1.13
+   ],
+   "win_ret": 119.1
   },
   {
    "entity": "Unbridled",
@@ -2201,21 +2259,21 @@
     "https://nas-quillo.hatenablog.com/entry/c0a0a7369529af7133d551f07f9b85be",
     "https://nas-quillo.hatenablog.com/entry/d13e767891778e17d7524477a6b542d4"
    ],
-   "n_run": 3730,
-   "ae_in": 1.056,
-   "ae_out": 0.977,
-   "ratio": 1.081,
+   "n_run": 3738,
+   "ae_in": 1.058,
+   "ae_out": 0.978,
+   "ratio": 1.082,
    "ae_in_3": [
     1.04,
     1.11,
-    1.05
+    1.06
    ],
    "ratio_3": [
     1.05,
     1.09,
     1.12
    ],
-   "win_ret": 82.7
+   "win_ret": 82.8
   }
  ],
  "par": [
@@ -2225,13 +2283,13 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 82,
-   "n_run": 3332,
-   "ae_in": 1.06,
-   "ratio": 1.04,
+   "n_run": 3347,
+   "ae_in": 1.062,
+   "ratio": 1.042,
    "ae_in_3": [
     1.04,
     1.05,
-    1.1
+    1.11
    ]
   },
   {
@@ -2240,9 +2298,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 78,
-   "n_run": 8752,
+   "n_run": 8810,
    "ae_in": 1.033,
-   "ratio": 1.013,
+   "ratio": 1.012,
    "ae_in_3": [
     1.05,
     1.02,
@@ -2255,8 +2313,8 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 67,
-   "n_run": 14957,
-   "ae_in": 1.023,
+   "n_run": 14992,
+   "ae_in": 1.022,
    "ratio": 1.039,
    "ae_in_3": [
     1.0,
@@ -2270,13 +2328,13 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 59,
-   "n_run": 6456,
-   "ae_in": 1.043,
-   "ratio": 1.041,
+   "n_run": 6490,
+   "ae_in": 1.044,
+   "ratio": 1.042,
    "ae_in_3": [
     1.03,
     1.08,
-    1.03
+    1.04
    ]
   },
   {
@@ -2285,9 +2343,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 48,
-   "n_run": 9841,
-   "ae_in": 1.022,
-   "ratio": 1.014,
+   "n_run": 9857,
+   "ae_in": 1.021,
+   "ratio": 1.013,
    "ae_in_3": [
     1.02,
     1.06,
@@ -2300,9 +2358,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 47,
-   "n_run": 1792,
-   "ae_in": 1.025,
-   "ratio": 1.034,
+   "n_run": 1801,
+   "ae_in": 1.024,
+   "ratio": 1.032,
    "ae_in_3": [
     1.03,
     1.0,
@@ -2315,7 +2373,7 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 44,
-   "n_run": 9957,
+   "n_run": 10018,
    "ae_in": 1.005,
    "ratio": 1.013,
    "ae_in_3": [
@@ -2330,13 +2388,13 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 42,
-   "n_run": 3003,
-   "ae_in": 1.042,
-   "ratio": 1.035,
+   "n_run": 3017,
+   "ae_in": 1.041,
+   "ratio": 1.033,
    "ae_in_3": [
     1.06,
     1.06,
-    1.01
+    1.0
    ]
   },
   {
@@ -2360,9 +2418,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 38,
-   "n_run": 2609,
-   "ae_in": 1.037,
-   "ratio": 1.064,
+   "n_run": 2613,
+   "ae_in": 1.038,
+   "ratio": 1.066,
    "ae_in_3": [
     1.05,
     1.02,
@@ -2375,28 +2433,13 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 38,
-   "n_run": 8210,
+   "n_run": 8259,
    "ae_in": 1.053,
-   "ratio": 1.059,
+   "ratio": 1.058,
    "ae_in_3": [
     1.07,
     1.06,
     1.02
-   ]
-  },
-  {
-   "entity": "ロードカナロア",
-   "cond": "大箱",
-   "dir": "+",
-   "source": "望田潤ブログ",
-   "n_art": 36,
-   "n_run": 1851,
-   "ae_in": 1.069,
-   "ratio": 1.078,
-   "ae_in_3": [
-    1.02,
-    1.16,
-    1.08
    ]
   },
   {
@@ -2405,9 +2448,9 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 36,
-   "n_run": 5159,
-   "ae_in": 1.082,
-   "ratio": 1.071,
+   "n_run": 5193,
+   "ae_in": 1.081,
+   "ratio": 1.07,
    "ae_in_3": [
     1.07,
     1.12,
@@ -2420,9 +2463,9 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 32,
-   "n_run": 5758,
-   "ae_in": 1.049,
-   "ratio": 1.073,
+   "n_run": 5814,
+   "ae_in": 1.047,
+   "ratio": 1.071,
    "ae_in_3": [
     1.02,
     1.08,
@@ -2435,43 +2478,13 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 31,
-   "n_run": 14355,
+   "n_run": 14381,
    "ae_in": 1.004,
    "ratio": 1.008,
    "ae_in_3": [
     1.0,
     1.0,
-    1.02
-   ]
-  },
-  {
-   "entity": "ドレフォン",
-   "cond": "ダート",
-   "dir": "+",
-   "source": "望田潤ブログ",
-   "n_art": 31,
-   "n_run": 1808,
-   "ae_in": 1.1,
-   "ratio": 1.079,
-   "ae_in_3": [
-    1.02,
-    1.1,
-    1.16
-   ]
-  },
-  {
-   "entity": "トニービン（3代以内）",
-   "cond": "持続",
-   "dir": "+",
-   "source": "望田潤ブログ",
-   "n_art": 28,
-   "n_run": 8371,
-   "ae_in": 1.006,
-   "ratio": 1.036,
-   "ae_in_3": [
-    1.0,
-    1.03,
-    1.0
+    1.01
    ]
   },
   {
@@ -2490,18 +2503,18 @@
    ]
   },
   {
-   "entity": "Nijinsky（クロス）",
+   "entity": "Nijinsky",
    "cond": "大箱",
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 27,
-   "n_run": 940,
-   "ae_in": 1.062,
-   "ratio": 1.072,
+   "n_run": 9131,
+   "ae_in": 1.002,
+   "ratio": 0.998,
    "ae_in_3": [
+    1.0,
     1.01,
-    1.28,
-    1.04
+    1.0
    ]
   },
   {
@@ -2510,9 +2523,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 26,
-   "n_run": 2117,
+   "n_run": 2123,
    "ae_in": 1.044,
-   "ratio": 1.016,
+   "ratio": 1.017,
    "ae_in_3": [
     1.08,
     1.0,
@@ -2525,13 +2538,13 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 26,
-   "n_run": 4873,
-   "ae_in": 1.017,
+   "n_run": 4888,
+   "ae_in": 1.016,
    "ratio": 1.001,
    "ae_in_3": [
     1.03,
     1.01,
-    1.01
+    1.0
    ]
   },
   {
@@ -2540,13 +2553,13 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 26,
-   "n_run": 4014,
+   "n_run": 4036,
    "ae_in": 1.064,
-   "ratio": 1.046,
+   "ratio": 1.047,
    "ae_in_3": [
     1.04,
     1.05,
-    1.09
+    1.1
    ]
   },
   {
@@ -2555,13 +2568,13 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 24,
-   "n_run": 426,
-   "ae_in": 1.078,
-   "ratio": 1.062,
+   "n_run": 430,
+   "ae_in": 1.072,
+   "ratio": 1.058,
    "ae_in_3": [
     1.22,
     1.04,
-    1.06
+    1.05
    ]
   },
   {
@@ -2570,8 +2583,8 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 24,
-   "n_run": 3214,
-   "ae_in": 1.044,
+   "n_run": 3229,
+   "ae_in": 1.043,
    "ratio": 1.048,
    "ae_in_3": [
     1.04,
@@ -2585,13 +2598,13 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 23,
-   "n_run": 1696,
-   "ae_in": 1.042,
-   "ratio": 1.045,
+   "n_run": 1703,
+   "ae_in": 1.039,
+   "ratio": 1.041,
    "ae_in_3": [
     1.04,
     1.07,
-    1.03
+    1.02
    ]
   },
   {
@@ -2602,7 +2615,7 @@
    "n_art": 23,
    "n_run": 10279,
    "ae_in": 1.024,
-   "ratio": 1.009,
+   "ratio": 1.01,
    "ae_in_3": [
     1.02,
     1.0,
@@ -2615,8 +2628,8 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 23,
-   "n_run": 4360,
-   "ae_in": 1.056,
+   "n_run": 4377,
+   "ae_in": 1.055,
    "ratio": 1.066,
    "ae_in_3": [
     1.06,
@@ -2630,9 +2643,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 22,
-   "n_run": 3479,
-   "ae_in": 1.032,
-   "ratio": 1.042,
+   "n_run": 3485,
+   "ae_in": 1.03,
+   "ratio": 1.039,
    "ae_in_3": [
     1.01,
     1.11,
@@ -2645,13 +2658,13 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 22,
-   "n_run": 1502,
-   "ae_in": 1.035,
-   "ratio": 1.001,
+   "n_run": 1508,
+   "ae_in": 1.037,
+   "ratio": 1.004,
    "ae_in_3": [
     1.05,
     1.0,
-    1.03
+    1.04
    ]
   },
   {
@@ -2660,8 +2673,8 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 21,
-   "n_run": 935,
-   "ae_in": 1.037,
+   "n_run": 936,
+   "ae_in": 1.036,
    "ratio": 1.006,
    "ae_in_3": [
     1.03,
@@ -2675,13 +2688,13 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 20,
-   "n_run": 1530,
-   "ae_in": 1.04,
-   "ratio": 1.028,
+   "n_run": 1534,
+   "ae_in": 1.042,
+   "ratio": 1.03,
    "ae_in_3": [
     1.02,
     1.05,
-    1.05
+    1.06
    ]
   },
   {
@@ -2690,13 +2703,13 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 20,
-   "n_run": 2761,
-   "ae_in": 1.03,
-   "ratio": 1.044,
+   "n_run": 2778,
+   "ae_in": 1.033,
+   "ratio": 1.047,
    "ae_in_3": [
     1.05,
     1.0,
-    1.02
+    1.03
    ]
   },
   {
@@ -2705,9 +2718,9 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 20,
-   "n_run": 17531,
-   "ae_in": 1.009,
-   "ratio": 1.04,
+   "n_run": 17565,
+   "ae_in": 1.01,
+   "ratio": 1.041,
    "ae_in_3": [
     1.01,
     1.05,
@@ -2720,13 +2733,28 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 18,
-   "n_run": 4017,
+   "n_run": 4037,
    "ae_in": 1.057,
-   "ratio": 1.044,
+   "ratio": 1.045,
    "ae_in_3": [
     1.04,
     1.04,
     1.09
+   ]
+  },
+  {
+   "entity": "Unbridled（3代以内）",
+   "cond": "ダート",
+   "dir": "+",
+   "source": "望田潤ブログ",
+   "n_art": 17,
+   "n_run": 3039,
+   "ae_in": 1.032,
+   "ratio": 1.039,
+   "ae_in_3": [
+    1.05,
+    1.03,
+    1.0
    ]
   },
   {
@@ -2735,7 +2763,7 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 17,
-   "n_run": 10165,
+   "n_run": 10229,
    "ae_in": 1.031,
    "ratio": 1.035,
    "ae_in_3": [
@@ -2752,7 +2780,7 @@
    "n_art": 17,
    "n_run": 4877,
    "ae_in": 1.061,
-   "ratio": 1.025,
+   "ratio": 1.023,
    "ae_in_3": [
     1.06,
     1.03,
@@ -2765,13 +2793,13 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 17,
-   "n_run": 3375,
-   "ae_in": 1.048,
-   "ratio": 1.07,
+   "n_run": 3385,
+   "ae_in": 1.047,
+   "ratio": 1.068,
    "ae_in_3": [
     1.06,
     1.09,
-    1.01
+    1.0
    ]
   },
   {
@@ -2782,7 +2810,7 @@
    "n_art": 16,
    "n_run": 6503,
    "ae_in": 1.019,
-   "ratio": 1.023,
+   "ratio": 1.025,
    "ae_in_3": [
     1.01,
     1.03,
@@ -2795,9 +2823,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 16,
-   "n_run": 5356,
+   "n_run": 5395,
    "ae_in": 1.025,
-   "ratio": 1.022,
+   "ratio": 1.021,
    "ae_in_3": [
     1.02,
     1.02,
@@ -2810,13 +2838,13 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 16,
-   "n_run": 3255,
-   "ae_in": 1.043,
-   "ratio": 1.02,
+   "n_run": 3288,
+   "ae_in": 1.039,
+   "ratio": 1.017,
    "ae_in_3": [
     1.06,
     1.07,
-    1.01
+    1.0
    ]
   },
   {
@@ -2825,13 +2853,13 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 16,
-   "n_run": 1060,
-   "ae_in": 1.118,
-   "ratio": 1.062,
+   "n_run": 1064,
+   "ae_in": 1.12,
+   "ratio": 1.066,
    "ae_in_3": [
     1.08,
     1.07,
-    1.18
+    1.19
    ]
   },
   {
@@ -2840,13 +2868,13 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 15,
-   "n_run": 832,
-   "ae_in": 1.059,
-   "ratio": 1.068,
+   "n_run": 835,
+   "ae_in": 1.058,
+   "ratio": 1.066,
    "ae_in_3": [
     1.03,
     1.04,
-    1.1
+    1.09
    ]
   },
   {
@@ -2855,9 +2883,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 15,
-   "n_run": 4621,
+   "n_run": 4622,
    "ae_in": 1.005,
-   "ratio": 1.018,
+   "ratio": 1.017,
    "ae_in_3": [
     1.0,
     1.0,
@@ -2872,7 +2900,7 @@
    "n_art": 15,
    "n_run": 733,
    "ae_in": 1.064,
-   "ratio": 1.056,
+   "ratio": 1.057,
    "ae_in_3": [
     1.04,
     1.11,
@@ -2885,9 +2913,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 15,
-   "n_run": 862,
-   "ae_in": 1.057,
-   "ratio": 1.064,
+   "n_run": 864,
+   "ae_in": 1.056,
+   "ratio": 1.063,
    "ae_in_3": [
     1.02,
     1.03,
@@ -2900,13 +2928,13 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 15,
-   "n_run": 5706,
-   "ae_in": 1.01,
-   "ratio": 1.032,
+   "n_run": 5715,
+   "ae_in": 1.012,
+   "ratio": 1.035,
    "ae_in_3": [
     1.02,
     1.01,
-    1.0
+    1.01
    ]
   },
   {
@@ -2917,7 +2945,7 @@
    "n_art": 14,
    "n_run": 780,
    "ae_in": 1.049,
-   "ratio": 1.056,
+   "ratio": 1.057,
    "ae_in_3": [
     1.02,
     1.18,
@@ -2930,8 +2958,8 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 14,
-   "n_run": 1141,
-   "ae_in": 1.066,
+   "n_run": 1150,
+   "ae_in": 1.067,
    "ratio": 1.062,
    "ae_in_3": [
     1.02,
@@ -2945,13 +2973,28 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 13,
-   "n_run": 4822,
-   "ae_in": 1.011,
-   "ratio": 1.025,
+   "n_run": 4832,
+   "ae_in": 1.012,
+   "ratio": 1.027,
    "ae_in_3": [
     1.0,
     1.0,
     1.03
+   ]
+  },
+  {
+   "entity": "キングヘイロー（3代以内）",
+   "cond": "短距離",
+   "dir": "+",
+   "source": "望田潤ブログ",
+   "n_art": 13,
+   "n_run": 672,
+   "ae_in": 1.094,
+   "ratio": 1.034,
+   "ae_in_3": [
+    1.15,
+    1.11,
+    1.0
    ]
   },
   {
@@ -2960,9 +3003,9 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 13,
-   "n_run": 2827,
-   "ae_in": 1.071,
-   "ratio": 1.067,
+   "n_run": 2842,
+   "ae_in": 1.073,
+   "ratio": 1.068,
    "ae_in_3": [
     1.04,
     1.16,
@@ -2975,9 +3018,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 12,
-   "n_run": 3970,
+   "n_run": 3992,
    "ae_in": 1.067,
-   "ratio": 1.048,
+   "ratio": 1.049,
    "ae_in_3": [
     1.05,
     1.05,
@@ -2990,13 +3033,13 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 12,
-   "n_run": 1174,
-   "ae_in": 1.032,
-   "ratio": 1.008,
+   "n_run": 1175,
+   "ae_in": 1.036,
+   "ratio": 1.005,
    "ae_in_3": [
     1.0,
     1.05,
-    1.09
+    1.1
    ]
   },
   {
@@ -3005,9 +3048,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 12,
-   "n_run": 3836,
+   "n_run": 3839,
    "ae_in": 1.037,
-   "ratio": 0.985,
+   "ratio": 0.982,
    "ae_in_3": [
     1.03,
     1.09,
@@ -3035,13 +3078,13 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 12,
-   "n_run": 2211,
-   "ae_in": 1.085,
-   "ratio": 1.065,
+   "n_run": 2236,
+   "ae_in": 1.084,
+   "ratio": 1.064,
    "ae_in_3": [
     1.16,
     1.07,
-    1.08
+    1.07
    ]
   },
   {
@@ -3050,13 +3093,13 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 12,
-   "n_run": 5159,
-   "ae_in": 1.046,
-   "ratio": 1.056,
+   "n_run": 5194,
+   "ae_in": 1.044,
+   "ratio": 1.054,
    "ae_in_3": [
     1.01,
     1.08,
-    1.07
+    1.06
    ]
   },
   {
@@ -3065,9 +3108,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 11,
-   "n_run": 10038,
-   "ae_in": 1.024,
-   "ratio": 1.028,
+   "n_run": 10060,
+   "ae_in": 1.025,
+   "ratio": 1.029,
    "ae_in_3": [
     1.01,
     1.03,
@@ -3080,9 +3123,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 11,
-   "n_run": 4359,
+   "n_run": 4380,
    "ae_in": 1.065,
-   "ratio": 1.071,
+   "ratio": 1.07,
    "ae_in_3": [
     1.09,
     1.11,
@@ -3095,9 +3138,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 11,
-   "n_run": 1932,
-   "ae_in": 1.044,
-   "ratio": 1.042,
+   "n_run": 1937,
+   "ae_in": 1.045,
+   "ratio": 1.044,
    "ae_in_3": [
     1.01,
     1.05,
@@ -3110,13 +3153,13 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 11,
-   "n_run": 10842,
-   "ae_in": 1.014,
-   "ratio": 0.998,
+   "n_run": 10851,
+   "ae_in": 1.015,
+   "ratio": 1.0,
    "ae_in_3": [
     1.01,
     1.04,
-    1.0
+    1.01
    ]
   },
   {
@@ -3125,9 +3168,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 11,
-   "n_run": 1404,
-   "ae_in": 1.046,
-   "ratio": 0.985,
+   "n_run": 1407,
+   "ae_in": 1.045,
+   "ratio": 0.984,
    "ae_in_3": [
     1.04,
     1.05,
@@ -3140,9 +3183,9 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 11,
-   "n_run": 10405,
-   "ae_in": 1.016,
-   "ratio": 0.96,
+   "n_run": 10427,
+   "ae_in": 1.017,
+   "ratio": 0.963,
    "ae_in_3": [
     1.02,
     1.03,
@@ -3170,7 +3213,7 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 11,
-   "n_run": 11083,
+   "n_run": 11101,
    "ae_in": 1.003,
    "ratio": 0.99,
    "ae_in_3": [
@@ -3185,9 +3228,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 10,
-   "n_run": 4077,
-   "ae_in": 1.064,
-   "ratio": 1.063,
+   "n_run": 4101,
+   "ae_in": 1.065,
+   "ratio": 1.064,
    "ae_in_3": [
     1.08,
     1.08,
@@ -3200,8 +3243,8 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 10,
-   "n_run": 1904,
-   "ae_in": 1.014,
+   "n_run": 1907,
+   "ae_in": 1.013,
    "ratio": 1.022,
    "ae_in_3": [
     1.01,
@@ -3215,9 +3258,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 10,
-   "n_run": 1464,
+   "n_run": 1466,
    "ae_in": 1.042,
-   "ratio": 0.971,
+   "ratio": 0.968,
    "ae_in_3": [
     1.01,
     1.22,
@@ -3230,9 +3273,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 10,
-   "n_run": 1435,
-   "ae_in": 1.039,
-   "ratio": 0.982,
+   "n_run": 1438,
+   "ae_in": 1.038,
+   "ratio": 0.98,
    "ae_in_3": [
     1.0,
     1.02,
@@ -3245,9 +3288,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 10,
-   "n_run": 8058,
+   "n_run": 8073,
    "ae_in": 1.004,
-   "ratio": 1.025,
+   "ratio": 1.024,
    "ae_in_3": [
     1.0,
     1.01,
@@ -3262,7 +3305,7 @@
    "n_art": 10,
    "n_run": 1015,
    "ae_in": 1.06,
-   "ratio": 1.062,
+   "ratio": 1.063,
    "ae_in_3": [
     1.0,
     1.09,
@@ -3275,9 +3318,9 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 10,
-   "n_run": 9901,
-   "ae_in": 1.036,
-   "ratio": 1.031,
+   "n_run": 9926,
+   "ae_in": 1.037,
+   "ratio": 1.032,
    "ae_in_3": [
     1.04,
     1.06,
@@ -3290,9 +3333,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 9,
-   "n_run": 2999,
-   "ae_in": 1.048,
-   "ratio": 1.055,
+   "n_run": 3022,
+   "ae_in": 1.049,
+   "ratio": 1.056,
    "ae_in_3": [
     1.08,
     1.0,
@@ -3305,13 +3348,13 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 9,
-   "n_run": 5845,
-   "ae_in": 1.014,
-   "ratio": 1.046,
+   "n_run": 5850,
+   "ae_in": 1.015,
+   "ratio": 1.047,
    "ae_in_3": [
     1.0,
     1.05,
-    1.03
+    1.04
    ]
   },
   {
@@ -3320,9 +3363,9 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 9,
-   "n_run": 10050,
+   "n_run": 10075,
    "ae_in": 1.035,
-   "ratio": 1.036,
+   "ratio": 1.037,
    "ae_in_3": [
     1.04,
     1.03,
@@ -3335,9 +3378,9 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 9,
-   "n_run": 1351,
-   "ae_in": 1.077,
-   "ratio": 1.07,
+   "n_run": 1352,
+   "ae_in": 1.078,
+   "ratio": 1.073,
    "ae_in_3": [
     1.14,
     1.05,
@@ -3365,9 +3408,9 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 9,
-   "n_run": 1497,
-   "ae_in": 1.03,
-   "ratio": 1.001,
+   "n_run": 1500,
+   "ae_in": 1.031,
+   "ratio": 1.006,
    "ae_in_3": [
     1.08,
     1.01,
@@ -3380,9 +3423,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 8,
-   "n_run": 3708,
-   "ae_in": 1.036,
-   "ratio": 1.07,
+   "n_run": 3709,
+   "ae_in": 1.037,
+   "ratio": 1.072,
    "ae_in_3": [
     1.04,
     1.02,
@@ -3395,9 +3438,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 8,
-   "n_run": 345,
-   "ae_in": 1.069,
-   "ratio": 1.03,
+   "n_run": 346,
+   "ae_in": 1.068,
+   "ratio": 1.028,
    "ae_in_3": [
     1.01,
     1.25,
@@ -3425,9 +3468,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 8,
-   "n_run": 17347,
-   "ae_in": 1.016,
-   "ratio": 1.032,
+   "n_run": 17419,
+   "ae_in": 1.015,
+   "ratio": 1.031,
    "ae_in_3": [
     1.0,
     1.02,
@@ -3440,7 +3483,7 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 8,
-   "n_run": 5123,
+   "n_run": 5144,
    "ae_in": 1.034,
    "ratio": 1.045,
    "ae_in_3": [
@@ -3455,13 +3498,13 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 8,
-   "n_run": 4630,
-   "ae_in": 1.039,
-   "ratio": 1.018,
+   "n_run": 4646,
+   "ae_in": 1.038,
+   "ratio": 1.017,
    "ae_in_3": [
     1.05,
     1.0,
-    1.05
+    1.04
    ]
   },
   {
@@ -3470,13 +3513,13 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 8,
-   "n_run": 7639,
-   "ae_in": 1.014,
+   "n_run": 7651,
+   "ae_in": 1.013,
    "ratio": 0.992,
    "ae_in_3": [
     1.01,
     1.02,
-    1.02
+    1.01
    ]
   },
   {
@@ -3485,7 +3528,7 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 7,
-   "n_run": 9554,
+   "n_run": 9622,
    "ae_in": 1.052,
    "ratio": 1.042,
    "ae_in_3": [
@@ -3500,9 +3543,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 7,
-   "n_run": 1028,
-   "ae_in": 1.089,
-   "ratio": 1.01,
+   "n_run": 1031,
+   "ae_in": 1.086,
+   "ratio": 1.006,
    "ae_in_3": [
     1.16,
     1.06,
@@ -3515,8 +3558,8 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 7,
-   "n_run": 6600,
-   "ae_in": 1.02,
+   "n_run": 6609,
+   "ae_in": 1.019,
    "ratio": 1.024,
    "ae_in_3": [
     1.02,
@@ -3530,13 +3573,13 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 7,
-   "n_run": 1514,
-   "ae_in": 1.092,
-   "ratio": 1.048,
+   "n_run": 1517,
+   "ae_in": 1.097,
+   "ratio": 1.051,
    "ae_in_3": [
     1.1,
     1.26,
-    1.0
+    1.01
    ]
   },
   {
@@ -3545,13 +3588,13 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 7,
-   "n_run": 2388,
+   "n_run": 2392,
    "ae_in": 1.019,
-   "ratio": 1.005,
+   "ratio": 1.003,
    "ae_in_3": [
     1.02,
     1.02,
-    1.03
+    1.02
    ]
   },
   {
@@ -3560,9 +3603,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 7,
-   "n_run": 4024,
-   "ae_in": 1.038,
-   "ratio": 0.986,
+   "n_run": 4029,
+   "ae_in": 1.039,
+   "ratio": 0.985,
    "ae_in_3": [
     1.01,
     1.1,
@@ -3575,9 +3618,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 7,
-   "n_run": 758,
-   "ae_in": 1.115,
-   "ratio": 1.07,
+   "n_run": 759,
+   "ae_in": 1.114,
+   "ratio": 1.068,
    "ae_in_3": [
     1.09,
     1.36,
@@ -3590,13 +3633,13 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 7,
-   "n_run": 1021,
-   "ae_in": 1.051,
-   "ratio": 1.035,
+   "n_run": 1024,
+   "ae_in": 1.053,
+   "ratio": 1.036,
    "ae_in_3": [
+    1.04,
     1.03,
-    1.03,
-    1.08
+    1.09
    ]
   },
   {
@@ -3605,13 +3648,13 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 7,
-   "n_run": 4090,
-   "ae_in": 1.012,
-   "ratio": 1.031,
+   "n_run": 4108,
+   "ae_in": 1.01,
+   "ratio": 1.029,
    "ae_in_3": [
     1.0,
     1.04,
-    1.02
+    1.01
    ]
   },
   {
@@ -3620,9 +3663,9 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 7,
-   "n_run": 16197,
-   "ae_in": 1.05,
-   "ratio": 1.06,
+   "n_run": 16255,
+   "ae_in": 1.049,
+   "ratio": 1.059,
    "ae_in_3": [
     1.06,
     1.02,
@@ -3635,9 +3678,9 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 7,
-   "n_run": 3074,
+   "n_run": 3094,
    "ae_in": 1.028,
-   "ratio": 1.001,
+   "ratio": 1.0,
    "ae_in_3": [
     1.03,
     1.04,
@@ -3650,13 +3693,28 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 7,
-   "n_run": 1735,
-   "ae_in": 1.056,
-   "ratio": 1.055,
+   "n_run": 1748,
+   "ae_in": 1.057,
+   "ratio": 1.056,
    "ae_in_3": [
     1.0,
     1.08,
     1.11
+   ]
+  },
+  {
+   "entity": "Sir Ivor",
+   "cond": "短距離",
+   "dir": "+",
+   "source": "望田潤ブログ",
+   "n_art": 6,
+   "n_run": 5762,
+   "ae_in": 1.011,
+   "ratio": 1.034,
+   "ae_in_3": [
+    1.0,
+    1.06,
+    1.0
    ]
   },
   {
@@ -3665,9 +3723,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 6,
-   "n_run": 9017,
+   "n_run": 9085,
    "ae_in": 1.01,
-   "ratio": 1.015,
+   "ratio": 1.014,
    "ae_in_3": [
     1.01,
     1.03,
@@ -3680,28 +3738,13 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 6,
-   "n_run": 10169,
+   "n_run": 10242,
    "ae_in": 1.03,
-   "ratio": 1.01,
+   "ratio": 1.011,
    "ae_in_3": [
     1.05,
     1.02,
     1.02
-   ]
-  },
-  {
-   "entity": "ステイゴールド",
-   "cond": "高速馬場",
-   "dir": "+",
-   "source": "望田潤ブログ",
-   "n_art": 6,
-   "n_run": 4305,
-   "ae_in": 1.014,
-   "ratio": 1.004,
-   "ae_in_3": [
-    1.01,
-    1.06,
-    1.0
    ]
   },
   {
@@ -3710,9 +3753,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 6,
-   "n_run": 12529,
+   "n_run": 12559,
    "ae_in": 1.01,
-   "ratio": 1.024,
+   "ratio": 1.023,
    "ae_in_3": [
     1.0,
     1.0,
@@ -3725,7 +3768,7 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 6,
-   "n_run": 4963,
+   "n_run": 4994,
    "ae_in": 1.046,
    "ratio": 1.047,
    "ae_in_3": [
@@ -3740,9 +3783,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 6,
-   "n_run": 4686,
-   "ae_in": 1.046,
-   "ratio": 1.061,
+   "n_run": 4697,
+   "ae_in": 1.045,
+   "ratio": 1.06,
    "ae_in_3": [
     1.04,
     1.07,
@@ -3755,9 +3798,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 6,
-   "n_run": 8649,
-   "ae_in": 1.057,
-   "ratio": 1.051,
+   "n_run": 8683,
+   "ae_in": 1.058,
+   "ratio": 1.054,
    "ae_in_3": [
     1.08,
     1.01,
@@ -3770,13 +3813,13 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 6,
-   "n_run": 477,
-   "ae_in": 1.041,
-   "ratio": 1.047,
+   "n_run": 482,
+   "ae_in": 1.036,
+   "ratio": 1.042,
    "ae_in_3": [
     1.01,
     1.01,
-    1.07
+    1.06
    ]
   },
   {
@@ -3800,7 +3843,7 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 6,
-   "n_run": 4903,
+   "n_run": 4928,
    "ae_in": 1.032,
    "ratio": 1.043,
    "ae_in_3": [
@@ -3815,9 +3858,9 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 6,
-   "n_run": 2023,
-   "ae_in": 1.029,
-   "ratio": 1.048,
+   "n_run": 2049,
+   "ae_in": 1.027,
+   "ratio": 1.045,
    "ae_in_3": [
     1.0,
     1.06,
@@ -3830,9 +3873,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 5,
-   "n_run": 1345,
-   "ae_in": 1.016,
-   "ratio": 1.024,
+   "n_run": 1356,
+   "ae_in": 1.017,
+   "ratio": 1.026,
    "ae_in_3": [
     1.01,
     1.06,
@@ -3846,8 +3889,8 @@
    "source": "望田潤ブログ",
    "n_art": 5,
    "n_run": 4001,
-   "ae_in": 1.007,
-   "ratio": 0.984,
+   "ae_in": 1.008,
+   "ratio": 0.985,
    "ae_in_3": [
     1.02,
     1.01,
@@ -3860,7 +3903,7 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 5,
-   "n_run": 14788,
+   "n_run": 14822,
    "ae_in": 1.017,
    "ratio": 1.03,
    "ae_in_3": [
@@ -3875,7 +3918,7 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 5,
-   "n_run": 2632,
+   "n_run": 2638,
    "ae_in": 1.018,
    "ratio": 1.029,
    "ae_in_3": [
@@ -3885,12 +3928,27 @@
    ]
   },
   {
+   "entity": "マンハッタンカフェ",
+   "cond": "晩成",
+   "dir": "+",
+   "source": "望田潤ブログ",
+   "n_art": 5,
+   "n_run": 1625,
+   "ae_in": 1.065,
+   "ratio": 1.0,
+   "ae_in_3": [
+    1.04,
+    1.26,
+    1.0
+   ]
+  },
+  {
    "entity": "Blushing Groom",
    "cond": "道悪",
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 5,
-   "n_run": 5687,
+   "n_run": 5701,
    "ae_in": 1.027,
    "ratio": 1.052,
    "ae_in_3": [
@@ -3907,7 +3965,7 @@
    "n_art": 5,
    "n_run": 767,
    "ae_in": 1.047,
-   "ratio": 1.019,
+   "ratio": 1.024,
    "ae_in_3": [
     1.0,
     1.01,
@@ -3920,8 +3978,8 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 5,
-   "n_run": 989,
-   "ae_in": 1.003,
+   "n_run": 991,
+   "ae_in": 1.004,
    "ratio": 0.978,
    "ae_in_3": [
     1.0,
@@ -3935,13 +3993,13 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 5,
-   "n_run": 609,
-   "ae_in": 1.072,
-   "ratio": 1.065,
+   "n_run": 611,
+   "ae_in": 1.066,
+   "ratio": 1.061,
    "ae_in_3": [
     1.01,
     1.01,
-    1.11
+    1.1
    ]
   },
   {
@@ -3950,9 +4008,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 5,
-   "n_run": 1557,
+   "n_run": 1562,
    "ae_in": 1.03,
-   "ratio": 1.011,
+   "ratio": 1.012,
    "ae_in_3": [
     1.01,
     1.05,
@@ -3965,13 +4023,13 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 5,
-   "n_run": 1768,
-   "ae_in": 1.07,
-   "ratio": 1.052,
+   "n_run": 1784,
+   "ae_in": 1.076,
+   "ratio": 1.058,
    "ae_in_3": [
     1.04,
     1.15,
-    1.05
+    1.07
    ]
   },
   {
@@ -3980,8 +4038,8 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 5,
-   "n_run": 2519,
-   "ae_in": 1.019,
+   "n_run": 2521,
+   "ae_in": 1.02,
    "ratio": 1.033,
    "ae_in_3": [
     1.02,
@@ -3995,28 +4053,13 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 5,
-   "n_run": 3058,
-   "ae_in": 1.053,
-   "ratio": 1.039,
+   "n_run": 3069,
+   "ae_in": 1.056,
+   "ratio": 1.043,
    "ae_in_3": [
     1.01,
     1.12,
-    1.06
-   ]
-  },
-  {
-   "entity": "Hail to Reason（クロス）",
-   "cond": "長距離",
-   "dir": "+",
-   "source": "望田潤ブログ",
-   "n_art": 5,
-   "n_run": 2655,
-   "ae_in": 1.042,
-   "ratio": 1.06,
-   "ae_in_3": [
-    1.05,
-    1.11,
-    1.0
+    1.07
    ]
   },
   {
@@ -4025,9 +4068,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 5,
-   "n_run": 4074,
+   "n_run": 4081,
    "ae_in": 1.037,
-   "ratio": 1.027,
+   "ratio": 1.025,
    "ae_in_3": [
     1.06,
     1.03,
@@ -4040,9 +4083,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 5,
-   "n_run": 5781,
+   "n_run": 5799,
    "ae_in": 1.011,
-   "ratio": 0.979,
+   "ratio": 0.98,
    "ae_in_3": [
     1.01,
     1.04,
@@ -4055,13 +4098,13 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 5,
-   "n_run": 2340,
-   "ae_in": 1.043,
-   "ratio": 1.047,
+   "n_run": 2353,
+   "ae_in": 1.04,
+   "ratio": 1.043,
    "ae_in_3": [
     1.02,
     1.06,
-    1.06
+    1.05
    ]
   },
   {
@@ -4070,9 +4113,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 5,
-   "n_run": 3340,
-   "ae_in": 1.008,
-   "ratio": 1.024,
+   "n_run": 3345,
+   "ae_in": 1.007,
+   "ratio": 1.023,
    "ae_in_3": [
     1.02,
     1.0,
@@ -4087,7 +4130,7 @@
    "n_art": 5,
    "n_run": 2479,
    "ae_in": 1.022,
-   "ratio": 1.029,
+   "ratio": 1.031,
    "ae_in_3": [
     1.03,
     1.03,
@@ -4100,9 +4143,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 5,
-   "n_run": 20737,
-   "ae_in": 1.012,
-   "ratio": 0.983,
+   "n_run": 20783,
+   "ae_in": 1.011,
+   "ratio": 0.982,
    "ae_in_3": [
     1.01,
     1.02,
@@ -4115,9 +4158,9 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 5,
-   "n_run": 1855,
-   "ae_in": 1.042,
-   "ratio": 1.031,
+   "n_run": 1870,
+   "ae_in": 1.043,
+   "ratio": 1.032,
    "ae_in_3": [
     1.03,
     1.08,
@@ -4130,13 +4173,13 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 5,
-   "n_run": 2678,
-   "ae_in": 1.045,
-   "ratio": 1.076,
+   "n_run": 2698,
+   "ae_in": 1.042,
+   "ratio": 1.073,
    "ae_in_3": [
     1.05,
     1.05,
-    1.02
+    1.01
    ]
   },
   {
@@ -4145,7 +4188,7 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 5,
-   "n_run": 5290,
+   "n_run": 5307,
    "ae_in": 1.042,
    "ratio": 1.042,
    "ae_in_3": [
@@ -4160,7 +4203,7 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 5,
-   "n_run": 6379,
+   "n_run": 6397,
    "ae_in": 1.035,
    "ratio": 1.032,
    "ae_in_3": [
@@ -4175,8 +4218,8 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 5,
-   "n_run": 6242,
-   "ae_in": 1.009,
+   "n_run": 6255,
+   "ae_in": 1.01,
    "ratio": 0.968,
    "ae_in_3": [
     1.02,
@@ -4190,13 +4233,13 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 5,
-   "n_run": 2141,
-   "ae_in": 1.053,
-   "ratio": 1.043,
+   "n_run": 2156,
+   "ae_in": 1.051,
+   "ratio": 1.042,
    "ae_in_3": [
     1.07,
     1.02,
-    1.05
+    1.04
    ]
   },
   {
@@ -4205,8 +4248,8 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 5,
-   "n_run": 8527,
-   "ae_in": 1.015,
+   "n_run": 8542,
+   "ae_in": 1.014,
    "ratio": 1.011,
    "ae_in_3": [
     1.0,
@@ -4235,13 +4278,13 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 5,
-   "n_run": 945,
-   "ae_in": 1.097,
-   "ratio": 1.074,
+   "n_run": 948,
+   "ae_in": 1.094,
+   "ratio": 1.071,
    "ae_in_3": [
     1.08,
     1.13,
-    1.1
+    1.09
    ]
   },
   {
@@ -4252,7 +4295,7 @@
    "n_art": 5,
    "n_run": 2824,
    "ae_in": 1.06,
-   "ratio": 1.059,
+   "ratio": 1.058,
    "ae_in_3": [
     1.09,
     1.1,
@@ -4265,9 +4308,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 4,
-   "n_run": 6971,
-   "ae_in": 1.016,
-   "ratio": 1.01,
+   "n_run": 6989,
+   "ae_in": 1.014,
+   "ratio": 1.009,
    "ae_in_3": [
     1.01,
     1.02,
@@ -4282,7 +4325,7 @@
    "n_art": 4,
    "n_run": 4053,
    "ae_in": 1.033,
-   "ratio": 1.068,
+   "ratio": 1.067,
    "ae_in_3": [
     1.06,
     1.02,
@@ -4297,7 +4340,7 @@
    "n_art": 4,
    "n_run": 2547,
    "ae_in": 1.034,
-   "ratio": 1.052,
+   "ratio": 1.048,
    "ae_in_3": [
     1.03,
     1.11,
@@ -4310,7 +4353,7 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 4,
-   "n_run": 15728,
+   "n_run": 15760,
    "ae_in": 1.008,
    "ratio": 0.999,
    "ae_in_3": [
@@ -4325,13 +4368,13 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 4,
-   "n_run": 986,
-   "ae_in": 1.008,
-   "ratio": 1.063,
+   "n_run": 988,
+   "ae_in": 1.005,
+   "ratio": 1.058,
    "ae_in_3": [
     1.0,
     1.02,
-    1.01
+    1.0
    ]
   },
   {
@@ -4342,7 +4385,7 @@
    "n_art": 4,
    "n_run": 762,
    "ae_in": 1.097,
-   "ratio": 0.978,
+   "ratio": 0.983,
    "ae_in_3": [
     1.1,
     1.08,
@@ -4355,7 +4398,7 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 4,
-   "n_run": 10284,
+   "n_run": 10359,
    "ae_in": 1.034,
    "ratio": 1.013,
    "ae_in_3": [
@@ -4370,9 +4413,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 4,
-   "n_run": 4618,
-   "ae_in": 1.063,
-   "ratio": 1.049,
+   "n_run": 4626,
+   "ae_in": 1.062,
+   "ratio": 1.048,
    "ae_in_3": [
     1.03,
     1.04,
@@ -4387,7 +4430,7 @@
    "n_art": 4,
    "n_run": 905,
    "ae_in": 1.079,
-   "ratio": 1.075,
+   "ratio": 1.07,
    "ae_in_3": [
     1.04,
     1.35,
@@ -4400,9 +4443,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 4,
-   "n_run": 5691,
+   "n_run": 5703,
    "ae_in": 1.011,
-   "ratio": 0.994,
+   "ratio": 0.993,
    "ae_in_3": [
     1.01,
     1.04,
@@ -4415,13 +4458,13 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 4,
-   "n_run": 6110,
+   "n_run": 6123,
    "ae_in": 1.032,
-   "ratio": 1.029,
+   "ratio": 1.028,
    "ae_in_3": [
     1.03,
     1.08,
-    1.02
+    1.01
    ]
   },
   {
@@ -4430,13 +4473,13 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 4,
-   "n_run": 3577,
-   "ae_in": 1.022,
-   "ratio": 0.992,
+   "n_run": 3584,
+   "ae_in": 1.021,
+   "ratio": 0.991,
    "ae_in_3": [
     1.03,
     1.0,
-    1.01
+    1.0
    ]
   },
   {
@@ -4445,9 +4488,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 4,
-   "n_run": 4551,
-   "ae_in": 1.01,
-   "ratio": 1.011,
+   "n_run": 4553,
+   "ae_in": 1.011,
+   "ratio": 1.012,
    "ae_in_3": [
     1.0,
     1.03,
@@ -4460,9 +4503,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 4,
-   "n_run": 3655,
-   "ae_in": 1.033,
-   "ratio": 1.033,
+   "n_run": 3665,
+   "ae_in": 1.034,
+   "ratio": 1.035,
    "ae_in_3": [
     1.04,
     1.05,
@@ -4475,13 +4518,13 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 4,
-   "n_run": 928,
-   "ae_in": 1.058,
-   "ratio": 1.007,
+   "n_run": 932,
+   "ae_in": 1.06,
+   "ratio": 1.0,
    "ae_in_3": [
     1.05,
     1.04,
-    1.08
+    1.09
    ]
   },
   {
@@ -4490,9 +4533,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 4,
-   "n_run": 3154,
-   "ae_in": 1.017,
-   "ratio": 1.023,
+   "n_run": 3183,
+   "ae_in": 1.019,
+   "ratio": 1.024,
    "ae_in_3": [
     1.01,
     1.03,
@@ -4505,7 +4548,7 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 4,
-   "n_run": 8447,
+   "n_run": 8464,
    "ae_in": 1.014,
    "ratio": 1.023,
    "ae_in_3": [
@@ -4522,7 +4565,7 @@
    "n_art": 4,
    "n_run": 2243,
    "ae_in": 1.044,
-   "ratio": 1.076,
+   "ratio": 1.077,
    "ae_in_3": [
     1.06,
     1.0,
@@ -4535,8 +4578,8 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 4,
-   "n_run": 1246,
-   "ae_in": 1.066,
+   "n_run": 1250,
+   "ae_in": 1.067,
    "ratio": 1.053,
    "ae_in_3": [
     1.03,
@@ -4550,9 +4593,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 4,
-   "n_run": 388,
-   "ae_in": 1.079,
-   "ratio": 1.056,
+   "n_run": 389,
+   "ae_in": 1.078,
+   "ratio": 1.053,
    "ae_in_3": [
     1.03,
     1.13,
@@ -4565,7 +4608,7 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 4,
-   "n_run": 2515,
+   "n_run": 2535,
    "ae_in": 1.053,
    "ratio": 1.025,
    "ae_in_3": [
@@ -4580,8 +4623,8 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 4,
-   "n_run": 5304,
-   "ae_in": 1.029,
+   "n_run": 5332,
+   "ae_in": 1.028,
    "ratio": 1.027,
    "ae_in_3": [
     1.0,
@@ -4595,13 +4638,13 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 4,
-   "n_run": 2222,
-   "ae_in": 1.041,
-   "ratio": 1.015,
+   "n_run": 2228,
+   "ae_in": 1.042,
+   "ratio": 1.016,
    "ae_in_3": [
     1.07,
     1.01,
-    1.01
+    1.02
    ]
   },
   {
@@ -4625,8 +4668,8 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 4,
-   "n_run": 1760,
-   "ae_in": 1.043,
+   "n_run": 1764,
+   "ae_in": 1.044,
    "ratio": 1.026,
    "ae_in_3": [
     1.04,
@@ -4640,7 +4683,7 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 4,
-   "n_run": 4329,
+   "n_run": 4342,
    "ae_in": 1.052,
    "ratio": 1.048,
    "ae_in_3": [
@@ -4655,13 +4698,13 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 3,
-   "n_run": 1069,
-   "ae_in": 1.116,
-   "ratio": 1.006,
+   "n_run": 1072,
+   "ae_in": 1.111,
+   "ratio": 1.004,
    "ae_in_3": [
     1.12,
-    1.07,
-    1.14
+    1.06,
+    1.13
    ]
   },
   {
@@ -4685,9 +4728,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 3,
-   "n_run": 10066,
-   "ae_in": 1.033,
-   "ratio": 1.012,
+   "n_run": 10138,
+   "ae_in": 1.032,
+   "ratio": 1.011,
    "ae_in_3": [
     1.05,
     1.02,
@@ -4700,9 +4743,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 3,
-   "n_run": 3379,
-   "ae_in": 1.014,
-   "ratio": 1.02,
+   "n_run": 3385,
+   "ae_in": 1.016,
+   "ratio": 1.021,
    "ae_in_3": [
     1.02,
     1.04,
@@ -4715,9 +4758,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 3,
-   "n_run": 709,
+   "n_run": 710,
    "ae_in": 1.038,
-   "ratio": 1.011,
+   "ratio": 1.013,
    "ae_in_3": [
     1.04,
     1.1,
@@ -4730,13 +4773,13 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 3,
-   "n_run": 381,
-   "ae_in": 1.07,
-   "ratio": 1.031,
+   "n_run": 383,
+   "ae_in": 1.073,
+   "ratio": 1.036,
    "ae_in_3": [
     1.13,
     1.01,
-    1.01
+    1.02
    ]
   },
   {
@@ -4760,13 +4803,13 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 3,
-   "n_run": 2973,
-   "ae_in": 1.033,
-   "ratio": 1.011,
+   "n_run": 2981,
+   "ae_in": 1.031,
+   "ratio": 1.008,
    "ae_in_3": [
     1.02,
     1.02,
-    1.05
+    1.04
    ]
   },
   {
@@ -4775,13 +4818,13 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 3,
-   "n_run": 1096,
-   "ae_in": 1.063,
-   "ratio": 1.056,
+   "n_run": 1111,
+   "ae_in": 1.058,
+   "ratio": 1.051,
    "ae_in_3": [
     1.02,
     1.01,
-    1.11
+    1.1
    ]
   },
   {
@@ -4790,7 +4833,7 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 3,
-   "n_run": 4935,
+   "n_run": 4948,
    "ae_in": 1.019,
    "ratio": 0.976,
    "ae_in_3": [
@@ -4805,28 +4848,13 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 3,
-   "n_run": 457,
-   "ae_in": 1.062,
-   "ratio": 1.024,
+   "n_run": 459,
+   "ae_in": 1.06,
+   "ratio": 1.021,
    "ae_in_3": [
     1.04,
     1.0,
-    1.11
-   ]
-  },
-  {
-   "entity": "ジャングルポケット（3代以内）",
-   "cond": "高速馬場",
-   "dir": "+",
-   "source": "望田潤ブログ",
-   "n_art": 3,
-   "n_run": 1189,
-   "ae_in": 1.045,
-   "ratio": 1.079,
-   "ae_in_3": [
-    1.04,
-    1.15,
-    1.0
+    1.1
    ]
   },
   {
@@ -4835,9 +4863,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 3,
-   "n_run": 6039,
-   "ae_in": 1.027,
-   "ratio": 1.037,
+   "n_run": 6054,
+   "ae_in": 1.026,
+   "ratio": 1.036,
    "ae_in_3": [
     1.02,
     1.03,
@@ -4850,13 +4878,13 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 3,
-   "n_run": 928,
-   "ae_in": 1.085,
-   "ratio": 0.959,
+   "n_run": 930,
+   "ae_in": 1.083,
+   "ratio": 0.96,
    "ae_in_3": [
     1.09,
     1.1,
-    1.08
+    1.07
    ]
   },
   {
@@ -4865,28 +4893,13 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 3,
-   "n_run": 1884,
-   "ae_in": 1.063,
-   "ratio": 1.07,
+   "n_run": 1890,
+   "ae_in": 1.06,
+   "ratio": 1.069,
    "ae_in_3": [
     1.06,
     1.1,
-    1.05
-   ]
-  },
-  {
-   "entity": "ブレイヴェストローマン",
-   "cond": "小回り",
-   "dir": "+",
-   "source": "望田潤ブログ",
-   "n_art": 3,
-   "n_run": 817,
-   "ae_in": 1.052,
-   "ratio": 1.079,
-   "ae_in_3": [
-    1.03,
-    1.05,
-    1.09
+    1.04
    ]
   },
   {
@@ -4895,9 +4908,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 3,
-   "n_run": 4022,
+   "n_run": 4044,
    "ae_in": 1.069,
-   "ratio": 1.049,
+   "ratio": 1.05,
    "ae_in_3": [
     1.05,
     1.05,
@@ -4910,9 +4923,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 3,
-   "n_run": 1704,
-   "ae_in": 1.02,
-   "ratio": 1.009,
+   "n_run": 1713,
+   "ae_in": 1.024,
+   "ratio": 1.014,
    "ae_in_3": [
     1.0,
     1.02,
@@ -4925,13 +4938,13 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 3,
-   "n_run": 475,
-   "ae_in": 1.047,
-   "ratio": 1.024,
+   "n_run": 477,
+   "ae_in": 1.055,
+   "ratio": 1.028,
    "ae_in_3": [
     1.04,
     1.07,
-    1.04
+    1.06
    ]
   },
   {
@@ -4940,9 +4953,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 3,
-   "n_run": 4030,
-   "ae_in": 1.036,
-   "ratio": 1.059,
+   "n_run": 4052,
+   "ae_in": 1.037,
+   "ratio": 1.06,
    "ae_in_3": [
     1.04,
     1.06,
@@ -4955,7 +4968,7 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 3,
-   "n_run": 10268,
+   "n_run": 10334,
    "ae_in": 1.026,
    "ratio": 1.011,
    "ae_in_3": [
@@ -4970,9 +4983,9 @@
    "dir": "+",
    "source": "望田潤ブログ",
    "n_art": 3,
-   "n_run": 3276,
-   "ae_in": 1.024,
-   "ratio": 0.997,
+   "n_run": 3284,
+   "ae_in": 1.022,
+   "ratio": 0.996,
    "ae_in_3": [
     1.0,
     1.09,
@@ -4985,9 +4998,9 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 3,
-   "n_run": 3446,
-   "ae_in": 1.04,
-   "ratio": 1.045,
+   "n_run": 3468,
+   "ae_in": 1.039,
+   "ratio": 1.044,
    "ae_in_3": [
     1.03,
     1.05,
@@ -5000,9 +5013,9 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 3,
-   "n_run": 2271,
-   "ae_in": 1.071,
-   "ratio": 1.077,
+   "n_run": 2300,
+   "ae_in": 1.072,
+   "ratio": 1.078,
    "ae_in_3": [
     1.12,
     1.09,
@@ -5015,7 +5028,7 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 3,
-   "n_run": 2790,
+   "n_run": 2817,
    "ae_in": 1.073,
    "ratio": 1.068,
    "ae_in_3": [
@@ -5030,9 +5043,9 @@
    "dir": "+",
    "source": "坂上明大の血統査定",
    "n_art": 3,
-   "n_run": 2533,
-   "ae_in": 1.029,
-   "ratio": 1.029,
+   "n_run": 2545,
+   "ae_in": 1.028,
+   "ratio": 1.028,
    "ae_in_3": [
     1.02,
     1.06,
@@ -5047,7 +5060,7 @@
    "n_art": 3,
    "n_run": 1634,
    "ae_in": 1.082,
-   "ratio": 1.068,
+   "ratio": 1.069,
    "ae_in_3": [
     1.04,
     1.36,
@@ -5062,7 +5075,7 @@
    "n_art": 3,
    "n_run": 652,
    "ae_in": 1.077,
-   "ratio": 1.048,
+   "ratio": 1.05,
    "ae_in_3": [
     1.06,
     1.33,
