@@ -192,17 +192,7 @@
    "dam": "トップオブザヘヴン",
    "damsire": "キングカメハメハ",
    "recent": [],
-   "pedigree": {
-    "S": "ミッキーアイル",
-    "D": "トップオブザヘヴン",
-    "DS": "キングカメハメハ",
-    "DD": "アイアンドユー",
-    "SS": "ディープインパクト",
-    "SSS": "サンデーサイレンス",
-    "SSSS": "Halo",
-    "DSS": "Kingmambo",
-    "DSSS": "Mr. Prospector"
-   }
+   "pedigree": {}
   },
   {
    "gate": null,
@@ -305,17 +295,7 @@
    "dam": "ラストラフ",
    "damsire": "ゴールドアリュール",
    "recent": [],
-   "pedigree": {
-    "S": "ルーラーシップ",
-    "D": "ラストラフ",
-    "DS": "ゴールドアリュール",
-    "DD": "アーマイン",
-    "SS": "キングカメハメハ",
-    "SSS": "Kingmambo",
-    "SSSS": "Mr. Prospector",
-    "DSS": "サンデーサイレンス",
-    "DSSS": "Halo"
-   }
+   "pedigree": {}
   },
   {
    "gate": null,
