@@ -113,7 +113,15 @@
      "behind": -0.1
     }
    ],
-   "pedigree": {}
+   "pedigree": {
+    "S": "ダイワメジャー",
+    "D": "アラピンタ",
+    "DS": "Medicean",
+    "DD": "Altruiste",
+    "SS": "サンデーサイレンス",
+    "SSS": "Halo",
+    "DSS": "Machiavellian"
+   }
   },
   {
    "gate": null,
