@@ -378,7 +378,16 @@
      "behind": 0.9
     }
    ],
-   "pedigree": {}
+   "pedigree": {
+    "S": "タリスマニック",
+    "D": "ヌーヴォーロジェ",
+    "DS": "エピファネイア",
+    "DD": "エアカリナン",
+    "SS": "Medaglia d'Oro",
+    "SSS": "El Prado",
+    "DSS": "シンボリクリスエス",
+    "DSSS": "Kris S."
+   }
   },
   {
    "gate": null,

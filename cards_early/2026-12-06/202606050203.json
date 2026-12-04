@@ -947,7 +947,15 @@
      "behind": 0.7
     }
    ],
-   "pedigree": {}
+   "pedigree": {
+    "S": "シルバーステート",
+    "D": "ハクモクレン",
+    "DS": "Shanghai Bobby",
+    "DD": "Conway Two Step",
+    "SS": "ディープインパクト",
+    "SSS": "サンデーサイレンス",
+    "SSSS": "Halo"
+   }
   },
   {
    "gate": null,

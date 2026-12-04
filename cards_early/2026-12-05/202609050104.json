@@ -1,6 +1,6 @@
 {
  "race_id": "202609050104",
- "provisional_numbers": true,
+ "provisional_numbers": false,
  "date": "2026-12-05",
  "course": "阪神",
  "race_no": 4,
@@ -12,7 +12,7 @@
  "going": null,
  "entries": [
   {
-   "gate": null,
+   "gate": 1,
    "number": 1,
    "horse_id": "2024100205",
    "name": "エフティヒア",
@@ -84,49 +84,49 @@
    }
   },
   {
-   "gate": null,
+   "gate": 2,
    "number": 2,
-   "horse_id": "2024100418",
-   "name": "クリノアペイロン",
+   "horse_id": "2024106537",
+   "name": "フィネスブレード",
    "sex": "牡",
    "age": 2,
    "weight": 56.0,
-   "jockey": "川須栄彦",
-   "trainer": "秋山真一郎",
+   "jockey": "西村淳也",
+   "trainer": "藤原英昭",
    "odds": null,
    "popularity": null,
    "body_weight_diff": null,
-   "sire": "ルーラーシップ",
-   "dam": "オンファロス",
+   "sire": "ロードカナロア",
+   "dam": "フィニフティ",
    "damsire": "ディープインパクト",
    "recent": [
     {
-     "date": "2026-11-15",
+     "date": "2026-11-22",
      "course": "京都",
      "race_name": "新馬",
-     "race_id": "202608050405",
+     "race_id": "202608050605",
      "grade": null,
-     "finish": 5,
-     "n_runners": 18,
-     "number": 17,
-     "popularity": 17,
-     "jockey": "川須栄彦",
+     "finish": 2,
+     "n_runners": 11,
+     "number": 9,
+     "popularity": 2,
+     "jockey": "北村友一",
      "weight_carried": 56.0,
-     "distance": 1600,
+     "distance": 1800,
      "surface": "芝",
-     "time_sec": 95.9,
-     "going": "重",
-     "body_weight": 428,
-     "passing": "11-13",
-     "last3f": 35.7,
-     "behind": 0.4
+     "time_sec": 107.9,
+     "going": "良",
+     "body_weight": 454,
+     "passing": "4-4",
+     "last3f": 33.8,
+     "behind": 0.1
     }
    ],
    "pedigree": {
-    "S": "ルーラーシップ",
-    "D": "オンファロス",
+    "S": "ロードカナロア",
+    "D": "フィニフティ",
     "DS": "ディープインパクト",
-    "DD": "カーラパワー",
+    "DD": "ココシュニック",
     "SS": "キングカメハメハ",
     "SSS": "Kingmambo",
     "SSSS": "Mr. Prospector",
@@ -135,7 +135,7 @@
    }
   },
   {
-   "gate": null,
+   "gate": 3,
    "number": 3,
    "horse_id": "2024105837",
    "name": "サイモンジェセル",
@@ -204,8 +204,59 @@
    }
   },
   {
-   "gate": null,
+   "gate": 4,
    "number": 4,
+   "horse_id": "2024100418",
+   "name": "クリノアペイロン",
+   "sex": "牡",
+   "age": 2,
+   "weight": 56.0,
+   "jockey": "川須栄彦",
+   "trainer": "秋山真一郎",
+   "odds": null,
+   "popularity": null,
+   "body_weight_diff": null,
+   "sire": "ルーラーシップ",
+   "dam": "オンファロス",
+   "damsire": "ディープインパクト",
+   "recent": [
+    {
+     "date": "2026-11-15",
+     "course": "京都",
+     "race_name": "新馬",
+     "race_id": "202608050405",
+     "grade": null,
+     "finish": 5,
+     "n_runners": 18,
+     "number": 17,
+     "popularity": 17,
+     "jockey": "川須栄彦",
+     "weight_carried": 56.0,
+     "distance": 1600,
+     "surface": "芝",
+     "time_sec": 95.9,
+     "going": "重",
+     "body_weight": 428,
+     "passing": "11-13",
+     "last3f": 35.7,
+     "behind": 0.4
+    }
+   ],
+   "pedigree": {
+    "S": "ルーラーシップ",
+    "D": "オンファロス",
+    "DS": "ディープインパクト",
+    "DD": "カーラパワー",
+    "SS": "キングカメハメハ",
+    "SSS": "Kingmambo",
+    "SSSS": "Mr. Prospector",
+    "DSS": "サンデーサイレンス",
+    "DSSS": "Halo"
+   }
+  },
+  {
+   "gate": 5,
+   "number": 5,
    "horse_id": "2024106422",
    "name": "ジーティーギャング",
    "sex": "牡",
@@ -251,8 +302,8 @@
    }
   },
   {
-   "gate": null,
-   "number": 5,
+   "gate": 6,
+   "number": 6,
    "horse_id": "2024101226",
    "name": "ディアサンライズ",
    "sex": "牝",
@@ -302,58 +353,7 @@
    }
   },
   {
-   "gate": null,
-   "number": 6,
-   "horse_id": "2024106537",
-   "name": "フィネスブレード",
-   "sex": "牡",
-   "age": 2,
-   "weight": 56.0,
-   "jockey": "西村淳也",
-   "trainer": "藤原英昭",
-   "odds": null,
-   "popularity": null,
-   "body_weight_diff": null,
-   "sire": "ロードカナロア",
-   "dam": "フィニフティ",
-   "damsire": "ディープインパクト",
-   "recent": [
-    {
-     "date": "2026-11-22",
-     "course": "京都",
-     "race_name": "新馬",
-     "race_id": "202608050605",
-     "grade": null,
-     "finish": 2,
-     "n_runners": 11,
-     "number": 9,
-     "popularity": 2,
-     "jockey": "北村友一",
-     "weight_carried": 56.0,
-     "distance": 1800,
-     "surface": "芝",
-     "time_sec": 107.9,
-     "going": "良",
-     "body_weight": 454,
-     "passing": "4-4",
-     "last3f": 33.8,
-     "behind": 0.1
-    }
-   ],
-   "pedigree": {
-    "S": "ロードカナロア",
-    "D": "フィニフティ",
-    "DS": "ディープインパクト",
-    "DD": "ココシュニック",
-    "SS": "キングカメハメハ",
-    "SSS": "Kingmambo",
-    "SSSS": "Mr. Prospector",
-    "DSS": "サンデーサイレンス",
-    "DSSS": "Halo"
-   }
-  },
-  {
-   "gate": null,
+   "gate": 7,
    "number": 7,
    "horse_id": "2024103633",
    "name": "マイネルブラントン",
@@ -412,10 +412,19 @@
      "behind": 1.5
     }
    ],
-   "pedigree": {}
+   "pedigree": {
+    "S": "ダノンバラード",
+    "D": "マイネショコラーデ",
+    "DS": "ロージズインメイ",
+    "DD": "コスモヴァレンチ",
+    "SS": "ディープインパクト",
+    "SSS": "サンデーサイレンス",
+    "SSSS": "Halo",
+    "DSS": "Devil's Bag"
+   }
   },
   {
-   "gate": null,
+   "gate": 8,
    "number": 8,
    "horse_id": "2024104846",
    "name": "レガリアフォリア",

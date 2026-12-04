@@ -468,7 +468,17 @@
      "behind": 0.3
     }
    ],
-   "pedigree": {}
+   "pedigree": {
+    "S": "シルバーステート",
+    "D": "タワハブ",
+    "DS": "Kingman",
+    "DD": "Mawheba",
+    "SS": "ディープインパクト",
+    "SSS": "サンデーサイレンス",
+    "SSSS": "Halo",
+    "DSS": "Invincible Spirit",
+    "DSSS": "Green Desert"
+   }
   },
   {
    "gate": null,

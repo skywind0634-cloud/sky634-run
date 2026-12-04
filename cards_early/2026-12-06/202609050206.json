@@ -55,18 +55,7 @@
    "dam": "タイムピース",
    "damsire": "ルーラーシップ",
    "recent": [],
-   "pedigree": {
-    "S": "キズナ",
-    "D": "タイムピース",
-    "DS": "ルーラーシップ",
-    "DD": "エアラグーン",
-    "SS": "ディープインパクト",
-    "SSS": "サンデーサイレンス",
-    "SSSS": "Halo",
-    "DSS": "キングカメハメハ",
-    "DSSS": "Kingmambo",
-    "DSSSS": "Mr. Prospector"
-   }
+   "pedigree": {}
   },
   {
    "gate": null,
