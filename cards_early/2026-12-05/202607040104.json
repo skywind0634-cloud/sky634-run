@@ -767,7 +767,17 @@
      "behind": 0.0
     }
    ],
-   "pedigree": {}
+   "pedigree": {
+    "S": "ルーラーシップ",
+    "D": "クイーンズキトゥン",
+    "DS": "ディープインパクト",
+    "DD": "ステファニーズキトゥン",
+    "SS": "キングカメハメハ",
+    "SSS": "Kingmambo",
+    "SSSS": "Mr. Prospector",
+    "DSS": "サンデーサイレンス",
+    "DSSS": "Halo"
+   }
   }
  ]
 }

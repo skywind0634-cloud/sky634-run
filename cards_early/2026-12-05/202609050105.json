@@ -168,18 +168,7 @@
    "dam": "シネマトグラフ",
    "damsire": "ロードカナロア",
    "recent": [],
-   "pedigree": {
-    "S": "オルフェーヴル",
-    "D": "シネマトグラフ",
-    "DS": "ロードカナロア",
-    "DD": "アイランドファッション",
-    "SS": "ステイゴールド",
-    "SSS": "サンデーサイレンス",
-    "SSSS": "Halo",
-    "DSS": "キングカメハメハ",
-    "DSSS": "Kingmambo",
-    "DSSSS": "Mr. Prospector"
-   }
+   "pedigree": {}
   },
   {
    "gate": 7,

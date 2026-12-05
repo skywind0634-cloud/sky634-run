@@ -245,17 +245,7 @@
    "dam": "ルナカリーナ",
    "damsire": "オルフェーヴル",
    "recent": [],
-   "pedigree": {
-    "S": "タリスマニック",
-    "D": "ルナカリーナ",
-    "DS": "オルフェーヴル",
-    "DD": "ベラルーナ",
-    "SS": "Medaglia d'Oro",
-    "SSS": "El Prado",
-    "DSS": "ステイゴールド",
-    "DSSS": "サンデーサイレンス",
-    "DSSSS": "Halo"
-   }
+   "pedigree": {}
   },
   {
    "gate": 8,

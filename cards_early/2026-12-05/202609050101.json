@@ -429,7 +429,15 @@
      "behind": 3.6
     }
    ],
-   "pedigree": {}
+   "pedigree": {
+    "S": "モーリス",
+    "D": "カラズマッチポイント",
+    "DS": "Curlin",
+    "DD": "Home Court",
+    "SS": "スクリーンヒーロー",
+    "SSS": "グラスワンダー",
+    "DSS": "Smart Strike"
+   }
   },
   {
    "gate": 7,
