@@ -321,7 +321,16 @@
      "behind": 1.8
     }
    ],
-   "pedigree": {}
+   "pedigree": {
+    "S": "シャンハイボビー",
+    "D": "ジョインザフロウ",
+    "DS": "ルーラーシップ",
+    "DD": "ウィズザフロウ",
+    "SS": "Harlan's Holiday",
+    "DSS": "キングカメハメハ",
+    "DSSS": "Kingmambo",
+    "DSSSS": "Mr. Prospector"
+   }
   },
   {
    "gate": 5,
