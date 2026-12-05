@@ -1460,7 +1460,14 @@
      "behind": 0.1
     }
    ],
-   "pedigree": {}
+   "pedigree": {
+    "S": "アニマルキングダム",
+    "D": "レディバゴ",
+    "DS": "バゴ",
+    "DD": "ビリーヴザミラクル",
+    "SS": "Leroidesanimaux",
+    "DSS": "Nashwan"
+   }
   },
   {
    "gate": 7,

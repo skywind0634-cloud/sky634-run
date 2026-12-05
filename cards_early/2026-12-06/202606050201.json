@@ -408,7 +408,15 @@
      "behind": 1.4
     }
    ],
-   "pedigree": {}
+   "pedigree": {
+    "S": "ディスクリートキャット",
+    "D": "ベネフィサンス",
+    "DS": "パイロ",
+    "DD": "チャリティークエスト",
+    "SS": "Forestry",
+    "DSS": "Pulpit",
+    "DSSS": "A.P. Indy"
+   }
   },
   {
    "gate": 3,
