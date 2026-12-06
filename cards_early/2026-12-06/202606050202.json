@@ -511,7 +511,16 @@
      "behind": 4.2
     }
    ],
-   "pedigree": {}
+   "pedigree": {
+    "S": "マクフィ",
+    "D": "ルイゼリアクィーン",
+    "DS": "キングズベスト",
+    "DD": "ヴィクトリアルイゼ",
+    "SS": "Dubawi",
+    "SSS": "Dubai Millennium",
+    "DSS": "Kingmambo",
+    "DSSS": "Mr. Prospector"
+   }
   },
   {
    "gate": 5,
