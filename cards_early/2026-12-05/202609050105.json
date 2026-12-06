@@ -225,16 +225,7 @@
    "dam": "カレンシリエージョ",
    "damsire": "ハービンジャー",
    "recent": [],
-   "pedigree": {
-    "S": "ルーラーシップ",
-    "D": "カレンシリエージョ",
-    "DS": "ハービンジャー",
-    "DD": "ベルアリュール2",
-    "SS": "キングカメハメハ",
-    "SSS": "Kingmambo",
-    "SSSS": "Mr. Prospector",
-    "DSS": "Dansili"
-   }
+   "pedigree": {}
   }
  ]
 }
