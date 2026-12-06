@@ -473,15 +473,7 @@
      "behind": 1.4
     }
    ],
-   "pedigree": {
-    "S": "マテラスカイ",
-    "D": "パッション",
-    "DS": "アフリート",
-    "DD": "フェルメールブルー",
-    "SS": "Speightstown",
-    "SSS": "Gone West",
-    "DSS": "Mr. Prospector"
-   }
+   "pedigree": {}
   },
   {
    "gate": 5,
