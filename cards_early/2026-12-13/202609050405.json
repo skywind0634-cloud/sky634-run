@@ -107,7 +107,13 @@
    "dam": "ゴーイングトゥベガス",
    "damsire": "Goldencents",
    "recent": [],
-   "pedigree": {}
+   "pedigree": {
+    "S": "Frankel",
+    "D": "ゴーイングトゥベガス",
+    "DS": "Goldencents",
+    "DD": "Hard to Resist",
+    "SS": "Galileo"
+   }
   },
   {
    "gate": null,
@@ -181,7 +187,16 @@
    "dam": "クロワドフェール",
    "damsire": "ハービンジャー",
    "recent": [],
-   "pedigree": {}
+   "pedigree": {
+    "S": "フィエールマン",
+    "D": "クロワドフェール",
+    "DS": "ハービンジャー",
+    "DD": "ジュモー",
+    "SS": "ディープインパクト",
+    "SSS": "サンデーサイレンス",
+    "SSSS": "Halo",
+    "DSS": "Dansili"
+   }
   },
   {
    "gate": null,

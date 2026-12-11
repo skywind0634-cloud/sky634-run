@@ -635,7 +635,17 @@
      "behind": 1.3
     }
    ],
-   "pedigree": {}
+   "pedigree": {
+    "S": "タリスマニック",
+    "D": "エアショウ",
+    "DS": "ディープスカイ",
+    "DD": "トークショウ",
+    "SS": "Medaglia d'Oro",
+    "SSS": "El Prado",
+    "DSS": "アグネスタキオン",
+    "DSSS": "サンデーサイレンス",
+    "DSSSS": "Halo"
+   }
   },
   {
    "gate": null,
