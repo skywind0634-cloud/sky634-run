@@ -671,7 +671,14 @@
      "behind": 1.3
     }
    ],
-   "pedigree": {}
+   "pedigree": {
+    "S": "シニスターミニスター",
+    "D": "ハヤブサエミネンス",
+    "DS": "Medaglia d'Oro",
+    "DD": "Preeminence",
+    "SS": "Old Trieste",
+    "DSS": "El Prado"
+   }
   },
   {
    "gate": null,

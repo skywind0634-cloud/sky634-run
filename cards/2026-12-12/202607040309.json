@@ -1,6 +1,6 @@
 {
  "race_id": "202607040309",
- "provisional_numbers": false,
+ "provisional_numbers": true,
  "date": "2026-12-12",
  "course": "中京",
  "race_no": 9,
@@ -9,10 +9,10 @@
  "surface": "ダ",
  "distance": 1900,
  "layout": null,
- "going": null,
+ "going": "重",
  "entries": [
   {
-   "gate": 1,
+   "gate": null,
    "number": 1,
    "horse_id": "2023102398",
    "name": "アラビアンドリーム",
@@ -21,8 +21,8 @@
    "weight": 57.0,
    "jockey": "小沢大仁",
    "trainer": "栗田徹",
-   "odds": null,
-   "popularity": null,
+   "odds": 14.6,
+   "popularity": 7,
    "body_weight_diff": null,
    "sire": "ゴールドドリーム",
    "dam": "ハイエストクイーン",
@@ -125,7 +125,7 @@
    }
   },
   {
-   "gate": 2,
+   "gate": null,
    "number": 2,
    "horse_id": "2023103398",
    "name": "ダノンオブアイデア",
@@ -134,8 +134,8 @@
    "weight": 57.0,
    "jockey": "R.キング",
    "trainer": "藤原英昭",
-   "odds": null,
-   "popularity": null,
+   "odds": 5.6,
+   "popularity": 4,
    "body_weight_diff": null,
    "sire": "エピファネイア",
    "dam": "コンペティションオブアイデアズ",
@@ -237,7 +237,7 @@
    }
   },
   {
-   "gate": 3,
+   "gate": null,
    "number": 3,
    "horse_id": "2021100303",
    "name": "ブリオメンテ",
@@ -246,8 +246,8 @@
    "weight": 58.0,
    "jockey": "吉村誠之助",
    "trainer": "千田輝彦",
-   "odds": null,
-   "popularity": null,
+   "odds": 6.2,
+   "popularity": 5,
    "body_weight_diff": null,
    "sire": "ドゥラメンテ",
    "dam": "フィールグリュック",
@@ -349,7 +349,7 @@
    }
   },
   {
-   "gate": 4,
+   "gate": null,
    "number": 4,
    "horse_id": "2022105794",
    "name": "ラテライト",
@@ -358,8 +358,8 @@
    "weight": 56.0,
    "jockey": "西村淳也",
    "trainer": "橋田宜長",
-   "odds": null,
-   "popularity": null,
+   "odds": 5.4,
+   "popularity": 3,
    "body_weight_diff": null,
    "sire": "ブリックスアンドモルタル",
    "dam": "サルサドゥーラ",
@@ -461,7 +461,7 @@
    }
   },
   {
-   "gate": 5,
+   "gate": null,
    "number": 5,
    "horse_id": "2023106198",
    "name": "パワポケグッド",
@@ -470,8 +470,8 @@
    "weight": 57.0,
    "jockey": "秋山稔樹",
    "trainer": "大和田成",
-   "odds": null,
-   "popularity": null,
+   "odds": 104.2,
+   "popularity": 11,
    "body_weight_diff": null,
    "sire": "インカンテーション",
    "dam": "パワポケエリ",
@@ -574,7 +574,7 @@
    }
   },
   {
-   "gate": 5,
+   "gate": null,
    "number": 6,
    "horse_id": "2023102582",
    "name": "テイエムスターラン",
@@ -583,8 +583,8 @@
    "weight": 55.0,
    "jockey": "△柴田裕一郎",
    "trainer": "小椋研介",
-   "odds": null,
-   "popularity": null,
+   "odds": 10.3,
+   "popularity": 6,
    "body_weight_diff": null,
    "sire": "シニスターミニスター",
    "dam": "ストロングハート",
@@ -685,7 +685,7 @@
    }
   },
   {
-   "gate": 6,
+   "gate": null,
    "number": 7,
    "horse_id": "2021106370",
    "name": "チェイスザウィンド",
@@ -694,8 +694,8 @@
    "weight": 55.0,
    "jockey": "▲水沼元輝",
    "trainer": "石栗龍彦",
-   "odds": null,
-   "popularity": null,
+   "odds": 81.8,
+   "popularity": 10,
    "body_weight_diff": null,
    "sire": "ラブリーデイ",
    "dam": "クリスプウインド",
@@ -796,7 +796,7 @@
    }
   },
   {
-   "gate": 6,
+   "gate": null,
    "number": 8,
    "horse_id": "2023102082",
    "name": "ボーントゥウォリア",
@@ -864,7 +864,7 @@
    }
   },
   {
-   "gate": 7,
+   "gate": null,
    "number": 9,
    "horse_id": "2022101255",
    "name": "ステイアンビシャス",
@@ -873,8 +873,8 @@
    "weight": 58.0,
    "jockey": "佐々木大輔",
    "trainer": "堀内岳志",
-   "odds": null,
-   "popularity": null,
+   "odds": 5.2,
+   "popularity": 2,
    "body_weight_diff": null,
    "sire": "ドレフォン",
    "dam": "グロリアスブレイク",
@@ -974,7 +974,7 @@
    }
   },
   {
-   "gate": 7,
+   "gate": null,
    "number": 10,
    "horse_id": "2023105444",
    "name": "ポップアップ",
@@ -983,8 +983,8 @@
    "weight": 54.0,
    "jockey": "▲河原田菜々",
    "trainer": "寺島良",
-   "odds": null,
-   "popularity": null,
+   "odds": 3.4,
+   "popularity": 1,
    "body_weight_diff": null,
    "sire": "ロジャーバローズ",
    "dam": "ネガイ",
@@ -1089,7 +1089,7 @@
    }
   },
   {
-   "gate": 8,
+   "gate": null,
    "number": 11,
    "horse_id": "2022105903",
    "name": "トーアケルキラ",
@@ -1098,8 +1098,8 @@
    "weight": 56.0,
    "jockey": "△石田拓郎",
    "trainer": "辻哲英",
-   "odds": null,
-   "popularity": null,
+   "odds": 24.3,
+   "popularity": 8,
    "body_weight_diff": null,
    "sire": "イスラボニータ",
    "dam": "トーアシシイ",
@@ -1199,7 +1199,7 @@
    }
   },
   {
-   "gate": 8,
+   "gate": null,
    "number": 12,
    "horse_id": "2023106177",
    "name": "エクセルクラウン",
@@ -1208,8 +1208,8 @@
    "weight": 57.0,
    "jockey": "菊沢一樹",
    "trainer": "菊沢隆徳",
-   "odds": null,
-   "popularity": null,
+   "odds": 45.8,
+   "popularity": 9,
    "body_weight_diff": null,
    "sire": "サトノアラジン",
    "dam": "ミシシッピコースト",

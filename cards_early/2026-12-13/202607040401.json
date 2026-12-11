@@ -342,15 +342,7 @@
      "behind": 3.4
     }
    ],
-   "pedigree": {
-    "S": "モーニン",
-    "D": "キラステラ",
-    "DS": "ハービンジャー",
-    "DD": "サイレントソニック",
-    "SS": "ヘニーヒューズ",
-    "SSS": "Hennessy",
-    "DSS": "Dansili"
-   }
+   "pedigree": {}
   },
   {
    "gate": null,

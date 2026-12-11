@@ -528,16 +528,7 @@
      "behind": 5.0
     }
    ],
-   "pedigree": {
-    "S": "ニューイヤーズデイ",
-    "D": "サンドラバローズ",
-    "DS": "ディープインパクト",
-    "DD": "メジロサンドラ",
-    "SS": "Street Cry",
-    "SSS": "Machiavellian",
-    "DSS": "サンデーサイレンス",
-    "DSSS": "Halo"
-   }
+   "pedigree": {}
   },
   {
    "gate": null,
