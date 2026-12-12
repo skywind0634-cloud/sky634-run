@@ -700,15 +700,7 @@
      "behind": 3.1
     }
    ],
-   "pedigree": {
-    "S": "ダノンバラード",
-    "D": "パールオブアフリカ",
-    "DS": "Jeremy",
-    "DD": "Kournikova",
-    "SS": "ディープインパクト",
-    "SSS": "サンデーサイレンス",
-    "SSSS": "Halo"
-   }
+   "pedigree": {}
   },
   {
    "gate": null,
