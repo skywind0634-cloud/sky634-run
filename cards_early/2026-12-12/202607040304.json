@@ -50,16 +50,7 @@
      "behind": 2.0
     }
    ],
-   "pedigree": {
-    "S": "モズアスコット",
-    "D": "サイトディーラー",
-    "DS": "キングカメハメハ",
-    "DD": "ベストブート",
-    "SS": "Frankel",
-    "SSS": "Galileo",
-    "DSS": "Kingmambo",
-    "DSSS": "Mr. Prospector"
-   }
+   "pedigree": {}
   },
   {
    "gate": 1,

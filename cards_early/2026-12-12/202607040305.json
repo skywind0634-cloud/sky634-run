@@ -214,15 +214,7 @@
    "dam": "メイデイローズ",
    "damsire": "Rockport Harbor",
    "recent": [],
-   "pedigree": {
-    "S": "コントレイル",
-    "D": "メイデイローズ",
-    "DS": "Rockport Harbor",
-    "DD": "May Day Bluff",
-    "SS": "ディープインパクト",
-    "SSS": "サンデーサイレンス",
-    "SSSS": "Halo"
-   }
+   "pedigree": {}
   },
   {
    "gate": 7,
