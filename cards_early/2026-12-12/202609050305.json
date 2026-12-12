@@ -28,7 +28,14 @@
    "dam": "アントワープ",
    "damsire": "キングカメハメハ",
    "recent": [],
-   "pedigree": {}
+   "pedigree": {
+    "S": "カラヴァッジオ",
+    "D": "アントワープ",
+    "DS": "キングカメハメハ",
+    "DD": "フランダース",
+    "DSS": "Kingmambo",
+    "DSSS": "Mr. Prospector"
+   }
   },
   {
    "gate": 2,

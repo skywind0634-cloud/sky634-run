@@ -332,7 +332,18 @@
    "dam": "エルカスティージョ",
    "damsire": "ロードカナロア",
    "recent": [],
-   "pedigree": {}
+   "pedigree": {
+    "S": "ポエティックフレア",
+    "D": "エルカスティージョ",
+    "DS": "ロードカナロア",
+    "DD": "エルミラドール",
+    "SS": "Dawn Approach",
+    "SSS": "New Approach",
+    "SSSS": "Galileo",
+    "DSS": "キングカメハメハ",
+    "DSSS": "Kingmambo",
+    "DSSSS": "Mr. Prospector"
+   }
   },
   {
    "gate": 7,
