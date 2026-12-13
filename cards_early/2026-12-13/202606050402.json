@@ -71,14 +71,7 @@
      "behind": 0.3
     }
    ],
-   "pedigree": {
-    "S": "ステルヴィオ",
-    "D": "トーホウレジーナ",
-    "DS": "キングズベスト",
-    "DD": "トーホウアスカ",
-    "DSS": "Kingmambo",
-    "DSSS": "Mr. Prospector"
-   }
+   "pedigree": {}
   },
   {
    "gate": null,
