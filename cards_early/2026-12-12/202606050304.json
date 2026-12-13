@@ -374,7 +374,15 @@
      "behind": 0.8
     }
    ],
-   "pedigree": {}
+   "pedigree": {
+    "S": "キタサンブラック",
+    "D": "ピンクアリエス",
+    "DS": "キングカメハメハ",
+    "DD": "ピノシェット",
+    "SS": "ブラックタイド",
+    "DSS": "Kingmambo",
+    "DSSS": "Mr. Prospector"
+   }
   },
   {
    "gate": 3,

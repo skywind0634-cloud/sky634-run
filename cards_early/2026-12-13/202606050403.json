@@ -97,7 +97,17 @@
      "behind": 0.9
     }
    ],
-   "pedigree": {}
+   "pedigree": {
+    "S": "リアルスティール",
+    "D": "リーベグランツ",
+    "DS": "ノヴェリスト",
+    "DD": "オネストリーダーリン",
+    "SS": "ディープインパクト",
+    "SSS": "サンデーサイレンス",
+    "SSSS": "Halo",
+    "DSS": "Monsun",
+    "DSSS": "Konigsstuhl"
+   }
   },
   {
    "gate": 2,

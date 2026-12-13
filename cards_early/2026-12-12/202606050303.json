@@ -1114,7 +1114,15 @@
      "behind": 0.4
     }
    ],
-   "pedigree": {}
+   "pedigree": {
+    "S": "エフフォーリア",
+    "D": "プリンセスルーシー",
+    "DS": "Strategic Prince",
+    "DD": "Leala",
+    "SS": "エピファネイア",
+    "SSS": "シンボリクリスエス",
+    "SSSS": "Kris S."
+   }
   }
  ]
 }
