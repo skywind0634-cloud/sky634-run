@@ -532,7 +532,15 @@
      "behind": 2.0
     }
    ],
-   "pedigree": {}
+   "pedigree": {
+    "S": "フィレンツェファイア",
+    "D": "アビイロード",
+    "DS": "ストリートセンス",
+    "DD": "ミンティエアー",
+    "SS": "Poseidon's Warrior",
+    "DSS": "Street Cry",
+    "DSSS": "Machiavellian"
+   }
   },
   {
    "gate": null,

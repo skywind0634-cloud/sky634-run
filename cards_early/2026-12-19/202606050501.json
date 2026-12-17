@@ -422,7 +422,15 @@
      "behind": 1.6
     }
    ],
-   "pedigree": {}
+   "pedigree": {
+    "S": "シャンハイボビー",
+    "D": "シェリーカスク",
+    "DS": "ハーツクライ",
+    "DD": "モエレヒストリー",
+    "SS": "Harlan's Holiday",
+    "DSS": "サンデーサイレンス",
+    "DSSS": "Halo"
+   }
   },
   {
    "gate": null,

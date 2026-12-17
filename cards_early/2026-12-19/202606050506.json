@@ -328,7 +328,17 @@
    "dam": "ミモザイエロー",
    "damsire": "オルフェーヴル",
    "recent": [],
-   "pedigree": {}
+   "pedigree": {
+    "S": "ニューイヤーズデイ",
+    "D": "ミモザイエロー",
+    "DS": "オルフェーヴル",
+    "DD": "ロックマイハート",
+    "SS": "Street Cry",
+    "SSS": "Machiavellian",
+    "DSS": "ステイゴールド",
+    "DSSS": "サンデーサイレンス",
+    "DSSSS": "Halo"
+   }
   },
   {
    "gate": null,
@@ -376,13 +386,7 @@
    "dam": "キストゥリメンバー",
    "damsire": "Big Brown",
    "recent": [],
-   "pedigree": {
-    "S": "キタサンブラック",
-    "D": "キストゥリメンバー",
-    "DS": "Big Brown",
-    "DD": "Taft Lil Queen",
-    "SS": "ブラックタイド"
-   }
+   "pedigree": {}
   },
   {
    "gate": null,

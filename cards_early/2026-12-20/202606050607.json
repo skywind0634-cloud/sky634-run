@@ -117,7 +117,13 @@
      "behind": 0.5
     }
    ],
-   "pedigree": {}
+   "pedigree": {
+    "S": "イスラボニータ",
+    "D": "インディアマントゥアナ",
+    "DS": "Wilburn",
+    "DD": "Speed Wagon",
+    "SS": "フジキセキ"
+   }
   },
   {
    "gate": null,
@@ -715,7 +721,13 @@
      "behind": 1.2
     }
    ],
-   "pedigree": {}
+   "pedigree": {
+    "S": "マインドユアビスケッツ",
+    "D": "ミントフレッシュ",
+    "DS": "War Front",
+    "DD": "Minorette",
+    "SS": "Posse"
+   }
   },
   {
    "gate": null,
@@ -756,7 +768,15 @@
      "behind": 0.8
     }
    ],
-   "pedigree": {}
+   "pedigree": {
+    "S": "レイデオロ",
+    "D": "トモジャプリマ",
+    "DS": "ブラックタイド",
+    "DD": "クイーンオブハルカ",
+    "SS": "キングカメハメハ",
+    "SSS": "Kingmambo",
+    "SSSS": "Mr. Prospector"
+   }
   },
   {
    "gate": null,

@@ -969,7 +969,16 @@
      "behind": 1.4
     }
    ],
-   "pedigree": {}
+   "pedigree": {
+    "S": "マテラスカイ",
+    "D": "ウイングルイーズ",
+    "DS": "ハーツクライ",
+    "DD": "ビューティーコンテスト",
+    "SS": "Speightstown",
+    "SSS": "Gone West",
+    "DSS": "サンデーサイレンス",
+    "DSSS": "Halo"
+   }
   }
  ]
 }

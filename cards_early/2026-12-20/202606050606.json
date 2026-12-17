@@ -133,7 +133,17 @@
    "dam": "ココフィーユ",
    "damsire": "ロードカナロア",
    "recent": [],
-   "pedigree": {}
+   "pedigree": {
+    "S": "ルヴァンスレーヴ",
+    "D": "ココフィーユ",
+    "DS": "ロードカナロア",
+    "DD": "ブルーミングスノー",
+    "SS": "シンボリクリスエス",
+    "SSS": "Kris S.",
+    "DSS": "キングカメハメハ",
+    "DSSS": "Kingmambo",
+    "DSSSS": "Mr. Prospector"
+   }
   },
   {
    "gate": null,
@@ -312,7 +322,16 @@
    "dam": "ビルズトレジャー",
    "damsire": "ダノンシャンティ",
    "recent": [],
-   "pedigree": {}
+   "pedigree": {
+    "S": "ロゴタイプ",
+    "D": "ビルズトレジャー",
+    "DS": "ダノンシャンティ",
+    "DD": "メジロヒラリー",
+    "SS": "ローエングリン",
+    "SSS": "Singspiel",
+    "SSSS": "In the Wings",
+    "DSS": "フジキセキ"
+   }
   },
   {
    "gate": null,
