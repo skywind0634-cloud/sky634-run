@@ -1196,17 +1196,7 @@
      "behind": 0.5
     }
    ],
-   "pedigree": {
-    "S": "ゴールドアクター",
-    "D": "エイシンオリヒメ",
-    "DS": "ロードカナロア",
-    "DD": "ミスティコンクエスト",
-    "SS": "スクリーンヒーロー",
-    "SSS": "グラスワンダー",
-    "DSS": "キングカメハメハ",
-    "DSSS": "Kingmambo",
-    "DSSSS": "Mr. Prospector"
-   }
+   "pedigree": {}
   },
   {
    "gate": null,
