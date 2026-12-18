@@ -818,7 +818,15 @@
      "behind": 2.6
     }
    ],
-   "pedigree": {}
+   "pedigree": {
+    "S": "タワーオブロンドン",
+    "D": "ラブミーダイヤ",
+    "DS": "ダイワメジャー",
+    "DD": "ジョウノベネチア",
+    "SS": "Raven's Pass",
+    "DSS": "サンデーサイレンス",
+    "DSSS": "Halo"
+   }
   },
   {
    "gate": null,

@@ -169,7 +169,17 @@
    "dam": "サンビスタ",
    "damsire": "スズカマンボ",
    "recent": [],
-   "pedigree": {}
+   "pedigree": {
+    "S": "ロードカナロア",
+    "D": "サンビスタ",
+    "DS": "スズカマンボ",
+    "DD": "ホワイトカーニバル",
+    "SS": "キングカメハメハ",
+    "SSS": "Kingmambo",
+    "SSSS": "Mr. Prospector",
+    "DSS": "サンデーサイレンス",
+    "DSSS": "Halo"
+   }
   },
   {
    "gate": null,

@@ -1,6 +1,6 @@
 {
  "race_id": "202607040505",
- "provisional_numbers": false,
+ "provisional_numbers": true,
  "date": "2026-12-19",
  "course": "中京",
  "race_no": 5,
@@ -12,7 +12,7 @@
  "going": "稍重",
  "entries": [
   {
-   "gate": 1,
+   "gate": null,
    "number": 1,
    "horse_id": "2024101386",
    "name": "シビックミニスター",
@@ -21,8 +21,8 @@
    "weight": 52.0,
    "jockey": "▲遠藤汰月",
    "trainer": "千葉直人",
-   "odds": 41.2,
-   "popularity": 6,
+   "odds": 26.5,
+   "popularity": 5,
    "body_weight_diff": null,
    "sire": "シニスターミニスター",
    "dam": "トウカイフィーバー",
@@ -38,7 +38,7 @@
    }
   },
   {
-   "gate": 1,
+   "gate": null,
    "number": 2,
    "horse_id": "2024102635",
    "name": "オースミルーナ",
@@ -47,7 +47,7 @@
    "weight": 55.0,
    "jockey": "国分優作",
    "trainer": "荒川義之",
-   "odds": 87.4,
+   "odds": 65.1,
    "popularity": 13,
    "body_weight_diff": null,
    "sire": "ミッキーアイル",
@@ -67,7 +67,7 @@
    }
   },
   {
-   "gate": 2,
+   "gate": null,
    "number": 3,
    "horse_id": "2024100870",
    "name": "セレナオトワ",
@@ -76,8 +76,8 @@
    "weight": 52.0,
    "jockey": "▲森田誠也",
    "trainer": "緒方努",
-   "odds": 104.6,
-   "popularity": 15,
+   "odds": 83.4,
+   "popularity": 14,
    "body_weight_diff": null,
    "sire": "ミッキーアイル",
    "dam": "クロシュ",
@@ -97,7 +97,7 @@
    }
   },
   {
-   "gate": 2,
+   "gate": null,
    "number": 4,
    "horse_id": "2024103858",
    "name": "エクセルスレーブ",
@@ -106,8 +106,8 @@
    "weight": 56.0,
    "jockey": "原田和真",
    "trainer": "小野次郎",
-   "odds": 62.6,
-   "popularity": 9,
+   "odds": 36.5,
+   "popularity": 7,
    "body_weight_diff": null,
    "sire": "ルヴァンスレーヴ",
    "dam": "フラットウェアー",
@@ -123,7 +123,7 @@
    }
   },
   {
-   "gate": 3,
+   "gate": null,
    "number": 5,
    "horse_id": "2024108391",
    "name": "カウペンス",
@@ -132,8 +132,8 @@
    "weight": 53.0,
    "jockey": "▲河原田菜々",
    "trainer": "藤原英昭",
-   "odds": 25.5,
-   "popularity": 5,
+   "odds": 17.6,
+   "popularity": 4,
    "body_weight_diff": null,
    "sire": "Yaupon",
    "dam": "Carolina Peach",
@@ -147,7 +147,7 @@
    }
   },
   {
-   "gate": 3,
+   "gate": null,
    "number": 6,
    "horse_id": "2024103534",
    "name": "メイショウホクト",
@@ -156,7 +156,7 @@
    "weight": 56.0,
    "jockey": "丸山元気",
    "trainer": "石橋守",
-   "odds": 12.4,
+   "odds": 10.4,
    "popularity": 2,
    "body_weight_diff": null,
    "sire": "モーニン",
@@ -175,7 +175,7 @@
    }
   },
   {
-   "gate": 4,
+   "gate": null,
    "number": 7,
    "horse_id": "2024105745",
    "name": "ミクニブレイブ",
@@ -184,7 +184,7 @@
    "weight": 56.0,
    "jockey": "吉原寛人",
    "trainer": "林徹",
-   "odds": 1.1,
+   "odds": 1.2,
    "popularity": 1,
    "body_weight_diff": null,
    "sire": "ナダル",
@@ -202,7 +202,7 @@
    }
   },
   {
-   "gate": 4,
+   "gate": null,
    "number": 8,
    "horse_id": "2024102750",
    "name": "バンブーウォッチ",
@@ -211,8 +211,8 @@
    "weight": 55.0,
    "jockey": "秋山稔樹",
    "trainer": "北出成人",
-   "odds": 114.0,
-   "popularity": 16,
+   "odds": 86.0,
+   "popularity": 15,
    "body_weight_diff": null,
    "sire": "バンブーエール",
    "dam": "リベリーターン",
@@ -229,7 +229,7 @@
    }
   },
   {
-   "gate": 5,
+   "gate": null,
    "number": 9,
    "horse_id": "2024101713",
    "name": "ノボリジャズダンス",
@@ -238,8 +238,8 @@
    "weight": 55.0,
    "jockey": "酒井学",
    "trainer": "石橋守",
-   "odds": 42.5,
-   "popularity": 7,
+   "odds": 27.9,
+   "popularity": 6,
    "body_weight_diff": null,
    "sire": "ナダル",
    "dam": "スウィングダンス",
@@ -255,7 +255,7 @@
    }
   },
   {
-   "gate": 5,
+   "gate": null,
    "number": 10,
    "horse_id": "2024100261",
    "name": "キタノデンジャラス",
@@ -264,8 +264,8 @@
    "weight": 54.0,
    "jockey": "△石田拓郎",
    "trainer": "室井潔",
-   "odds": 81.8,
-   "popularity": 12,
+   "odds": 53.0,
+   "popularity": 10,
    "body_weight_diff": null,
    "sire": "イスラボニータ",
    "dam": "クリノフラゴナール",
@@ -282,7 +282,7 @@
    }
   },
   {
-   "gate": 6,
+   "gate": null,
    "number": 11,
    "horse_id": "2024103734",
    "name": "ユイノネライウチ",
@@ -291,8 +291,8 @@
    "weight": 56.0,
    "jockey": "長岡禎仁",
    "trainer": "深山雅史",
-   "odds": 64.5,
-   "popularity": 10,
+   "odds": 43.8,
+   "popularity": 8,
    "body_weight_diff": null,
    "sire": "ミスターメロディ",
    "dam": "オルネーラ",
@@ -309,7 +309,7 @@
    }
   },
   {
-   "gate": 6,
+   "gate": null,
    "number": 12,
    "horse_id": "2024101101",
    "name": "ジャンブルビー",
@@ -318,8 +318,8 @@
    "weight": 55.0,
    "jockey": "☆長浜鴻緒",
    "trainer": "矢嶋大樹",
-   "odds": 23.8,
-   "popularity": 4,
+   "odds": null,
+   "popularity": null,
    "body_weight_diff": null,
    "sire": "ニューイヤーズデイ",
    "dam": "リノワールド",
@@ -338,7 +338,7 @@
    }
   },
   {
-   "gate": 7,
+   "gate": null,
    "number": 13,
    "horse_id": "2024106787",
    "name": "ゴーゴーノリチャン",
@@ -347,7 +347,7 @@
    "weight": 52.0,
    "jockey": "▲水沼元輝",
    "trainer": "的場均",
-   "odds": 72.5,
+   "odds": 56.2,
    "popularity": 11,
    "body_weight_diff": null,
    "sire": "シャンハイボビー",
@@ -363,7 +363,7 @@
    }
   },
   {
-   "gate": 7,
+   "gate": null,
    "number": 14,
    "horse_id": "2024108365",
    "name": "グレートディール",
@@ -372,7 +372,7 @@
    "weight": 56.0,
    "jockey": "斎藤新",
    "trainer": "高橋一哉",
-   "odds": 19.6,
+   "odds": 13.7,
    "popularity": 3,
    "body_weight_diff": null,
    "sire": "Rock Your World",
@@ -387,7 +387,7 @@
    }
   },
   {
-   "gate": 8,
+   "gate": null,
    "number": 15,
    "horse_id": "2024107094",
    "name": "マナアウラ",
@@ -396,8 +396,8 @@
    "weight": 52.0,
    "jockey": "▲川端海翼",
    "trainer": "坂口智康",
-   "odds": 60.2,
-   "popularity": 8,
+   "odds": 49.4,
+   "popularity": 9,
    "body_weight_diff": null,
    "sire": "マジェスティックウォリアー",
    "dam": "マナエヴァ",
@@ -413,7 +413,7 @@
    }
   },
   {
-   "gate": 8,
+   "gate": null,
    "number": 16,
    "horse_id": "2024105203",
    "name": "アオイノランチ",
@@ -422,8 +422,8 @@
    "weight": 55.0,
    "jockey": "藤懸貴志",
    "trainer": "青木孝文",
-   "odds": 87.4,
-   "popularity": 13,
+   "odds": 57.7,
+   "popularity": 12,
    "body_weight_diff": null,
    "sire": "ロジャーバローズ",
    "dam": "ミリアム",
