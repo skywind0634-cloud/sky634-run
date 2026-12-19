@@ -299,7 +299,13 @@
    "dam": "キストゥリメンバー",
    "damsire": "Big Brown",
    "recent": [],
-   "pedigree": {}
+   "pedigree": {
+    "S": "キタサンブラック",
+    "D": "キストゥリメンバー",
+    "DS": "Big Brown",
+    "DD": "Taft Lil Queen",
+    "SS": "ブラックタイド"
+   }
   },
   {
    "gate": 6,
