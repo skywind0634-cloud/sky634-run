@@ -996,16 +996,7 @@
      "behind": 3.2
     }
    ],
-   "pedigree": {
-    "S": "ベストウォーリア",
-    "D": "グリンテソーロ",
-    "DS": "カジノドライヴ",
-    "DD": "サトノアーチ",
-    "SS": "Majestic Warrior",
-    "SSS": "A.P. Indy",
-    "DSS": "Mineshaft",
-    "DSSS": "A.P. Indy"
-   }
+   "pedigree": {}
   },
   {
    "gate": 8,

@@ -71,16 +71,7 @@
      "behind": 0.5
     }
    ],
-   "pedigree": {
-    "S": "タリスマニック",
-    "D": "オリジンファースト",
-    "DS": "Exceed And Excel",
-    "DD": "Westphalia",
-    "SS": "Medaglia d'Oro",
-    "SSS": "El Prado",
-    "DSS": "Danehill",
-    "DSSS": "Danzig"
-   }
+   "pedigree": {}
   },
   {
    "gate": 1,
