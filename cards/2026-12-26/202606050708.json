@@ -113,7 +113,15 @@
      "behind": 0.2
     }
    ],
-   "pedigree": {}
+   "pedigree": {
+    "S": "リアルインパクト",
+    "D": "ローマンエンプレス",
+    "DS": "Sadler's Wells",
+    "DD": "Ionian Sea",
+    "SS": "ディープインパクト",
+    "SSS": "サンデーサイレンス",
+    "SSSS": "Halo"
+   }
   },
   {
    "gate": null,

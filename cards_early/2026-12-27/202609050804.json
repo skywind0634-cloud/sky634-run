@@ -165,16 +165,7 @@
    "dam": "マーチャンテイマー",
    "damsire": "クロフネ",
    "recent": [],
-   "pedigree": {
-    "S": "リオンディーズ",
-    "D": "マーチャンテイマー",
-    "DS": "クロフネ",
-    "DD": "マサコチャン",
-    "SS": "キングカメハメハ",
-    "SSS": "Kingmambo",
-    "SSSS": "Mr. Prospector",
-    "DSS": "French Deputy"
-   }
+   "pedigree": {}
   },
   {
    "gate": null,

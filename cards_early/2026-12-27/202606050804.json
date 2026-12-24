@@ -978,7 +978,13 @@
      "behind": 3.2
     }
    ],
-   "pedigree": {}
+   "pedigree": {
+    "S": "ブルドッグボス",
+    "D": "スマートフェイス",
+    "DS": "シニスターミニスター",
+    "DD": "トップモデル",
+    "DSS": "Old Trieste"
+   }
   },
   {
    "gate": null,

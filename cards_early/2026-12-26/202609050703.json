@@ -349,13 +349,7 @@
      "behind": 2.2
     }
    ],
-   "pedigree": {
-    "S": "オメガパフューム",
-    "D": "リトミックグルーヴ",
-    "DS": "タートルボウル",
-    "DD": "グルーヴィクイーン",
-    "DSS": "Dyhim Diamond"
-   }
+   "pedigree": {}
   },
   {
    "gate": null,
@@ -817,16 +811,7 @@
      "behind": 1.2
     }
    ],
-   "pedigree": {
-    "S": "フィエールマン",
-    "D": "ヤンチャヒメ",
-    "DS": "クロフネ",
-    "DD": "ウエストコースト",
-    "SS": "ディープインパクト",
-    "SSS": "サンデーサイレンス",
-    "SSSS": "Halo",
-    "DSS": "French Deputy"
-   }
+   "pedigree": {}
   },
   {
    "gate": null,
