@@ -418,17 +418,7 @@
    "dam": "ヴァラディヤ",
    "damsire": "Siyouni",
    "recent": [],
-   "pedigree": {
-    "S": "コントレイル",
-    "D": "ヴァラディヤ",
-    "DS": "Siyouni",
-    "DD": "Valima",
-    "SS": "ディープインパクト",
-    "SSS": "サンデーサイレンス",
-    "SSSS": "Halo",
-    "DSS": "Pivotal",
-    "DSSS": "Polar Falcon"
-   }
+   "pedigree": {}
   },
   {
    "gate": null,

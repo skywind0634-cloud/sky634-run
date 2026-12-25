@@ -71,18 +71,7 @@
      "behind": 3.4
     }
    ],
-   "pedigree": {
-    "S": "エスポワールシチー",
-    "D": "ヘヴンアンドアース",
-    "DS": "アドマイヤムーン",
-    "DD": "ミズナ",
-    "SS": "ゴールドアリュール",
-    "SSS": "サンデーサイレンス",
-    "SSSS": "Halo",
-    "DSS": "エンドスウィープ",
-    "DSSS": "Forty Niner",
-    "DSSSS": "Mr. Prospector"
-   }
+   "pedigree": {}
   },
   {
    "gate": null,

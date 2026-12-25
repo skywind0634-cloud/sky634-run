@@ -194,18 +194,7 @@
    "dam": "アラスカ",
    "damsire": "オルフェーヴル",
    "recent": [],
-   "pedigree": {
-    "S": "ルーラーシップ",
-    "D": "アラスカ",
-    "DS": "オルフェーヴル",
-    "DD": "リリサイド",
-    "SS": "キングカメハメハ",
-    "SSS": "Kingmambo",
-    "SSSS": "Mr. Prospector",
-    "DSS": "ステイゴールド",
-    "DSSS": "サンデーサイレンス",
-    "DSSSS": "Halo"
-   }
+   "pedigree": {}
   },
   {
    "gate": null,
