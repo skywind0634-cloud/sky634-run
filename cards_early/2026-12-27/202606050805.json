@@ -158,12 +158,7 @@
    "dam": "ペルルドール",
    "damsire": "Will Take Charge",
    "recent": [],
-   "pedigree": {
-    "S": "レガーロ",
-    "D": "ペルルドール",
-    "DS": "Will Take Charge",
-    "DD": "パープル"
-   }
+   "pedigree": {}
   },
   {
    "gate": null,

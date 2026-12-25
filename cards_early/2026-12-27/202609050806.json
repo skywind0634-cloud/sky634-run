@@ -86,7 +86,15 @@
    "dam": "セレナズヴォイス",
    "damsire": "Honor Code",
    "recent": [],
-   "pedigree": {}
+   "pedigree": {
+    "S": "ジャスタウェイ",
+    "D": "セレナズヴォイス",
+    "DS": "Honor Code",
+    "DD": "Thegirlinthatsong",
+    "SS": "ハーツクライ",
+    "SSS": "サンデーサイレンス",
+    "SSSS": "Halo"
+   }
   },
   {
    "gate": null,

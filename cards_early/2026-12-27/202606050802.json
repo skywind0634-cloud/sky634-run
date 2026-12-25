@@ -603,14 +603,7 @@
      "behind": 2.1
     }
    ],
-   "pedigree": {
-    "S": "デクラレーションオブウォー",
-    "D": "ジェイエルノブレス",
-    "DS": "ヨハネスブルグ",
-    "DD": "ホウライサンデー",
-    "SS": "War Front",
-    "DSS": "Hennessy"
-   }
+   "pedigree": {}
   },
   {
    "gate": null,
