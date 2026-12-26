@@ -1001,17 +1001,7 @@
      "behind": 1.7
     }
    ],
-   "pedigree": {
-    "S": "ルヴァンスレーヴ",
-    "D": "ニシノラピート",
-    "DS": "サウスヴィグラス",
-    "DD": "ミスダイナクリス",
-    "SS": "シンボリクリスエス",
-    "SSS": "Kris S.",
-    "DSS": "エンドスウィープ",
-    "DSSS": "Forty Niner",
-    "DSSSS": "Mr. Prospector"
-   }
+   "pedigree": {}
   },
   {
    "gate": 7,

@@ -490,16 +490,7 @@
      "behind": 2.5
     }
    ],
-   "pedigree": {
-    "S": "マインドユアビスケッツ",
-    "D": "ドゥラモット",
-    "DS": "ルーラーシップ",
-    "DD": "シェリール",
-    "SS": "Posse",
-    "DSS": "キングカメハメハ",
-    "DSSS": "Kingmambo",
-    "DSSSS": "Mr. Prospector"
-   }
+   "pedigree": {}
   },
   {
    "gate": 7,

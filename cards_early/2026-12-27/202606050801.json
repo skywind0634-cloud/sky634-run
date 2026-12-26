@@ -377,16 +377,7 @@
      "behind": 2.1
     }
    ],
-   "pedigree": {
-    "S": "カリフォルニアクローム",
-    "D": "ヒガシドリーム",
-    "DS": "ドリームジャーニー",
-    "DD": "シュガーハート",
-    "SS": "Lucky Pulpit",
-    "DSS": "ステイゴールド",
-    "DSSS": "サンデーサイレンス",
-    "DSSSS": "Halo"
-   }
+   "pedigree": {}
   },
   {
    "gate": 3,
@@ -519,15 +510,7 @@
      "behind": 3.9
     }
    ],
-   "pedigree": {
-    "S": "マテラスカイ",
-    "D": "エリーフェアリー",
-    "DS": "アルデバラン2",
-    "DD": "キセキスティール",
-    "SS": "Speightstown",
-    "SSS": "Gone West",
-    "DSS": "Mr. Prospector"
-   }
+   "pedigree": {}
   },
   {
    "gate": 4,
