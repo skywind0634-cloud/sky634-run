@@ -899,15 +899,7 @@
      "behind": 3.6
     }
    ],
-   "pedigree": {
-    "S": "サトノダイヤモンド",
-    "D": "ケイティーズミスト",
-    "DS": "Posse",
-    "DD": "Hishi Nile",
-    "SS": "ディープインパクト",
-    "SSS": "サンデーサイレンス",
-    "SSSS": "Halo"
-   }
+   "pedigree": {}
   },
   {
    "gate": 5,
