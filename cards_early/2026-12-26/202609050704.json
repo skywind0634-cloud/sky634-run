@@ -597,7 +597,18 @@
      "behind": 0.8
     }
    ],
-   "pedigree": {}
+   "pedigree": {
+    "S": "ダノンプレミアム",
+    "D": "ミッキープリティ",
+    "DS": "ドゥラメンテ",
+    "DD": "エクシードリミッツ",
+    "SS": "ディープインパクト",
+    "SSS": "サンデーサイレンス",
+    "SSSS": "Halo",
+    "DSS": "キングカメハメハ",
+    "DSSS": "Kingmambo",
+    "DSSSS": "Mr. Prospector"
+   }
   },
   {
    "gate": 4,

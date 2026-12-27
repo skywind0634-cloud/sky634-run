@@ -86,16 +86,7 @@
    "dam": "フラッドウォーニング",
    "damsire": "Pivotal",
    "recent": [],
-   "pedigree": {
-    "S": "キズナ",
-    "D": "フラッドウォーニング",
-    "DS": "Pivotal",
-    "DD": "Sabreon",
-    "SS": "ディープインパクト",
-    "SSS": "サンデーサイレンス",
-    "SSSS": "Halo",
-    "DSS": "Polar Falcon"
-   }
+   "pedigree": {}
   },
   {
    "gate": 4,
@@ -223,15 +214,7 @@
    "dam": "トラウム",
    "damsire": "Dansili",
    "recent": [],
-   "pedigree": {
-    "S": "ジャスタウェイ",
-    "D": "トラウム",
-    "DS": "Dansili",
-    "DD": "Tu Eres Mi Amore",
-    "SS": "ハーツクライ",
-    "SSS": "サンデーサイレンス",
-    "SSSS": "Halo"
-   }
+   "pedigree": {}
   },
   {
    "gate": 7,
