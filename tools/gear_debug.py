@@ -1,5 +1,6 @@
 """JRA の出馬表・成績ページで、馬具（ブリンカー）の印がどこにあるかを確かめる（sky634-run の gear-debug で動かす）。"""
 import os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 os.environ["KEIBA_GEAR_DEBUG"] = "1"
 from keiba.scraper import jra
 ym = sys.argv[1] if len(sys.argv) > 1 else "202612"
