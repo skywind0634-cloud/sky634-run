@@ -1,0 +1,37 @@
+name: gear-backfill
+# 成績ページを読み直して、馬具（ブリンカー）と競走中の出来事を gear ブランチの gear/<YYYYMM>.json に貯める。残りがあれば自分で続きを起動する。
+on:
+  workflow_dispatch:
+    inputs:
+      since: {description: "開始 (YYYY-MM)", default: "2021-01"}
+      until: {description: "終了 (YYYY-MM)", default: "2026-12"}
+      budget: {description: "分", default: "300"}
+permissions:
+  contents: write
+  actions: write
+concurrency: {group: gear-backfill, cancel-in-progress: false}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -r requirements.txt
+      - name: restore
+        run: |
+          mkdir -p gear
+          if git fetch -q origin gear; then git --work-tree=. checkout origin/gear -- gear 2>/dev/null || true; git reset -q; fi
+          ls gear | wc -l
+      - run: python tools/backfill_gear.py --since ${{ inputs.since }} --until ${{ inputs.until }} --budget-min ${{ inputs.budget }} --out gear
+      - name: save
+        run: |
+          git config user.name "keiba-bot"; git config user.email "keiba-bot@users.noreply.github.com"
+          cp -r gear /tmp/gear
+          git checkout -q -f --orphan gear-tmp; git rm -rq --cached . >/dev/null 2>&1 || true
+          rm -rf gear; cp -r /tmp/gear gear; git add gear; git commit -qm "gear $(date -u +%FT%H%M)"; git push -q -f origin HEAD:gear
+      - name: continue
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          if [ "$(cat /tmp/gear_left)" != "0" ]; then gh workflow run gear-backfill.yml -R ${{ github.repository }} -f since=${{ inputs.since }} -f until=${{ inputs.until }} -f budget=${{ inputs.budget }}; fi
