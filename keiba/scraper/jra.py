@@ -348,7 +348,7 @@ def race_id_from_odds_cname(cname: str) -> str | None:
     return f"{m.group(2)}{m.group(1)}{m.group(3)}{m.group(4)}{m.group(5)}" if m else None
 
 
-def live_odds(dates: set[str], race_ids: set[str] | None = None) -> dict[str, dict]:
+def live_odds(dates: set[str], race_ids: set[str] | None = None, win_only: bool = False) -> dict[str, dict]:
     """今週のオッズ（発売中）: オッズのトップ → 開催ごと → レースごとの単勝・複勝 → 券種タブ. {race_id: {tanpuku, umaren, wide, trio}}."""
     out = {}
     top = post(*ODDS_TOP, use_cache=False)
@@ -367,7 +367,7 @@ def live_odds(dates: set[str], race_ids: set[str] | None = None) -> dict[str, di
             try:
                 first = post(pp, rc, use_cache=False)
                 rec = {"tanpuku": parse_odds(first, "tanpuku")}
-                for kind, (p2, c2) in odds_tabs(first, rc).items():
+                for kind, (p2, c2) in ({} if win_only else odds_tabs(first, rc)).items():
                     if kind != "tanpuku":
                         rec[kind] = parse_odds(post(p2, c2, use_cache=False), kind)
                 out[rid] = rec

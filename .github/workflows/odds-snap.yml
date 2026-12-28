@@ -1,0 +1,41 @@
+name: odds-snap
+# 開催日に単勝・複勝のオッズを30分ごとに取り、cards/<日付>/odds_hist/<race_id>.jsonl に時刻付きで足していく
+# （2026-12-28 ユーザー「オッズの記録…やって」。オッズの動きを材料にするためのデータ集め）。
+on:
+  schedule:
+    - cron: "5,35 0-6 * * 0,6"    # 土日 9:05〜15:35 JST に30分ごと
+    - cron: "5 11,13 * * 5,6"     # 金土 20:05・22:05 JST（前夜の前売り）
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: odds-snap
+  cancel-in-progress: false
+jobs:
+  snap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      JRA_INTERVAL: "1.0"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -r requirements.txt
+      - name: snap
+        run: |
+          ds=$(python - <<'PY'
+          import datetime as dt
+          t = (dt.datetime.utcnow() + dt.timedelta(hours=9)).date()
+          sat = t + dt.timedelta(days=(5 - t.weekday()) % 7) if t.weekday() not in (5, 6) else (t if t.weekday() == 5 else t - dt.timedelta(days=1))
+          print(sat.isoformat(), (sat + dt.timedelta(days=1)).isoformat())
+          PY
+          )
+          python tools/fetch_live_odds.py $ds --win-only
+      - name: commit
+        run: |
+          git config user.name "keiba-bot"; git config user.email "keiba-bot@users.noreply.github.com"
+          git add cards/*/odds_hist 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -qm "odds snap $(date -u +%FT%H%M)"
+          for i in 1 2 3 4; do git pull -q --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && break; sleep $((i*5)); done
