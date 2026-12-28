@@ -13,6 +13,9 @@ for day in days[-2:]:
         for m in re.finditer(r"ブリンカー|blinker", html):
             print("RESULT", cname, html[max(0, m.start() - 400): m.start() + 200].replace("\n", " ")); n += 1
             break
+        for kw in ("不利", "出遅", "躓", "挟", "斜行", "競走中", "審議", "落鉄", "制裁", "過怠", "注意"):
+            i = html.find(kw)
+            print("RKW", kw, html.count(kw), html[max(0, i - 200): i + 300].replace("\n", " ") if i >= 0 else "")
         race, rows = jra.parse_result(html, cname)
         print(cname, race.get("name"), "blinker:", sum(1 for r in rows if r.get("blinker")), "/", len(rows))
         if n >= 3: break
