@@ -209,6 +209,27 @@ def _race_header(soup) -> dict:
     return head
 
 
+def _gear(cell) -> dict:
+    """馬具（ブリンカー等）の印。2026-12-28 ユーザー「馬具は、JRAの情報でとれるよね」。
+    JRA の出馬表・成績で、馬名の近くの印（img の alt/title、class に blinker 等、文字の「B」「ブリンカー」）を拾う。"""
+    if cell is None:
+        return {}
+    txt = []
+    for el in cell.select("img"):
+        txt.append((el.get("alt") or "") + " " + (el.get("title") or ""))
+    for el in cell.select("[class]"):
+        cl = " ".join(el.get("class") or [])
+        if re.search(r"blinker|blk|mark|icon|bl\b", cl, re.I):
+            txt.append(cl + " " + el.get_text(" ", strip=True))
+    t = " ".join(txt) + " " + cell.get_text(" ", strip=True)
+    out = {}
+    if "ブリンカー" in t or re.search(r"(?<![A-Za-z])B(?![A-Za-z])", " ".join(txt)):
+        out["blinker"] = True
+    if _os.environ.get("KEIBA_GEAR_DEBUG") and not getattr(_gear, "_shown", False):
+        print("GEAR_DEBUG", str(cell)[:1500], flush=True); _gear._shown = True
+    return out
+
+
 def parse_result(html: str, cname: str) -> tuple[dict, list[dict]]:
     """レース結果ページ(pw01sde…) → (race, results)."""
     from .netkeiba import classify_pace
@@ -259,6 +280,7 @@ def parse_result(html: str, cname: str) -> tuple[dict, list[dict]]:
             "popularity": _num(tx("pop"), int),
             "body_weight": int(hwm.group(1)) if hwm else _num(hw, int),
             "body_weight_diff": int(hwm.group(2)) if hwm else None,
+            **_gear(td("horse")),
         })
 
     laps = []
@@ -489,6 +511,7 @@ def parse_shutuba(html: str, cname: str) -> dict:
             "dam": dam.replace("母：", "") if dam else None,
             "damsire": re.sub(r"[()（）]|母の父：", "", bloodmare.get_text(strip=True)) if bloodmare else None,
             "recent": [r for r in recent if r],
+            **_gear(hcell),
         })
     provisional = bool(entries) and any(e["number"] is None for e in entries)
     if provisional:   # 枠順確定前: 馬番が無いので掲載順の仮番号（枠順確定後の出馬表で置き換わる）

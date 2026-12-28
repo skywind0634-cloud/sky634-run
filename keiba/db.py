@@ -127,7 +127,12 @@ def upsert_race(conn, race: dict) -> None:
 
 
 def upsert_result(conn, result: dict) -> None:
+    # 2026-12-28 馬具（ブリンカー）は別の表 gear に入れる（results の列を変えると、DBどうしの SELECT * の取り込みが崩れるため）
+    result = dict(result); bl = result.pop("blinker", None)
     _upsert(conn, "results", result)
+    if bl is not None and result.get("race_id") and result.get("horse_id"):
+        conn.execute("CREATE TABLE IF NOT EXISTS gear (race_id TEXT, horse_id TEXT, blinker INTEGER, PRIMARY KEY (race_id, horse_id))")
+        conn.execute("INSERT OR REPLACE INTO gear VALUES (?,?,?)", (result["race_id"], result["horse_id"], int(bool(bl))))
 
 
 def upsert_horse(conn, horse: dict) -> None:
