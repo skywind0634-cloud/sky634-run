@@ -511,7 +511,7 @@ def parse_shutuba(html: str, cname: str) -> dict:
             "dam": dam.replace("母：", "") if dam else None,
             "damsire": re.sub(r"[()（）]|母の父：", "", bloodmare.get_text(strip=True)) if bloodmare else None,
             "recent": [r for r in recent if r],
-            **_gear(hcell),
+            **_gear(hcell), **_gear(num),   # 出馬表のブリンカーの印は馬番の欄（td.num の horse_icon blinker）
         })
     provisional = bool(entries) and any(e["number"] is None for e in entries)
     if provisional:   # 枠順確定前: 馬番が無いので掲載順の仮番号（枠順確定後の出馬表で置き換わる）

@@ -22,6 +22,11 @@ try:
             html = jra.post("/JRADB/accessD.html", cname)
             for m in re.finditer(r"ブリンカー|blinker", html):
                 print("SHUTUBA", cname, html[max(0, m.start() - 400): m.start() + 200].replace("\n", " ")); break
+            from bs4 import BeautifulSoup
+            sp = BeautifulSoup(html, "lxml").select("td.past")
+            for td in sp[:2]: print("PASTCELL", str(td)[:2500].replace("\n", " "))
+            for kw in ("不利", "出遅", "躓", "挟", "ブレーキ", "斜行", "外傷", "落鉄", "致命", "コメント"):
+                print("KW", kw, html.count(kw))
             c = jra.parse_shutuba(html, cname)
             print(cname, c.get("name"), "blinker:", sum(1 for e in c["entries"] if e.get("blinker")), "/", len(c["entries"]))
 except Exception as e:
