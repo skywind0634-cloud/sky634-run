@@ -52,6 +52,15 @@ MUST_NM = [("2026-12-13", "阪神9R", "単勝", "5"),       # ◎芝G3位まで�
 def check_nm():
     import subprocess
     ng = 0; cache = {}
+    # data/cache は git に無い。CI（flag-refresh）や新しいコンテナでは G の式が無いので、その場で作る
+    C = ROOT / "data" / "cache"
+    if not (ROOT / "tools" / "nm" / "g1win_today.py").exists():  # sky634-run（tools/nm を置いていない）では確かめられない
+        print("参考 今の買い方の確かめは動かず（tools/nm が無い。作業ブランチで python3 tools/regress_hits.py を回す）")
+        return 0
+    if not (C / "benter_model.pkl").exists():
+        if not (C / "flag_backtest_rows_oos2.json").exists() and (C / "flag_backtest_rows_oos.json").exists():
+            import shutil; shutil.copy(C / "flag_backtest_rows_oos.json", C / "flag_backtest_rows_oos2.json")  # 同じ設定（材料は2021-24で選んだ版）
+        subprocess.run([sys.executable, str(ROOT / "tools" / "nm" / "benter_today.py"), "--fit"], stdout=subprocess.DEVNULL, cwd=ROOT)
     for d, race, kind, cb in MUST_NM:
         if d not in cache:
             j = tempfile.mktemp(suffix=".json"); open(j, "w").write("{}")
